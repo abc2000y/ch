@@ -1,0 +1,18 @@
+name_cn: 蓝点颚鱼近亲——黑帽颚鱼（黑帽后颌鱼 / 黑头颚鱼）
+name_en: Blackcap Jawfish (Opistognathus randalli)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 加勒比海珊瑚礁穴居观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Caribbean Coral Reef Burrowing Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 黑帽颚鱼是巴哈马及加勒比海珊瑚礁周边沙砾底区常见的小型穴居鱼类，头顶具漆黑“小黑帽”且躯干带浅蓝斑纹，常衔碎珊瑚砌筑垂直沙洞并在洞口警戒。
+description_en: Blackcap jawfish is a small burrowing fish of sand-rubble reef margins in the Bahamas and Caribbean with a black crown cap and pale-blue markings on a pale greyish-yellow to tan body, building vertical burrows with rubble and watching from the entrance.
+Consumption_Note_cn: 体长约 8 至 10 厘米，体型小巧独特，属加勒比海特色穴居海水观赏鱼，无食用价值。
+Consumption_Note_en: About 8–10 cm long with a compact, distinctive build; a burrowing Caribbean marine aquarium fish with no culinary value.
+Habitat_Behavior_cn: 分布于巴哈马及加勒比海珊瑚礁周边沙砾底区，习惯用嘴衔取碎珊瑚与贝壳筑造垂直沙洞，常将头部探出洞口警惕观察四周动静。
+Habitat_Behavior_en: Found on sand-rubble reef margins in the Bahamas and Caribbean, carrying coral rubble and shells to construct vertical burrows and watching alertly from the opening.
+Physical_Characteristics_cn: 头部顶端覆盖着一块醒目的漆黑“小黑帽”，脸颊与躯干呈温润淡灰黄至浅棕底色并点缀细腻浅蓝斑纹，大眼睛机警灵动，气质独特。
+Physical_Characteristics_en: Black cap-like patch on top of the head over a warm pale greyish-yellow to light-tan face and body with fine pale-blue markings and alert large eyes.
+Conservation_Awareness_cn: 保护加勒比海珊瑚礁周边的洁净沙砾底质免受污染与底拖网破坏，能为黑帽颚鱼保留安全隐蔽的地下居所。
+Conservation_Awareness_en: Protecting clean sand-rubble bottoms around Caribbean reefs from pollution and trawling helps preserve safe burrows for blackcap jawfish.

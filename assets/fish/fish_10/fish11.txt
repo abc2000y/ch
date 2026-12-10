@@ -1,0 +1,18 @@
+name_cn: 喷射机近亲——红线虾虎（红线瓦片虾虎 / 丝鳍红带虾虎）
+name_en: Red-lined Goby / Orange-striped Goby  (Amblyeleotris wheeleri)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁共生微型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Symbiotic Micro Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 红线虾虎（红带瓦片虾虎）是印度洋—太平洋浅海珊瑚礁沙底与碎石区常见的小型共生虾虎，浅灰白至淡黄体表横贯砖红至橘红条纹，常与枪虾共居挖洞并在洞口站岗。
+description_en: Wheeler's shrimp goby is a small symbiotic goby of shallow coral-reef sand and rubble in the Indo-Pacific with brick-red to orange-red bars on pale greyish-white to yellowish skin, sharing burrows with snapping shrimp and standing guard at the entrance.
+Consumption_Note_cn: 体长约 6 至 8 厘米，体型娇小玲珑，属经典枪虾共生微型海水观赏鱼，不供食用。
+Consumption_Note_en: About 6–8 cm long with a compact, delicate body; a classic shrimp-associated micro aquarium fish and not for consumption.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋浅海珊瑚礁沙底与碎石区，常与枪虾结成互利共生伙伴共同挖洞生活，在洞口警戒放哨并捕食小型底栖生物。
+Habitat_Behavior_en: Widespread on shallow coral-reef sand and rubble across the Indo-Pacific in mutualism with snapping shrimp to dig burrows, keeping watch at the entrance and eating small benthic prey.
+Physical_Characteristics_cn: 浅灰白至淡黄底色上横贯多条醒目的砖红至橘红色垂直条纹，眼周与躯干点缀细密荧光蓝点，第一背鳍较高，小巧可爱。
+Physical_Characteristics_en: Pale greyish-white to yellowish body crossed by brick-red to orange-red vertical bars, fine electric-blue dots around the eye and body, and a fairly high first dorsal fin.
+Conservation_Awareness_cn: 洁净的浅海珊瑚沙底是枪虾与虾虎共生洞穴的基础，减少近岸排污与填海破坏能守护这些默契十足的微型共生伙伴。
+Conservation_Awareness_en: Clean shallow reef sand underpins shrimp-goby burrows, so cutting coastal sewage and reclamation helps keep these symbiotic partners safe.

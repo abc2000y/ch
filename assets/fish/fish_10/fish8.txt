@@ -1,0 +1,18 @@
+name_cn: 医生鱼近亲——双色医生鱼（两色裂唇鱼 / 印度洋清洁鱼）
+name_en: Bicolor Cleaner Wrasse (Labroides bicolor)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁关键清洁鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Key Cleaning Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 双色医生鱼是印度洋—太平洋珊瑚礁区重要的清洁鱼类，头前躯炭黑或深蓝向后渐变柠檬黄至橙黄，常在固定清洁站为大型鱼类啄除体表寄生虫与死皮。
+description_en: Bicolor cleaner wrasse is an important cleaning wrasse of Indo-Pacific coral reefs grading from charcoal or dark blue anteriorly to lemon-yellow or orange-yellow posteriorly with blue tail margins, removing parasites and dead tissue from larger fishes at fixed stations.
+Consumption_Note_cn: 体长约 10 至 14 厘米，体型纤细修长，是珊瑚礁重要的清洁鱼类，绝对不应捕食或滥捕。
+Consumption_Note_en: About 10–14 cm long with a slender body; an important reef cleaning fish that should never be eaten or overharvested.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋水深 2 至 40 米的珊瑚礁区，常在固定礁石清洁站为大型鱼类啄除体表寄生虫与死皮，幼鱼期则常栖息于浅礁岩缝中。
+Habitat_Behavior_en: Widespread on coral reefs at 2–40 m across the Indo-Pacific, removing ectoparasites and dead skin from larger fishes at fixed cleaning stations while juveniles often shelter in shallow crevices.
+Physical_Characteristics_cn: 头部与前躯呈深邃炭黑或深蓝，向后渐变过渡为明亮的柠檬黄至橙黄色，尾鳍上下缘镶有亮蓝边线，游动时姿态轻盈，极具辨识度。
+Physical_Characteristics_en: Charcoal or dark-blue head and front body grading into bright lemon-yellow to orange-yellow behind, with bright blue edging along the upper and lower tail fin margins.
+Conservation_Awareness_cn: 清洁鱼类对维护珊瑚礁大型鱼类健康至关重要，保护珊瑚礁清洁站与避免过度采捕清洁鱼，就是守护整片海洋生态的健康运转。
+Conservation_Awareness_en: Cleaner fishes support larger reef fish health, so protecting cleaning stations and avoiding overcollection helps keep reef ecosystems healthy.

@@ -1,0 +1,18 @@
+name_cn: 拟态章鱼（模仿章鱼）
+name_en: Mimic Octopus (Thaumoctopus mimicus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印澳群岛珊瑚三角区奇特头足类
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Triangle Master-Mimic Cephalopod
+Edible_cn: 否
+Edible_en: No
+description_cn: 拟态章鱼（学名：Thaumoctopus mimicus）是一种直至 1998 年才在印度尼西亚苏拉威西海域被科学界正式发现的传奇头足类。它不仅能像普通章鱼一样改变皮肤颜色与纹理，更能根据面对的不同天敌，灵活扭曲腕足与躯干姿态，精准模仿狮子鱼、海蛇、比目鱼、水母、海葵等十余种有毒或危险生物，堪称海洋界的“奥斯卡级演员”。
+description_en: The Mimic Octopus (Thaumoctopus mimicus) is a legendary cephalopod first discovered by science in 1998 off Sulawesi, Indonesia. Beyond changing skin color and texture, it dynamically contorts its arms and body posture based on the specific predator it encounters, impersonating more than a dozen toxic or dangerous marine creatures—including lionfish, sea snakes, flatfish, jellyfish, and sea anemones.
+Consumption_Note_cn: 分布区域集中且具有极高的科学研究与水下生态观赏价值，不作商业食用捕捞，属于潜水员与海洋自然保护区重点爱护的旗舰物种。
+Consumption_Note_en: Concentrated in specific coastal habitats and possessing immense scientific and ecotourism value, it is not targeted as a food fishery and serves as a flagship species for marine conservation and underwater photography.
+Habitat_Behavior_cn: 主要分布于印度尼西亚、马来西亚及菲律宾等“珊瑚三角区”水深 1 至 15 米的河口浅海泥沙底质区。白天在开阔沙泥底积极巡游，用细长腕足探入沙洞搜寻小型甲壳类与蠕虫；遭遇雀鲷骚扰时会把六条腕足藏进沙洞、仅伸出两条黑白条纹腕足摆动模仿剧毒海蛇。
+Habitat_Behavior_en: Primarily inhabits shallow, silty-sand estuary bottoms at depths of 1 to 15 meters within the Coral Triangle (Indonesia, Malaysia, and the Philippines). Active by day across open sand flats, it probes burrows for small crustaceans and worms; when harassed by damselfish, it tucks six arms into a burrow and waves two banded arms in opposite directions to impersonate a venomous sea snake.
+Physical_Characteristics_cn: 成年全长约 60 厘米，腕足极其纤细修长，胴体小巧。体表呈对比鲜明的深褐、纯白与米黄色斑马条纹及斑点，肌肉柔韧度极高，游动时可将八条腕足并拢呈比目鱼状贴底滑行，或张开模仿狮子鱼的飘逸毒鳍。
+Physical_Characteristics_en: Reaching roughly 60 centimeters in total length with a compact mantle and remarkably slender, elongated arms, its skin is patterned with high-contrast dark brown, white, and cream zebra stripes and spots. Extraordinary muscular flexibility allows it to tuck its arms into a flatfish silhouette or flare them like the venomous spines of a lionfish.
+Conservation_Awareness_cn: 拟态章鱼偏爱河口附近的浅海泥沙生境，这类区域极易受到沿海塑料垃圾堆积、港口清淤与化学径流污染的冲击；保护红树林与河口泥沙生态即可守住这位“海洋百变影帝”的家园。
+Conservation_Awareness_en: Mimic Octopuses favor shallow estuarine sand flats that are highly vulnerable to coastal plastic accumulation, dredging, and chemical runoff. Protecting mangrove-estuary ecosystems is essential to preserving the stage of this underwater master of disguise.

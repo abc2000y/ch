@@ -1,0 +1,18 @@
+name_cn: 双带小丑近亲——金透红小丑（金线棘颊雀鲷 / 黄金透红）
+name_en: Gold-flake / Gold-striped Maroon Clownfish (Premnas biaculeatus 金线变型)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 人工繁育成熟物种
+Conservation_Status_en: IUCN Least Concern (LC) · Well-Established Captive-Bred Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 金透红小丑是印度洋—西太平洋热带珊瑚礁常见的小丑鱼变型，深酒红至栗红体表横贯三条亮金黄窄带，专一与奶嘴海葵共生且领地意识强。
+description_en: Gold-striped maroon clownfish is a vivid variant of the maroon clownfish on tropical Indo-West Pacific reefs with three bright golden-yellow bars across a deep maroon to chestnut body, living with bubble-tip anemones with strong territorial defense.
+Consumption_Note_cn: 体长约 8 至 15 厘米（雄鱼较小约 6 至 8 厘米），属极具人气的高颜值海水观赏鱼，不作食用用途。
+Consumption_Note_en: About 8–15 cm long (with smaller males around 6–8 cm); a popular ornamental marine aquarium fish and not used for food.
+Habitat_Behavior_cn: 栖息于印度洋—西太平洋热带珊瑚礁，专一与奶嘴海葵共生，领地意识极强，会勇敢守护自己的海葵家园。
+Habitat_Behavior_en: Inhabits tropical Indo-West Pacific coral reefs in obligate symbiosis with bubble-tip anemones, defending its host anemone assertively.
+Physical_Characteristics_cn: 浑身呈浓郁丝绒般的深酒红至栗红色，身体横贯三条耀眼的亮金黄色窄带，腮盖下缘具尖刺，红金配色富贵亮眼。
+Physical_Characteristics_en: Velvety deep maroon to chestnut body crossed by three bright golden-yellow narrow bars, with spines along the lower gill cover.
+Conservation_Awareness_cn: 野生奶嘴海葵在自然界生长缓慢且易受采捕影响，坚持选择人工繁殖的金透红小丑与人工分株海葵，能有效保护珊瑚礁共生生态。
+Conservation_Awareness_en: Wild bubble-tip anemones grow slowly and face collection pressure, so choosing captive-bred gold-striped maroon clownfish and propagated anemones helps protect reef symbioses.

@@ -1,0 +1,18 @@
+name_cn: 蓝眼黄新娘近亲——金头神仙（金头刺蝶鱼 / 黄头盖刺鱼）
+name_en: Yellowhead Angelfish / Keyhole Angelfish 近亲：蓝头刺蝶鱼 (Centropyge tibicen)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁经典观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Classic Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 金头神仙（蓝头刺蝶鱼）是印度洋—西太平洋珊瑚礁泻湖与外坡常见的小型盖刺鱼，炭黑至午夜蓝体表带体侧纯白圆斑，性格活泼机敏，常贴近珊瑚枝桠与岩缝啃食藻类与微型甲壳类。
+description_en: Keyhole angelfish is a lively dwarf angelfish of reef lagoons and outer slopes across the Indo-West Pacific with a distinct white flank spot on a charcoal to midnight-blue body, grazing algae and micro-crustaceans near coral branches and crevices.
+Consumption_Note_cn: 体长约 10 至 12 厘米，体型小巧侧扁，属常见而耐看的经典海水观赏鱼，不供食用。
+Consumption_Note_en: About 10–12 cm long and laterally compressed; a common classic marine aquarium fish and not for consumption.
+Habitat_Behavior_cn: 广泛栖息于印度洋—西太平洋水深 2 至 35 米的珊瑚礁泻湖与外坡，性格活泼机敏，常贴近珊瑚枝桠与岩缝啃食藻类与微型甲壳类。
+Habitat_Behavior_en: Widespread in reef lagoons and outer slopes at 2–35 m across the Indo-West Pacific; lively and alert, grazing algae and micro-crustaceans near coral branches and crevices.
+Physical_Characteristics_cn: 通体呈深邃浓郁的炭黑至午夜蓝，唯独胸鳍上方与体侧中央点缀着一块醒目的纯白圆斑，尾鳍边缘带细腻淡蓝光泽，黑白对比简练大方。
+Physical_Characteristics_en: Deep charcoal to midnight-blue body marked with a prominent pure-white spot on the upper flank above the pectoral fin and faint blue edging on the tail fin.
+Conservation_Awareness_cn: 保护造礁石珊瑚与礁区微生境、杜绝破坏性捕捞方式，能为这类活力十足的小型神仙鱼留住安全的家园。
+Conservation_Awareness_en: Protecting stony corals and reef microhabitats while avoiding destructive fishing helps keep active dwarf angelfish safe in the wild.

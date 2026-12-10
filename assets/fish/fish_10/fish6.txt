@@ -1,0 +1,18 @@
+name_cn: 火焰神仙近亲——黄眼火尾仙（火尾仙近亲：柠檬火尾仙 / 橙尾刺蝶鱼）
+name_en: Lemonpeel / Flameback 近亲：Fisher's Angelfish (Centropyge fisheri)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 夏威夷及太平洋珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Hawaiian and Pacific Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 黄眼火尾仙（费氏刺蝶鱼）是夏威夷群岛及太平洋中西部珊瑚礁碎石坡常见的小型盖刺鱼，淡橙红至粉橘躯干带细密深色竖纹与鲜亮明黄尾鳍，喜在碎石与珊瑚间啄食微藻与底栖微动物。
+description_en: Fisher's angelfish is a dwarf angelfish of coral-rubble slopes in Hawaii and the central-western Pacific with fine dark vertical lines on a pale orange-red to pinkish-orange body and a bright yellow tail fin, picking microalgae and micro-invertebrates among rubble and corals.
+Consumption_Note_cn: 体长约 6 至 8 厘米，体型小巧紧凑，属精致小型至中型盖刺鱼观赏鱼，无食用价值。
+Consumption_Note_en: About 6–8 cm long with a compact body; a small-to-medium angelfish ornamental species with no culinary value.
+Habitat_Behavior_cn: 分布于夏威夷群岛及太平洋中西部水深 10 至 80 米的珊瑚礁碎石坡与岩礁缝隙，性格相对害羞机敏，喜在碎石与珊瑚间啄食微藻与底栖微动物。
+Habitat_Behavior_en: Found on coral-rubble slopes and reef crevices at 10–80 m in Hawaii and the central-western Pacific; fairly shy and alert, picking microalgae and micro-invertebrates among rubble and corals.
+Physical_Characteristics_cn: 躯干呈温润淡橙红至粉橘色，并分布着细密深色垂直纹路，尾鳍呈鲜亮纯明黄色，眼周环绕淡蓝光泽，清新灵巧。
+Physical_Characteristics_en: Pale orange-red to pinkish-orange body with fine dark vertical lines, a bright pure-yellow tail fin, and faint blue shading around the eye.
+Conservation_Awareness_cn: 珊瑚礁碎石区是许多小型盖刺鱼的天然避风港，规范采捕行为与保护太平洋岛礁生态环境有助于维持其种群稳定。
+Conservation_Awareness_en: Coral rubble zones shelter many dwarf angelfish, so responsible collection rules and Pacific reef habitat protection help maintain population stability.

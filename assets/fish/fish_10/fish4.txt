@@ -1,0 +1,18 @@
+name_cn: 蓝点鳐近亲——豹纹魟（花点魟 / 豹纹鳐）
+name_en: Leopard Whipray / Honeycomb Whipray (Himantura uarnak)
+Protected_cn: 是（部分地区受保护 / IUCN 濒危）
+Protected_en: Yes (Protected in Some Regions / IUCN Endangered)
+Conservation_Status_cn: IUCN 濒危 (EN) · 印太浅海软骨鱼类
+Conservation_Status_en: IUCN Endangered (EN) · Indo-Pacific Shallow-Water Cartilaginous Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 豹纹魟是印度洋—西太平洋浅海沙质底、泻湖与珊瑚礁周边大型的濒危鞭尾魟，黄褐至浅灰菱形体盘密布深棕或黑圆斑与网纹且尾细长如鞭，须严加保护。
+description_en: Leopard whipray is a large endangered whipray of shallow sand bottoms, lagoons, and reef margins across the Indo-West Pacific with dense dark brown or black spots and reticulations on a tan to light-grey disc and a long whip-like tail, requiring strict protection.
+Consumption_Note_cn: 严禁捕食！豹纹魟属国际濒危软骨鱼类，繁殖率低且野外种群面临严重衰退，应严格保护，主要用于大型海洋馆保育展示。
+Consumption_Note_en: Strictly do not harvest! An endangered cartilaginous fish with low reproductive output and declining wild populations; protect strictly and keep mainly for large aquarium conservation displays.
+Habitat_Behavior_cn: 栖息于印度洋—西太平洋水深 1 至 50 米的浅海沙质底、泻湖与珊瑚礁周边，白天常半埋于沙底休息，退潮或夜间游向浅滩觅食贝类、螃蟹与蠕虫。
+Habitat_Behavior_en: Inhabits shallow sand bottoms, lagoons, and reef margins at 1–50 m across the Indo-West Pacific, resting partly buried in sand by day and moving onto shallows on falling tides or at night to eat mollusks, crabs, and worms.
+Physical_Characteristics_cn: 体盘宽可达 1.2 至 1.5 米，菱形扁平背盘呈黄褐至浅灰底色，密布大小均匀的深棕或黑色圆斑与网纹，尾部细长如鞭，游动时如水下飞毯般舒展。
+Physical_Characteristics_en: Disc width reaching about 1.2–1.5 m with a flattened diamond-shaped tan to light-grey disc covered in uniform dark brown or black spots and reticulations and a long whip-like tail.
+Conservation_Awareness_cn: 浅海泻湖与沙质底床是豹纹魟重要的觅食与繁殖场所，杜绝底拖网作业、保护沿海湿地与禁止非法捕捞软骨鱼类，是守护这一濒危物种的关键。
+Conservation_Awareness_en: Shallow lagoons and sand beds serve as important foraging and breeding areas for leopard whiprays, making bans on bottom trawling, wetland protection, and curbing illegal elasmobranch catch vital.

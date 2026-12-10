@@ -1,0 +1,18 @@
+name_cn: 蓝点魔近亲——蓝线魔（蓝纹刻齿雀鲷 / 蓝带雀鲷）
+name_en: Blue-lined Demoiselle (Chrysiptera taupou)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁微型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Micro Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 蓝线魔是印度洋—西太平洋浅海珊瑚礁、碎石区及泻湖边缘常见的小型雀鲷，宝蓝至蓝紫体表绘有细密柔和浅蓝或淡黄波浪纹路，适应力较强并常穿梭觅食浮游动物和藻类。
+description_en: Blue-lined demoiselle is a small damselfish of shallow coral reefs, rubble, and lagoon edges across the Indo-West Pacific with soft pale-blue or yellowish wavy markings over royal-blue to bluish-purple coloration, weaving through crevices and corals to eat zooplankton and algae.
+Consumption_Note_cn: 体长约 6 至 7 厘米，娇小灵动，属常见小型海水观赏鱼，不作为食用鱼。
+Consumption_Note_en: About 6–7 cm long and compact; a common small marine ornamental fish and not used as food.
+Habitat_Behavior_cn: 广泛栖息于印度洋—西太平洋水深 5 至 30 米的珊瑚礁、碎石区及泻湖边缘，适应力较强，常在岩缝与珊瑚丛间穿梭捕食浮游动物和藻类。
+Habitat_Behavior_en: Widespread on coral reefs, rubble, and lagoon margins at 5–30 m across the Indo-West Pacific; fairly adaptable, weaving among crevices and corals to feed on zooplankton and algae.
+Physical_Characteristics_cn: 通体呈深邃优雅的宝蓝至蓝紫色，体侧绘有细密柔和的浅蓝或淡黄波浪纹路，尾鳍边缘带浅色光泽，小巧精致。
+Physical_Characteristics_en: Deep royal-blue to bluish-purple body patterned with soft pale-blue or yellowish wavy lines and pale edging on the tail fin.
+Conservation_Awareness_cn: 浅海珊瑚礁与碎石带是众多小型礁鱼幼体的成长家园，保护近岸浅水生境与减少海洋垃圾能为整片海洋保留生机。
+Conservation_Awareness_en: Shallow coral reefs and rubble zones serve as nurseries for many juvenile reef fishes, so protecting coastal shallows and reducing marine debris sustains marine life.

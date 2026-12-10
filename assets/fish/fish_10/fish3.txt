@@ -1,0 +1,18 @@
+name_cn: 魔鬼炮弹近亲——蓝纹炮弹（青蓝鳞鲀 / 蓝唇鳞鲀）
+name_en: Blue-and-gold Triggerfish / Undulate Triggerfish 近亲：蓝唇鳞鲀 (Pseudobalistes fuscus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁大型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Large Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 蓝纹炮弹（蓝唇鳞鲀）是印度洋—太平洋珊瑚礁泻湖与外坡常见的大型鳞鲀，深褐至青灰底色布满亮蓝或金黄波浪细纹与斑点，性格较独立强悍，喜捕食海胆、贝类与甲壳类。
+description_en: Blue-and-gold triggerfish is a large triggerfish of reef lagoons and outer slopes across the Indo-Pacific covered in fine wavy bright-blue or golden lines and spots over dark brown to slate-grey, foraging independently on sea urchins, mollusks, and crustaceans.
+Consumption_Note_cn: 鳞鲀科大型鱼类外皮坚韧厚重，部分热带海域个体可能含有雪卡毒素，不建议食用，主要用于大型海水水族馆展示。
+Consumption_Note_en: Large triggerfishes have tough, thick skin and may carry ciguatera toxins in some tropical waters; not recommended for eating, kept mainly for large public aquarium displays.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋水深 2 至 50 米的珊瑚礁泻湖与外坡，性格较独立强悍，喜捕食海胆、贝类、甲壳类及珊瑚碎屑。
+Habitat_Behavior_en: Widespread in reef lagoons and outer slopes at 2–50 m across the Indo-Pacific; fairly independent and assertive, preying on sea urchins, mollusks, crustaceans, and coral rubble.
+Physical_Characteristics_cn: 成鱼体长可达 50 至 55 厘米，深褐至青灰底色上布满密集的亮蓝或金黄色波浪细纹与斑点，各鳍边缘点缀醒目亮蓝或亮黄边线，纹理华丽繁复。
+Physical_Characteristics_en: Adults reach about 50–55 cm with dense wavy bright-blue or golden lines and spots over a dark brown to slate-grey body and bright blue or yellow fin margins.
+Conservation_Awareness_cn: 珊瑚礁外坡的复杂洞穴与海胆群落构成了蓝纹炮弹的生存舞台，避免底拖网破坏海底礁体结构有助于保护其栖息地。
+Conservation_Awareness_en: Complex outer-reef caves and urchin communities support blue-and-gold triggerfish, so avoiding bottom trawling that damages reef structure helps protect their habitat.

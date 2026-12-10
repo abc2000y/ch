@@ -1,0 +1,18 @@
+name_cn: 蓝面神仙近亲——黄背神仙（背黄刺蝶鱼 / 黄背盖刺鱼）
+name_en: Yellowback Angelfish (Chaetodontoplus xanthopunctatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁大型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Large Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 黄背神仙是西太平洋珊瑚礁与岩礁区常见的大型盖刺鱼，蓝灰至炭黑体表密布细密亮黄小点且后背及尾鳍呈鲜亮明黄色，喜在礁石斜坡与洞穴附近巡游觅食海绵与被囊动物。
+description_en: Yellowback angelfish is a large angelfish of coral and rocky reefs in the western Pacific featuring fine bright-yellow speckles over a dark blue-grey to charcoal body and a bright yellow rear back and caudal fin while foraging near slopes and caves on sponges and tunicates.
+Consumption_Note_cn: 属珊瑚礁大型盖刺鱼类，主要作为大型海水展示缸观赏鱼，因潜在雪卡毒素蓄积风险且肉质粗韧，不建议食用。
+Consumption_Note_en: A large coral reef angelfish kept mainly for large marine display tanks; not recommended for eating due to potential ciguatera accumulation risk and tough, coarse flesh.
+Habitat_Behavior_cn: 分布于西太平洋水深 5 至 30 米的珊瑚礁与岩礁区，喜在礁石斜坡与洞穴附近巡游，主要以海绵、被囊动物及底栖藻类为食。
+Habitat_Behavior_en: Found on coral and rocky reefs at 5–30 m in the western Pacific, cruising near reef slopes and caves to feed mainly on sponges, tunicates, and benthic algae.
+Physical_Characteristics_cn: 成鱼体长可达 30 厘米左右，头部与躯干呈深邃蓝灰至炭黑色并密布细密亮黄小点，背部后半段及整个尾鳍呈鲜亮明黄色，黑黄点缀对比明快。
+Physical_Characteristics_en: Adults reach about 30 cm with a dark blue-grey to charcoal head and body covered in fine bright-yellow spots and a bright yellow rear back and entire caudal fin.
+Conservation_Awareness_cn: 保护沿海珊瑚礁壁与海绵群落、杜绝使用破坏性捕捞工具，有助于维持黄背神仙在野外的自然生存空间。
+Conservation_Awareness_en: Protecting coastal reef walls and sponge communities while avoiding destructive fishing gear helps sustain wild habitat for yellowback angelfish.

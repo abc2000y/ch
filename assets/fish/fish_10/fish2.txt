@@ -1,0 +1,18 @@
+name_cn: 粉蓝倒吊近亲——粉红尾吊（日本吊 / 粉红刺尾鲷）
+name_en: Japanese Pin-tail Tang / Pinktail Triggerfish 对应刺尾鲷：White-cheeked Surgeonfish 近亲——粉红尾刺尾鲷 (Acanthurus mata)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁大型鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Large Reef Fish
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 粉红尾刺尾鲷是印度洋—太平洋珊瑚礁外坡、水道与近岸礁区常见的大型刺尾鲷，体色随环境与情绪可在深棕、蓝灰与浅褐间变化并具粉红淡紫尾缘，日间活跃啃食藻类与浮游动物。
+description_en: Pale surgeonfish is a large surgeonfish of outer reef slopes, channels, and coastal reefs across the Indo-Pacific whose coloration shifts among dark brown, blue-grey, and pale brown with pinkish-lilac tail margins while feeding on algae and zooplankton by day.
+Consumption_Note_cn: 在部分印太沿海及岛屿地区有传统食用记录，但体型较大、尾柄具锋利骨刺且部分海域存在雪卡毒素蓄积风险，食用需注意安全与来源。
+Consumption_Note_en: Traditionally eaten in parts of Indo-Pacific coasts and islands, though its large size, sharp caudal spines, and potential ciguatera risk in some reefs call for careful sourcing and handling.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋水深 5 至 100 米的珊瑚礁外坡、水道与近岸礁区，白天活跃于中下层水域啃食藻类与浮游动物，夜间多在礁石附近休息。
+Habitat_Behavior_en: Widespread on outer reef slopes, channels, and coastal reefs at 5–100 m across the Indo-Pacific, feeding on algae and zooplankton in mid to lower waters by day and resting near reefs at night.
+Physical_Characteristics_cn: 成鱼体长可达 45 至 50 厘米，流线型体色随环境与情绪可在深棕、蓝灰与浅褐间变化，体侧绘有细密波浪状蓝黄纹路，尾鳍后缘呈柔和粉红至淡紫光泽，优雅沉稳。
+Physical_Characteristics_en: Adults reach about 45–50 cm with a streamlined body shifting among dark brown, blue-grey, and light brown, fine wavy blue-and-yellow flank lines, and a soft pinkish-lilac rear caudal fin margin.
+Conservation_Awareness_cn: 大型刺尾鲷在珊瑚礁生态中承担着重要的藻类控制与物质循环角色，合理规范渔获管理与保护礁区生境对其种群延续至关重要。
+Conservation_Awareness_en: Large surgeonfishes play important roles in algal control and nutrient cycling on reefs, making sound fishery management and reef habitat protection vital for their populations.
