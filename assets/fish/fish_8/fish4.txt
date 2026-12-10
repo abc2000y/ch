@@ -1,0 +1,18 @@
+name_cn: 蓝点箱鲀近亲——牛角箱鲀（角箱鲀）
+name_en: Longhorn Cowfish (Lactoria cornuta)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁大型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Large Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 牛角箱鲀是印度洋—太平洋泻湖海草床与珊瑚礁沙底常见的大型箱鲀，方盒状体型具前后长角，常向沙层吹水翻找底栖无脊椎动物与藻类。
+description_en: Longhorn cowfish is a large boxfish of lagoon seagrass beds and sandy reef bottoms across the Indo-Pacific with a four-sided box body and anterior and posterior horns, blowing jets of sand to uncover benthic invertebrates and algae.
+Consumption_Note_cn: 严重警告：箱鲀科鱼类内脏及受惊时分泌的皮肤黏液含有剧毒“箱鲀毒素”（Ostracitoxin），绝对禁止食用，误食可致严重中毒。
+Consumption_Note_en: Warning: boxfishes contain toxic ostracitoxin in internal organs and stressed skin mucus; never eat them, as ingestion can cause severe poisoning.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋泻湖海草床与珊瑚礁沙质底区，行动缓慢笨拙，常向海底沙层吹出水流以翻找隐藏其中的底栖无脊椎动物与藻类。
+Habitat_Behavior_en: Widespread on lagoon seagrass beds and sandy reef bottoms across the Indo-Pacific; moves slowly and blows water jets at the sand to uncover hidden benthic invertebrates and algae.
+Physical_Characteristics_cn: 成鱼体长可达 40 至 50 厘米，身体呈四棱方盒状，头顶向前伸出一对宛如小牛角的长刺，臀鳍下方亦有一对向后长角，通体金黄点缀荧光蓝斑，呆萌奇特。
+Physical_Characteristics_en: Adults reach about 40–50 cm with a four-sided box-like body, two forward-pointing horns above the eyes, two rear-pointing spines below the anal fin, and golden coloration with blue spots.
+Conservation_Awareness_cn: 浅海海草床与珊瑚泻湖是牛角箱鲀漫步觅食的天然牧场，保护近岸海草床免受填海与污染侵害即可留住这位可爱的“海中萌牛”。
+Conservation_Awareness_en: Shallow seagrass beds and coral lagoons serve as foraging grounds for longhorn cowfish, so protecting coastal seagrass from reclamation and pollution keeps them safe.

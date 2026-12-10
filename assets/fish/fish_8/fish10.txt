@@ -1,0 +1,18 @@
+name_cn: 蓝点颚鱼近亲——白点颚鱼（黄金大头近亲：珍珠颚鱼 / 环带后颌鱼）
+name_en: Pearly Jawfish (Opistognathus aurifrons)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 加勒比海珊瑚礁穴居观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Caribbean Coral Reef Burrowing Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 珍珠颚鱼是佛罗里达、巴哈马及加勒比海珊瑚礁周边沙砾底区常见的小型穴居鱼类，金黄头部配珍珠冰蓝躯干，善用碎珊瑚与贝壳砌筑垂直沙洞。
+description_en: Pearly jawfish is a burrowing fish of sand-rubble reef margins from Florida and the Bahamas to the Caribbean with a golden-yellow head and pearly bluish-white body, lining vertical burrows with coral rubble and shells.
+Consumption_Note_cn: 体长约 8 至 10 厘米，体型小巧修长，属性格呆萌的加勒比海水观赏鱼，不供食用。
+Consumption_Note_en: About 8–10 cm long with a slender, compact body; a calm Caribbean marine aquarium fish and not for consumption.
+Habitat_Behavior_cn: 栖息于佛罗里达、巴哈马及加勒比海珊瑚礁周边的沙砾底区，习惯用嘴衔取碎珊瑚与贝壳精心砌筑垂直沙洞，雄鱼还采用口孵方式孵化鱼卵。
+Habitat_Behavior_en: Inhabits sand-rubble reef margins from Florida and the Bahamas to the Caribbean, carrying coral rubble and shells to build vertical burrows with males mouthbrooding the eggs.
+Physical_Characteristics_cn: 头部闪耀着温润明快的亮金黄色，躯干与宽大鳍条则呈半透明的珍珠冰蓝白色，在海水中宛如一颗会呼吸的夜明珠，大眼睛呆萌可爱。
+Physical_Characteristics_en: Bright golden-yellow head with a pearly bluish-white translucent body and broad fins and large round eyes.
+Conservation_Awareness_cn: 珍珠颚鱼对海底沙砾粒径与洁净度十分敏感，避免海底采砂与破坏性抛锚能有效保护它们精心搭建的地下家园。
+Conservation_Awareness_en: Pearly jawfish rely on clean sand and gravel substrates, so avoiding sand mining and careless anchoring helps protect their burrows.

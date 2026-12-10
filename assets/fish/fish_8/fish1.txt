@@ -1,0 +1,18 @@
+name_cn: 蓝环神仙的远亲——蓝嘴神仙（黑身刺蝶鱼 / 或选可可斯近亲——汤加神仙 / 此处选霸王神仙——科尔特斯神仙鱼）
+name_en: Cortez Angelfish (Pomacanthus zonipectus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 东太平洋珊瑚礁大型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Eastern Pacific Large Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 科尔特斯神仙鱼是加利福尼亚湾至秘鲁沿岸岩礁与珊瑚礁区常见的大型盖刺鱼，银灰与深炭灰鱼体上绘有明黄与黑色弧形横带，常独自或成对巡游觅食海绵与底栖生物。
+description_en: Cortez angelfish is a large angelfish of rocky and coral reefs from the Gulf of California to Peru, marked by curved yellow-and-black bars over silver-grey to charcoal body tones while foraging singly or in pairs on sponges and benthos.
+Consumption_Note_cn: 属东太平洋热带珊瑚礁大型盖刺鱼类，主要作为大型海水展示缸观赏鱼，因潜在雪卡毒素风险且肉质粗糙，不建议食用。
+Consumption_Note_en: A large eastern Pacific tropical reef angelfish kept mainly for large marine display tanks; not recommended for eating due to potential ciguatera risk and tough, coarse flesh.
+Habitat_Behavior_cn: 分布于加利福尼亚湾至秘鲁沿岸水深 3 至 40 米的岩礁与珊瑚礁区，性格大胆好奇，常独自或成对巡游，以海绵、被囊动物、苔藓虫及藻类为食。
+Habitat_Behavior_en: Inhabits rocky and coral reefs at 3–40 m from the Gulf of California to Peru; bold and curious, patrolling singly or in pairs to eat sponges, tunicates, bryozoans, and algae.
+Physical_Characteristics_cn: 成鱼体长可达 40 至 45 厘米，银灰与深炭灰交织的高耸鱼体上绘有明黄色与黑色相间的弧形横带，头部与胸鳍点缀金黄光泽，粗犷中透着华丽。
+Physical_Characteristics_en: Adults reach about 40–45 cm with a tall silver-grey to charcoal body patterned with curved yellow-and-black bars and golden accents on the head and pectoral fins.
+Conservation_Awareness_cn: 东太平洋岩礁生态受厄尔尼诺海水升温影响显著，加强沿岸海洋保护区建设、杜绝非法采捕有助于维护其野外种群。
+Conservation_Awareness_en: Eastern Pacific rocky reefs face El Nino warming impacts, so expanding coastal marine reserves and preventing illegal collection helps sustain wild populations.

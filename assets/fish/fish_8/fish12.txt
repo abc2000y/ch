@@ -1,0 +1,18 @@
+name_cn: 青魔近亲——黄尾蓝魔（金尾刻齿雀鲷）
+name_en: Yellowtail Damselfish (Chrysiptera parasema)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 西太平洋浅礁微型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Western Pacific Shallow Reef Micro Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 黄尾蓝魔是西太平洋受保护泻湖与浅海分枝鹿角珊瑚丛中常见的小型雀鲷，金属电光宝蓝体色配亮金黄尾鳍，性格较温顺并常成小群穿梭觅食。
+description_en: Yellowtail damselfish is a small damselfish of sheltered lagoons and shallow branching staghorn corals in the western Pacific with a metallic electric-blue body and bright yellow tail fin, swimming in small groups with a relatively gentle temperament.
+Consumption_Note_cn: 体长仅 5 至 7 厘米，娇小玲珑，属温和好养的经典小型海水观赏鱼，不作为食用鱼。
+Consumption_Note_en: Only 5–7 cm long and compact; a gentle, popular small marine ornamental fish and not used as food.
+Habitat_Behavior_cn: 广泛栖息于西太平洋受保护的泻湖与浅海分枝状鹿角珊瑚丛中，性格比三间雀温顺许多，常成小群围绕活珊瑚枝桠穿梭捕食浮游动物与藻类。
+Habitat_Behavior_en: Widespread in sheltered lagoons and shallow branching staghorn corals of the western Pacific; calmer than blue devil damselfish, weaving in small groups around live coral branches for zooplankton and algae.
+Physical_Characteristics_cn: 整个头部与躯干闪耀着纯粹浓郁的金属电光宝蓝色，唯独尾鳍与尾柄末端呈鲜亮耀眼的明黄色，宛如夜空中划过的一道金色流星尾焰。
+Physical_Characteristics_en: Pure metallic electric royal-blue head and body with a bright golden-yellow tail fin and rear peduncle like a golden comet trail.
+Conservation_Awareness_cn: 造礁石珊瑚的枝桠间是黄尾蓝魔赖以栖身和产卵的天然庇护所，减少海洋碳排放与塑料污染、保护活珊瑚就能留住这抹灵动蓝金。
+Conservation_Awareness_en: Branching stony corals shelter and serve as spawning sites for yellowtail damselfish, so cutting emissions and marine plastic to protect live corals keeps them thriving.

@@ -1,0 +1,18 @@
+name_cn: 纹身吊近亲——紫面吊（红海黑斑刺尾鲷 / 德氏高鳍刺尾鲷）
+name_en: Desjardini Sailfin Tang / Red Sea Sailfin Tang (Zebrasoma desjardinii)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印度洋及红海大型草食观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indian Ocean and Red Sea Large Herbivorous Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 紫面吊是红海至印度洋珊瑚礁泻湖与外礁坡常见的草食性刺尾鲷，展鳍如巨帆且体侧带明黄条纹与橘黄斑点，日间活跃于浅礁啃食丝状绿藻与大型海藻。
+description_en: Desjardini sailfin tang is a herbivorous surgeonfish of reef lagoons and outer slopes from the Red Sea to the Indian Ocean with broad sail-like fins and yellow bands and orange spots on a dark body, grazing filamentous and macroalgae on shallow reefs by day.
+Consumption_Note_cn: 体长约 25 至 35 厘米（常见观赏期约 15 至 25 厘米），体型侧扁肉薄，属红海与印度洋著名观赏鱼，不作食用用途。
+Consumption_Note_en: About 25–35 cm long (commonly seen at 15–25 cm in aquariums) and laterally compressed with thin flesh; a well-known Red Sea and Indian Ocean aquarium fish and not used for food.
+Habitat_Behavior_cn: 分布于红海至印度洋珊瑚礁泻湖与外礁坡，白天活跃于浅礁区啃食各种丝状绿藻与大型海藻，成鱼常成对巡游。
+Habitat_Behavior_en: Inhabits reef lagoons and outer slopes from the Red Sea to the Indian Ocean, grazing filamentous green algae and macroalgae on shallow reefs by day and often moving in pairs as adults.
+Physical_Characteristics_cn: 展开背鳍与臀鳍时如同一面华丽巨帆，体侧在深棕底色上绘有明黄色垂直宽带与细密橘黄色珍珠斑点，头部点缀繁星般白点，尾鳍深蓝带浅蓝圆点，纹理极其繁复精致。
+Physical_Characteristics_en: Broad sail-like dorsal and anal fins, dark brown body marked with yellow vertical bars and fine orange-yellow spots, white speckles on the head, and a dark blue tail fin with light-blue dots.
+Conservation_Awareness_cn: 德氏大帆吊是印度洋珊瑚礁高效的天然除藻卫士，保护草食鱼群有助于防止珊瑚礁退化为海藻荒漠。
+Conservation_Awareness_en: As an active algae grazer on Indian Ocean reefs, Desjardini sailfin tang helps prevent algal dominance and supports reef health.

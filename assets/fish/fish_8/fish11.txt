@@ -1,0 +1,18 @@
+name_cn: 喷射机近亲——花斑虾虎（天线虾虎 / 丝鳍虾虎）
+name_en: Highfin Red Banded Goby / Barber Pole Goby (Stonogobiops nematodes)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁共生微型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Symbiotic Micro Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 花斑虾虎是印度洋—西太平洋珊瑚礁沙底常见的小型共生虾虎，洁白体表具深红褐斜纹与延长天线状背鳍棘，常与枪虾共居同一沙洞并在洞口站岗。
+description_en: Highfin red banded goby is a small symbiotic goby of coral-reef sand in the Indo-Pacific with reddish-brown diagonal bands on white and an elongated antenna-like first dorsal spine, sharing burrows with snapping shrimp and standing guard at the entrance.
+Consumption_Note_cn: 体长仅 5 至 6 厘米，体型纤巧玲珑，属经典枪虾共生微型海水观赏鱼，无食用价值。
+Consumption_Note_en: Only 5–6 cm long with a slender, delicate build; a classic shrimp-associated micro aquarium fish with no culinary value.
+Habitat_Behavior_cn: 分布于印度洋—西太平洋珊瑚礁沙底，终身与红白相间的枪虾共居同一沙洞——枪虾日夜挖沙维护洞穴，天线虾虎在洞口站岗预警。
+Habitat_Behavior_en: Inhabits coral-reef sand across the Indo-Pacific in partnership with snapping shrimp, which dig and maintain the burrow while the goby keeps watch at the entrance.
+Physical_Characteristics_cn: 洁白修长的身躯上斜向排列着九至十条醒目的深红褐色斑马纹，第一背鳍第一根棘条极度延长如一根笔直洁白的天线，头部带明黄色光泽，精致奇巧。
+Physical_Characteristics_en: Slender white body with nine to ten diagonal reddish-brown bars, a long antenna-like first dorsal fin spine, and yellowish accents on the head.
+Conservation_Awareness_cn: 枪虾与天线虾虎是海洋互利共生的典范，保护近岸洁净珊瑚沙底免受清淤和污染侵害，就能留住这对默契十足的小搭档。
+Conservation_Awareness_en: Goby-shrimp partnerships depend on clean reef sand, so protecting nearshore sand bottoms from dredging and pollution helps preserve their mutualism.

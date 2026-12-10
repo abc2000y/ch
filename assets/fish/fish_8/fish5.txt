@@ -1,0 +1,18 @@
+name_cn: 吸血鬼乌贼（幽灵蛸）
+name_en: Vampire Squid (Vampyroteuthis infernalis)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 远古深海活化石头足类
+Conservation_Status_en: IUCN Least Concern (LC) · Ancient Deep-Sea Relic Cephalopod
+Edible_cn: 否
+Edible_en: No
+description_cn: 吸血鬼乌贼（学名：Vampyroteuthis infernalis），学名直译为“来自地狱的吸血鬼乌贼”，实际上是一种性格温和、以深海有机碎屑（“海洋雪”）为食的远古活化石头足类。它既非真正的乌贼也非章鱼，而是独立属于幽灵蛸目的古老孑遗物种；因深海一片漆黑，它演化出喷射生物发光黏液云而非黑色墨汁的独特防御绝技。
+description_en: The Vampire Squid (Vampyroteuthis infernalis), whose scientific name translates to "vampire squid from hell," is actually a gentle, ancient relic cephalopod that feeds on drifting marine snow. Neither a true squid nor an octopus, it is the sole surviving member of the order Vampyromorphida; in the pitch-black deep sea, it evolved to eject clouds of bioluminescent mucus rather than dark black ink.
+Consumption_Note_cn: 栖息于数百米深的深海低氧带，肌肉含水量极高呈胶冻状，完全不可食用，也不具备商业捕捞价值，仅作深海科学探索与科普展示。
+Consumption_Note_en: Inhabiting deep oxygen-minimum zones hundreds of meters below the surface, its gelatinous, water-rich tissues are completely inedible and have no commercial fishery value, serving solely as a subject of deep-sea exploration and education.
+Habitat_Behavior_cn: 广泛分布于全球热带与温带海洋水深 600 至 1200 米的深海极低氧带（含氧量低至 3% 仍可生存）。日常悬浮在深水中利用两条细长的丝状触须粘捕下沉的浮游生物残骸与有机碎屑；遇险时会将布满肉刺的腕足皮膜向上翻卷包裹全身，呈“菠萝防御姿态”并喷射发光黏液迷惑天敌。
+Habitat_Behavior_en: Distributed worldwide in tropical and temperate oceans at depths of 600 to 1,200 meters within oxygen-minimum zones (surviving at oxygen saturations as low as 3%). It drifts effortlessly, deploying two long retractile filaments to capture sinking marine snow; when threatened, it inverts its webbed arms over its body into a spiky "pineapple posture" and releases glowing mucus.
+Physical_Characteristics_cn: 成年全长约 15 至 30 厘米，通体呈天鹅绒般的深酒红、锈红至暗紫色，八条腕足之间连接着如吸血鬼披风般的黑色皮膜，皮膜内侧排列着柔软肉质尖刺，头顶生有一对小耳状肉鳍，一双占身体比例极高的巨眼在光线折射下闪耀宝石蓝或绯红色光芒。
+Physical_Characteristics_en: Measuring 15 to 30 centimeters in total length, its velvety body ranges from deep burgundy and rust-red to dark purple, with eight arms connected by a black cloak-like web lined with soft fleshy cirri. A pair of ear-like fins sits atop its mantle, and its disproportionately huge eyes gleam gem-blue or crimson depending on ambient light.
+Conservation_Awareness_cn: 吸血鬼乌贼历经数亿年演化留存至今，见证了地球海洋的变迁；随着深海采矿与海洋低氧区扩张，保护深海生态系统免受工业破坏对守护这位“深海活化石”意义重大。
+Conservation_Awareness_en: Having survived largely unchanged for hundreds of millions of years, the Vampire Squid is a living witness to ocean history. Protecting deep-sea ecosystems from industrial deep-sea mining and deoxygenation is vital to safeguarding this ancient relic.

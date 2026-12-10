@@ -1,0 +1,18 @@
+name_cn: 公子小丑近亲——红小丑（白条双锯鱼近亲：鞍斑双锯鱼 / 红鞍小丑）
+name_en: Red Saddleback Clownfish (Amphiprion ephippium)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 东印度洋珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Eastern Indian Ocean Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 红小丑是安达曼海、苏门答腊及爪哇周边浅海珊瑚礁与泻湖常见的小丑鱼，成鱼通体朱红并具黑“马鞍”斑，常与奶嘴海葵或公主海葵共生。
+description_en: Red saddleback clownfish is an anemonefish of shallow reefs and lagoons around the Andaman Sea, Sumatra, and Java with a bright vermilion-red body and dark saddle patch as adults, living with bubble-tip or magnificent anemones.
+Consumption_Note_cn: 体长约 10 至 12 厘米，属经典海水观赏鱼，不作食用用途。
+Consumption_Note_en: About 10–12 cm long; a classic marine ornamental fish and not used for food.
+Habitat_Behavior_cn: 分布于安达曼海、苏门答腊及爪哇周边浅海珊瑚礁与混浊泻湖区，常与奶嘴海葵或公主海葵共生，性格强悍护巢。
+Habitat_Behavior_en: Inhabits shallow reefs and turbid lagoons around the Andaman Sea, Sumatra, and Java with bubble-tip or magnificent anemones, defending its host assertively.
+Physical_Characteristics_cn: 幼鱼期眼后有一道纯白竖带，成年后白带完全褪去，通体转为炽热明亮的朱红色，躯干后半部覆有一大块深邃漆黑的椭圆形“马鞍”大斑，红黑撞色极具张力。
+Physical_Characteristics_en: Juveniles have a white bar behind the eye that fades in adults, leaving a bright vermilion-red body with a large dark oval saddle patch on the rear flank.
+Conservation_Awareness_cn: 野生海葵在自然界寿命极长但再生缓慢，拒绝购买野生采捕海葵、优先选择人工繁育小丑鱼，能从源头守护珊瑚礁共生家园。
+Conservation_Awareness_en: Wild anemones grow slowly despite long lifespans, so avoiding wild-caught anemones and choosing captive-bred clownfish helps protect reef symbioses.

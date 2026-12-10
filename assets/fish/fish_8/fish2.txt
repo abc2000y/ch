@@ -1,0 +1,18 @@
+name_cn: 鸡心倒吊近亲——黑花倒吊（白面刺尾鲷 / 金边吊）
+name_en: Goldrim Tang / Whitecheek Surgeonfish (Acanthurus nigricans)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 太平洋珊瑚礁大型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Pacific Coral Reef Large Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 黑花倒吊是太平洋热带清澈向海珊瑚礁坪与礁坡外缘常见的刺尾鲷，天鹅绒黑褐体色配眼下白斑与亮黄鳍缘，日间常成小群刮食岩石丝状藻类。
+description_en: Goldrim tang is a surgeonfish of clear seaward reef flats and outer slopes on tropical Pacific reefs, featuring a velvety dark brown-black body with a white subocular patch and bright yellow fin bands while grazing filamentous algae in small groups by day.
+Consumption_Note_cn: 体长约 20 至 25 厘米（大型个体近 30 厘米），体型侧扁肉少，属名贵海水观赏鱼，不供食用。
+Consumption_Note_en: About 20–25 cm long (with large individuals near 30 cm) and laterally compressed with little flesh; a prized marine aquarium fish and not for consumption.
+Habitat_Behavior_cn: 广泛栖息于太平洋热带清澈的向海珊瑚礁坪与礁坡外缘，喜水流湍急、含氧量高的水体，日间常成小群巡游刮食岩石表面的丝状藻类。
+Habitat_Behavior_en: Inhabits clear, current-swept, well-oxygenated seaward reef flats and outer slopes across the tropical Pacific, grazing filamentous algae from rock surfaces in small groups by day.
+Physical_Characteristics_cn: 通体呈深邃天鹅绒黑褐色，眼下方有一块醒目的月牙形纯白斑块，背鳍与臀鳍基部镶有亮明黄色宽带，尾鳍纯白并点缀亮黄竖线，对比极具高级感。
+Physical_Characteristics_en: Velvety dark brown-black body with a crescent-shaped white patch below the eye, bright yellow bands along the dorsal and anal fin bases, and a white tail fin with yellow vertical accents.
+Conservation_Awareness_cn: 白面刺尾鲷对海水洁净度与活珊瑚覆盖率要求较高，减少海洋塑料垃圾与沿岸排污是守护这片洁净浅礁的关键。
+Conservation_Awareness_en: Goldrim tangs favor clean water and healthy live coral cover, so curbing marine plastic and coastal runoff helps protect clear shallow reefs.

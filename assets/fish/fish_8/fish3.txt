@@ -1,0 +1,18 @@
+name_cn: 豹纹石斑——七带石斑近亲：老鼠斑（驼背鲈）
+name_en: Humpback Grouper / Panther Grouper (Cromileptes altivelis)
+Protected_cn: 是（部分地区受保护 / IUCN 易危）
+Protected_en: Yes (Protected in Some Regions / IUCN Vulnerable)
+Conservation_Status_cn: IUCN 易危 (VU) · 印太珊瑚礁珍稀石斑鱼类
+Conservation_Status_en: IUCN Vulnerable (VU) · Indo-Pacific Rare Reef Grouper Species
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 老鼠斑是西太平洋及东印度洋清澈泻湖与外海珊瑚礁洞穴中体型较大的易危石斑鱼，体背隆起如驼峰且瓷白体表布满黑圆斑，伏击捕食小鱼与甲壳类。
+description_en: Humpback grouper is a vulnerable large grouper of clear lagoons and outer reef caves in the western Pacific and eastern Indian Ocean with a humped back and black spots on a porcelain-white body, ambushing small fishes and crustaceans.
+Consumption_Note_cn: 虽在传统海鲜市场曾被视为名贵食用鱼（现多为人工养殖供应），但野生种群已列入易危名录且大型野生个体有雪卡毒素隐患，严禁捕食野生个体。
+Consumption_Note_en: Historically prized in seafood markets (now largely supplied via aquaculture), though wild populations are listed as Vulnerable and large wild individuals carry ciguatera risk; do not harvest wild fish.
+Habitat_Behavior_cn: 栖息于西太平洋及东印度洋水深 2 至 40 米的清澈泻湖与外海珊瑚礁洞穴中，游姿独特如波浪起伏，喜伏击捕食小型鱼类与甲壳类。
+Habitat_Behavior_en: Inhabits clear lagoons and outer reef caves at 2–40 m in the western Pacific and eastern Indian Ocean, swimming with a undulating motion to ambush small fishes and crustaceans.
+Physical_Characteristics_cn: 成鱼体长可达 50 至 70 厘米，头部小巧吻部尖长，背部高高隆起如驼峰，通体呈纯净瓷白色并布满大小均匀的漆黑圆斑，宛如水墨波点艺术品。
+Physical_Characteristics_en: Adults reach about 50–70 cm with a small head, pointed snout, strongly humped back, and porcelain-white body covered in uniform jet-black spots.
+Conservation_Awareness_cn: 野生老鼠斑因生长缓慢且曾遭过度捕捞导致野外数量锐减，坚决拒食野生珊瑚礁石斑、保护礁洞栖息地是对它最好的守护。
+Conservation_Awareness_en: Slow growth and past overfishing reduced wild humpback groupers, so avoiding wild grouper consumption and protecting reef caves supports their recovery.

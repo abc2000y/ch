@@ -1,0 +1,18 @@
+name_cn: 丝鳍快闪龙近亲——蓝丝绒龙（蓝头丝鳍隆头鱼 / 仙女龙）
+name_en: Bluehead Fairy Wrasse / Lubbock's Fairy Wrasse (Cirrhilabrus lubbocki)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 西太平洋珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Western Pacific Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 蓝丝绒龙是西太平洋珊瑚礁外坡与碎石区常见的隆头鱼，雄鱼头背电光蓝紫并带黄红渐变，常在礁顶上方成群游弋捕食浮游动物。
+description_en: Lubbock's fairy wrasse is a wrasse of outer reef slopes and rubble zones in the western Pacific, with males showing electric blue-violet upper coloration and yellow-to-coral-red accents while schooling above reefs for zooplankton.
+Consumption_Note_cn: 体长约 8 至 10 厘米，体型纤细轻盈，属绚丽多彩的小型至中型海水观赏鱼，无食用价值。
+Consumption_Note_en: About 8–10 cm long with a slender, light body; a colorful small-to-medium marine ornamental fish with no culinary value.
+Habitat_Behavior_cn: 栖息于西太平洋水深 4 至 40 米的珊瑚礁外坡与碎石区，喜在礁顶上方数米处成群游弋捕食浮游动物，夜间钻入礁缝分泌黏液茧休息。
+Habitat_Behavior_en: Found on outer reef slopes and rubble zones at 4–40 m in the western Pacific, schooling a few meters above the reef to eat zooplankton and sheltering in crevices with a mucus cocoon at night.
+Physical_Characteristics_cn: 雄鱼头部与上半身呈梦幻电光蓝紫色，背部中央燃起一片炽热的明黄色与珊瑚红渐变，腹部银白，各鳍镶有亮蓝边线，宛如水中游动的彩虹。
+Physical_Characteristics_en: Males feature electric blue-violet on the head and upper body with a bright yellow to coral-red mid-back patch, silvery-white belly, and blue-edged fins.
+Conservation_Awareness_cn: 珊瑚礁外坡的浮游动物群落高度依赖洁净的海洋水体，减少近岸陆源污染与塑料排放可守护这些绚丽仙女龙的生存环境。
+Conservation_Awareness_en: Outer-reef zooplankton communities rely on clean marine waters, so reducing coastal runoff and plastic waste helps protect these wrasses.
