@@ -1,0 +1,18 @@
+name_cn: 大白鲨
+name_en: Great White Shark (Carcharodon carcharias)
+Protected_cn: 是（国家二级保护水生野生动物 / CITES 附录 II）
+Protected_en: Yes (Class II National Protected Aquatic Wildlife / CITES Appendix II)
+Conservation_Status_cn: IUCN 易危 (VU) · 国家二级重点保护野生动物 · CITES 附录 II
+Conservation_Status_en: IUCN Vulnerable (VU) · National Class II Protected Wildlife · CITES Appendix II
+Edible_cn: 否
+Edible_en: No
+description_cn: 大白鲨是海洋中极具代表性的大型顶级掠食性软骨鱼类，具备敏锐的嗅觉与电感应能力（劳伦氏壶腹），在维系海洋生态系统食物网平衡中发挥着不可替代的作用。
+description_en: The great white shark is an iconic apex predatory cartilaginous fish equipped with acute olfaction and electroreception (ampullae of Lorenzini), playing a vital role in maintaining marine food-web balance.
+Consumption_Note_cn: 严禁食用与非法捕捞！大白鲨属国家重点保护濒危野生动物及国际贸易管制物种，且作为海洋顶级掠食者，体内极易蓄积高浓度汞等重金属毒素，食用既违法又严重危害健康。
+Consumption_Note_en: Strictly prohibited from consumption and illegal harvest! Protected as a vulnerable and internationally regulated apex predator, it also bioaccumulates high levels of mercury and heavy metals, posing both legal and severe health risks.
+Habitat_Behavior_cn: 广泛分布于全球温带至亚热带近岸大陆架及远洋表层水域，常进行长距离跨洋洄游；幼鲨多以鱼类、鳐类为食，成鲨则捕食海豹、海狮等海洋哺乳动物及大型鱼类。
+Habitat_Behavior_en: Widely distributed across temperate to subtropical coastal shelves and pelagic surface waters worldwide, undertaking long-distance oceanic migrations; juveniles feed mainly on fishes and rays, while adults prey on pinnipeds and large fishes.
+Physical_Characteristics_cn: 成鱼体长通常可达 4 至 6 米，呈流线型纺锤状躯体，背部呈石板灰至蓝灰色，腹部纯白形成经典“反荫蔽”保护色；吻部圆锥形，口内排列数排锯齿状三角形锋利牙齿，尾鳍呈强健的新月形。
+Physical_Characteristics_en: Adults typically reach 4–6 m with a streamlined fusiform body displaying slate-grey to bluish-grey upperparts and a stark white belly (countershading), a conical snout, rows of serrated triangular teeth, and a powerful crescent-shaped caudal fin.
+Conservation_Awareness_cn: 大白鲨性成熟晚、繁殖周期长且产仔数少，极易受到兼捕与鱼翅贸易威胁；坚决拒食鱼翅及相关制品、支持海洋保护区与减少渔网误捕，是守护这位“海洋顶级卫士”的关键。
+Conservation_Awareness_en: Late maturity, long reproductive cycles, and small litter sizes make great white sharks vulnerable to bycatch and the fin trade; refusing shark fin products, supporting marine protected areas, and reducing net bycatch are essential to conserve this apex guardian.

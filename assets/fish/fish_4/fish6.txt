@@ -1,0 +1,18 @@
+name_cn: 珍珠宝马（蓝嘴新娘 / 蓝吻刺蝶鱼）
+name_en: Blue-lip Angelfish / Flagfin Angelfish (Apolemichthys trimaculatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印度洋—太平洋珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 珍珠宝马是印度洋—西太平洋较深珊瑚礁外坡与陡壁常见的小型至中型盖刺鱼，金黄体色配电光蓝唇与头顶黑斑，性情温和。
+description_en: Blue-lip angelfish is a calm small-to-medium angelfish of outer reef slopes and drop-offs in the Indo-West Pacific, combining golden-yellow coloration with electric-blue lips and a crown spot.
+Consumption_Note_cn: 体长约 20 至 25 厘米，体型侧扁肉薄，属高颜值海水观赏鱼，不供食用。
+Consumption_Note_en: About 20–25 cm long and laterally compressed with little flesh; a colorful marine ornamental fish and not for consumption.
+Habitat_Behavior_cn: 分布于印度洋—西太平洋水深 10 至 40 米的珊瑚礁外坡与陡壁，性格温和沉稳，常单独或成小群在礁壁巡游啄食海绵与被囊动物。
+Habitat_Behavior_en: Found on outer reef slopes and drop-offs at 10–40 m across the Indo-West Pacific; calm and gentle, patrolling reef walls singly or in small groups to pick sponges and tunicates.
+Physical_Characteristics_cn: 通体覆盖纯净耀眼的金黄色鳞片，头顶中央点缀一枚深色斑点，最迷人的是拥有一双饱满的电光蓝色“厚嘴唇”与亮蓝眼影，尾鳍边缘镶有宽黑带。
+Physical_Characteristics_en: Bright golden-yellow scales overall with a dark spot on top of the head, full electric-blue "lips" and blue eye shading, and a broad black band along the tail fin margin.
+Conservation_Awareness_cn: 深水珊瑚礁壁的海绵群落生长周期漫长，避免潜水设备刮碰礁壁、保护原生底栖生态能让这些优雅的“蓝唇美人”长久栖息。
+Conservation_Awareness_en: Deep reef-wall sponge communities grow slowly; avoiding gear contact with reef walls and protecting native benthos helps keep these angelfish thriving.

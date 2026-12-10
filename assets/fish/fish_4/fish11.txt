@@ -1,0 +1,18 @@
+name_cn: 喷射机（双色虾虎 / 双色异齿鳚）
+name_en: Bicolor Blenny (Ecsenius bicolor)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁小型底栖观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Small Benthic Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 喷射机是印度洋—太平洋浅海珊瑚礁与碎珊瑚区常见的小型鳚类，前深后橘双色分明，常倒退躲入小孔洞中探头观察并啃食微藻。
+description_en: Bicolor blenny is a small blenny of shallow Indo-Pacific reefs and coral rubble with a charcoal-blue front and orange-yellow rear, backing into small holes to watch and graze microalgae.
+Consumption_Note_cn: 体长约 8 至 10 厘米，体型细长娇小，属趣味十足的小型海水观赏鱼，无食用价值。
+Consumption_Note_en: About 8–10 cm long and slender; a lively small marine aquarium fish with no culinary value.
+Habitat_Behavior_cn: 栖息于印度洋—太平洋浅海珊瑚礁与碎珊瑚区，喜欢将身体倒退塞进珊瑚礁的小孔洞中，只露出一颗小脑袋四处张望，以啃食礁石表面的微藻与碎屑为食。
+Habitat_Behavior_en: Inhabits shallow coral reefs and coral rubble in the Indo-Pacific, backing tail-first into small holes with just its head poking out while grazing microalgae and detritus on rock surfaces.
+Physical_Characteristics_cn: 身体前半部分呈深邃炭蓝灰色，后半部分及尾鳍则突然转为亮丽的橘黄色，上下二分撞色极具个性，眼周点缀细腻淡蓝纹路。
+Physical_Characteristics_en: Deep charcoal blue-grey anterior body shifting abruptly to bright orange-yellow on the rear body and tail fin, with fine pale-blue lines around the eyes.
+Conservation_Awareness_cn: 珊瑚礁表面天然的小孔洞与死珊瑚骨架是许多小型鳚科鱼类的避风港，保持海底原生环境完整就能为它们留住安心的小屋。
+Conservation_Awareness_en: Natural holes and dead coral skeletons on reefs shelter small blennies, so keeping native reef structure intact preserves their homes.

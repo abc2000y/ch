@@ -1,0 +1,18 @@
+name_cn: 蓝点颚鱼（大头虾虎 / 黄金大头）
+name_en: Blue-spotted Jawfish (Opistognathus rosenblatti)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 东太平洋特有穴居鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Eastern Pacific Endemic Burrowing Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 蓝点颚鱼是加利福尼亚湾及东太平洋珊瑚礁与碎石沙底交界处的特有穴居小鱼，善用口衔石壳筑洞并在洞口警戒，体色明黄带电光蓝点。
+description_en: Blue-spotted jawfish is a burrowing fish endemic to the Gulf of California and eastern Pacific sand-rubble reef edges, building vertical burrows with stones and shells and sporting electric-blue spots on a yellow-orange body.
+Consumption_Note_cn: 体长约 8 至 10 厘米，体型小巧独特，属高颜值穴居海水观赏鱼，不供食用。
+Consumption_Note_en: About 8–10 cm long with a compact, distinctive form; a burrow-dwelling marine aquarium fish with no food value and not for eating.
+Habitat_Behavior_cn: 仅分布于加利福尼亚湾及东太平洋珊瑚礁与碎石沙底交界处，习惯用大嘴衔来小石子和贝壳精心构筑垂直地洞，常将半个脑袋探出洞口警惕张望。
+Habitat_Behavior_en: Restricted to the Gulf of California and eastern Pacific sand-rubble reef margins, using its large mouth to carry pebbles and shells for vertical burrows and watching alertly from the opening.
+Physical_Characteristics_cn: 头部与前躯呈明艳金黄色，向后过渡为温润橙褐色，全身上下密布璀璨发光的电光蓝色圆点，一双圆溜溜的大眼睛居于头顶，神态机警呆萌。
+Physical_Characteristics_en: Bright golden-yellow head and anterior body grading to warm orange-brown behind, covered in glowing electric-blue spots with large round eyes set high on the head.
+Conservation_Awareness_cn: 蓝点颚鱼分布海域狭窄且对底质环境要求高，规范采捕配额与保护加利福尼亚湾浅海碎石底栖生境对其种群延续至关重要。
+Conservation_Awareness_en: With a narrow range and specific bottom requirements, harvest quotas and protecting shallow sand-rubble habitats in the Gulf of California are vital for its persistence.

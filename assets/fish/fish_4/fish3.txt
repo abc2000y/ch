@@ -1,0 +1,18 @@
+name_cn: 橙波纹吊（红海橙波纹刺尾鲷）
+name_en: Orange-band Surgeonfish (Acanthurus olivaceus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 太平洋珊瑚礁常见鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Common Pacific Coral Reef Fish
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 橙波纹吊是太平洋热带珊瑚礁沙砾混合区与泻湖外坡常见的刺尾鲷，体色前后灰褐渐变并具亮橙镶蓝横纹，可清理砂质表面藻膜。
+description_en: Orange-band surgeonfish is a common surgeonfish of sand-rubble zones and outer lagoons on Pacific reefs, grading from light grey-brown to charcoal with a bright orange-and-blue bar and grazing surface algal films.
+Consumption_Note_cn: 在太平洋岛屿部分地区有传统捕食记录，但尾柄两侧各有一枚可竖起的锐利骨刺，且部分海域有雪卡毒素风险，通常不作常规食用推荐。
+Consumption_Note_en: Traditionally harvested in some Pacific islands, but not generally recommended as a routine food fish due to sharp erectable caudal spines and potential ciguatera risk in certain areas.
+Habitat_Behavior_cn: 栖息于太平洋热带珊瑚礁沙砾混合区与泻湖外坡，常成群巡游于开阔沙底与礁缘之间，吞食沙表硅藻、微藻及有机碎屑。
+Habitat_Behavior_en: Inhabits sand-rubble zones and outer lagoons of tropical Pacific reefs, cruising in schools between open sand and reef edges while ingesting surface diatoms, microalgae, and detritus.
+Physical_Characteristics_cn: 成鱼体长可达 30 至 35 厘米，前半身呈温润浅灰褐色，后半身转为深邃炭灰色，鳃盖后方绘有一道极具张力的亮橙色镶蓝边水平粗纹，简约大气。
+Physical_Characteristics_en: Adults reach about 30–35 cm, grading from warm light grey-brown anteriorly to charcoal-grey posteriorly, with a bold bright-orange horizontal bar edged in blue behind the gill cover.
+Conservation_Awareness_cn: 橙波纹吊承担着清理礁区砂质表面藻膜的重要生态功能，维持珊瑚礁与周边沙质生境的连通性对其种群繁衍十分重要。
+Conservation_Awareness_en: Orange-band surgeonfish help clear algal films from reef sand surfaces, making habitat connectivity between reefs and adjacent sandy zones important for their populations.

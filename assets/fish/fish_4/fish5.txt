@@ -1,0 +1,18 @@
+name_cn: 莱氏拟乌贼（软丝 / 大鳍礁鱿）
+name_en: Bigfin Reef Squid (Sepioteuthis lessoniana)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太浅海标志性头足类
+Conservation_Status_en: IUCN Least Concern (LC) · Iconic Indo-Pacific Shallow-Water Cephalopod
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 莱氏拟乌贼（学名：Sepioteuthis lessoniana），俗称“软丝”，是印度洋—西太平洋珊瑚礁与近岸水域极具观赏性与经济价值的头足类。它拥有几乎贯穿全身的宽大菱形肉鳍，游动时如同展开半透明双翼的水下飞碟，夜间灯光照射下体表还会闪烁璀璨如星辰的霓虹蓝绿光点。
+description_en: The Bigfin Reef Squid (Sepioteuthis lessoniana) is an iconic, visually captivating cephalopod inhabiting coral reefs and coastal waters of the Indo-West Pacific. Characterized by wide, diamond-shaped fins spanning nearly the entire length of its mantle, it glides like a translucent underwater saucer and shimmers with iridescent blue-green spots under underwater lights at night.
+Consumption_Note_cn: 肉质细腻甘甜、口感柔嫩弹牙，在东亚及东南亚海域被视为顶级食用鱿鱼之一，常用于刺身、清蒸或铁板烧；烹饪前需抽出背部透明角质内壳（羽状壳）并清理内脏与墨囊。
+Consumption_Note_en: Prized across East and Southeast Asia for its sweet, tender, yet crisp texture, it is considered a premier culinary squid for sashimi, steaming, or grilling. Remove the transparent chitinous gladius (pen), viscera, and ink sac prior to preparation.
+Habitat_Behavior_cn: 广泛栖息于红海、印度洋至西太平洋水深 1 至 100 米的清澈珊瑚礁斜坡、海草床与岩礁近岸区。常成小群悬浮在礁顶上方水层中，白天优雅巡游，夜间趋光性强，利用两条长触腕闪电般弹出捕捉小鱼与虾类。
+Habitat_Behavior_en: Widely distributed from the Red Sea and Indian Ocean to the Western Pacific at depths of 1 to 100 meters over coral reef slopes, seagrass beds, and rocky shores. Often hovering in small schools above reef crests by day and drawn to light at night, it launches two elongated feeding tentacles to snatch small fish and shrimp.
+Physical_Characteristics_cn: 成年胴长约 20 至 35 厘米，宽大的椭圆形肉鳍几乎包裹整个胴体，使其外形介于乌贼与鱿鱼之间。通体半透明如水晶，体表布满可瞬间变色的红褐、琥珀金与电光绿色素斑，一双大眼睛散发孔雀蓝绿色金属光泽。
+Physical_Characteristics_en: Growing to a mantle length of 20–35 centimeters, its broad oval fins wrap nearly the entire mantle, giving it a silhouette intermediate between cuttlefish and squid. Its crystal-translucent body is speckled with rapidly shifting reddish-brown, amber, and electric-green chromatophores, paired with large eyes gleaming with peacock blue-green iridescence.
+Conservation_Awareness_cn: 莱氏拟乌贼习惯将白色胶囊状卵串附着在珊瑚枝桠或海草基部孵化，杜绝破坏性近岸捕捞、保护珊瑚礁产卵微生境，才能让这群优雅的“水下水晶飞碟”年年回归。
+Conservation_Awareness_en: Bigfin Reef Squids attach white, capsule-like egg strings to coral branches and seagrass bases. Curbing destructive coastal fishing and protecting reef spawning microhabitats ensure these graceful "crystal saucers" return each year.

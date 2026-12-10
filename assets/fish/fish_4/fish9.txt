@@ -1,0 +1,18 @@
+name_cn: 双带小丑鱼（克氏双锯鱼）
+name_en: Clark's Clownfish (Amphiprion clarkii)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 人工繁育成熟物种
+Conservation_Status_en: IUCN Least Concern (LC) · Well-Established Captive-Bred Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 双带小丑鱼是分布范围最广的小丑鱼之一，遍及印度洋—西太平洋热带珊瑚礁，可与多种海葵共生且适应力较强。
+description_en: Clark's clownfish is among the most widely distributed anemonefishes across tropical Indo-Pacific reefs, associating with many anemone species with broad adaptability.
+Consumption_Note_cn: 体长约 8 至 12 厘米，属经典海水观赏鱼，不作食用用途。
+Consumption_Note_en: About 8–12 cm long; a classic marine ornamental fish and not used for food.
+Habitat_Behavior_cn: 分布范围最广的小丑鱼之一，遍及印度洋—西太平洋热带珊瑚礁，能与多达十种不同海葵建立共生关系，适应力强且游姿活泼。
+Habitat_Behavior_en: One of the widest-ranging clownfishes across tropical Indo-Pacific reefs, forming symbioses with up to ten anemone species with lively swimming and broad adaptability.
+Physical_Characteristics_cn: 躯干呈对比鲜明的深黑褐色与亮橙黄色渐变，身体横贯两条宽阔雪白垂直条纹，尾鳍呈纯净明黄色，整体配色明快利落。
+Physical_Characteristics_en: Contrasting dark brownish-black to bright orange-yellow body crossed by two broad pure-white vertical bars and a bright yellow tail fin for a crisp look.
+Conservation_Awareness_cn: 野生海葵一旦被过度采捕极难恢复，坚持选购人工繁育的双带小丑鱼、拒买野生海葵，是每位海洋爱好者都能践行的生态保护行动。
+Conservation_Awareness_en: Wild anemones recover slowly if overcollected; choosing captive-bred Clark's clownfish and skipping wild anemones is a practical step for reef conservation.

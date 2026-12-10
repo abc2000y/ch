@@ -1,0 +1,18 @@
+name_cn: 鬼王（玫瑰叶鲷 / 丝鳍天竺鲷）
+name_en: Banggai Cardinalfish (Pterapogon kauderni)
+Protected_cn: 是（CITES 附录 II 管制物种）
+Protected_en: Yes (CITES Appendix II Listed Species)
+Conservation_Status_cn: IUCN 濒危 (EN) · CITES 附录 II 国际贸易管制物种
+Conservation_Status_en: IUCN Endangered (EN) · CITES Appendix II Internationally Regulated Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 鬼王是原产印度尼西亚邦盖群岛的濒危小型天竺鲷，黑白条纹与飘逸燕尾鳍极具辨识度，雄鱼具口孵习性，现应优先选择人工繁育来源。
+description_en: Banggai cardinalfish is an endangered small cardinalfish native to Indonesia's Banggai Archipelago, recognizable by bold black-and-white bars and flowing fin filaments with paternal mouthbrooding and a focus on captive-bred sources.
+Consumption_Note_cn: 体长约 6 至 8 厘米，体型小巧精致，属受国际公约保护的濒危海水观赏鱼，严禁食用及非法野生捕捞。
+Consumption_Note_en: About 6–8 cm long with a small, delicate build; an endangered marine ornamental fish under international regulation, strictly prohibited for food or illegal wild harvest.
+Habitat_Behavior_cn: 野生种群仅狭域分布于印度尼西亚邦盖群岛的浅海海草床与珊瑚碎石区，白天常成群躲藏在长刺海胆的长刺间或海葵旁寻求庇护，雄鱼采用口孵方式孵化鱼卵。
+Habitat_Behavior_en: Wild populations are restricted to shallow seagrass beds and coral rubble in Indonesia's Banggai Archipelago, schooling by day near sea urchin spines or anemones with males brooding eggs in their mouths.
+Physical_Characteristics_cn: 银白底色上横贯三条醒目的漆黑垂直条纹，第二背鳍、臀鳍及深叉尾鳍极度延长如燕尾丝带，黑边鳍条上点缀珍珠般纯白圆点，宛如优雅的黑白礼服舞者。
+Physical_Characteristics_en: Silvery-white body with three bold jet-black vertical bars, elongated swallowtail-like second dorsal, anal, and deeply forked caudal fins, and pearl-white spots along dark fin margins.
+Conservation_Awareness_cn: 因原产地极度狭窄、口孵繁殖率低且曾遭过度商业捕捞，野生鬼王已列入濒危名录；如今人工繁育技术已十分成熟，请务必只选择有合法溯源的人工繁育个体，拒绝野生捕捞。
+Conservation_Awareness_en: Narrow range, low mouthbrooding output, and past collection led to endangered status; since captive breeding is well established, choose legally traceable captive-bred individuals and avoid wild harvest.

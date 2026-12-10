@@ -1,0 +1,18 @@
+name_cn: 七夕斗鱼（彗星鱼 / 丽鮨）
+name_en: Comet / Marine Betta (Calloplesiops altivelis)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁夜行性观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Nocturnal Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 七夕斗鱼是印度洋—太平洋珊瑚礁洞穴与岩缝中极具观赏特色的夜行性鱼类，黑白星点与假眼斑显著，遇险时可拟态海鳝吓退天敌。
+description_en: Comet is a distinctive nocturnal reef fish of Indo-Pacific caves and crevices, marked by white star-like dots and a false eyespot and capable of mimicking a moray eel when threatened.
+Consumption_Note_cn: 体长约 15 至 20 厘米，体型修长柔美，属名贵海水观赏鱼，不作食用用途。
+Consumption_Note_en: About 15–20 cm long with a slender, graceful build; a prized marine aquarium fish and not used for food.
+Habitat_Behavior_cn: 栖息于印度洋—太平洋珊瑚礁洞穴与岩缝阴影中，昼伏夜出，遇到危险时会把头部藏进洞穴、将带有大眼斑的后半身与宽大尾鳍露在洞外，拟态成剧毒海鳝以吓退天敌。
+Habitat_Behavior_en: Lives in shaded caves and crevices on Indo-Pacific coral reefs, active mostly at night; when threatened it hides its head inside and exposes its ocellated rear and broad tail to mimic a moray eel.
+Physical_Characteristics_cn: 通体呈深邃天鹅绒黑褐色，从头到尾密布璀璨如繁星的纯白珍珠圆点，背鳍后方有一枚镶蓝边的黑色假眼斑，各鳍宽大如拖尾礼服。
+Physical_Characteristics_en: Velvety dark brown-black body covered from head to tail in pearl-white spots, a blue-ringed black false eyespot on the rear dorsal fin, and broad flowing fins.
+Conservation_Awareness_cn: 七夕斗鱼如今已有成功的人工繁育个体，优先选择人工繁殖鱼只不仅体质更强健，也能有效保护野外礁洞中的原生态种群。
+Conservation_Awareness_en: Captive breeding is now available for comets; choosing captive-bred individuals supports healthier aquarium fish and helps protect wild reef-cave populations.

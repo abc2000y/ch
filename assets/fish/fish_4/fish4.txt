@@ -1,0 +1,18 @@
+name_cn: 魔鬼炮弹（红牙鳞鲀 / 蓝纹鳞鲀）
+name_en: Redtoothed Triggerfish (Odonus niger)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁大型群游观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Large Schooling Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 魔鬼炮弹是印度洋—太平洋向海珊瑚礁外坡常见的群游型大型鳞鲀，体色深蓝紫至孔雀蓝并露红牙，常在礁石缝隙中用硬棘卡住栖身。
+description_en: Redtoothed triggerfish is a schooling large triggerfish of seaward outer reef slopes in the Indo-Pacific, notable for deep blue-purple to peacock-blue coloration, red teeth, and locking into crevices with its dorsal spine.
+Consumption_Note_cn: 鳞鲀科鱼类外皮厚韧如盔甲，部分热带珊瑚礁个体含有雪卡毒素，不建议食用，主要用于大型海水鱼展示缸观赏。
+Consumption_Note_en: Triggerfishes have tough armor-like skin and may carry ciguatera toxins in some tropical reefs; not recommended for eating, kept mainly in large marine display tanks.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋水流强劲的向海珊瑚礁外坡，常成群悬浮于中上层水体迎流捕食浮游动物，受惊时迅速退入礁石缝隙并用背鳍硬棘卡住洞壁。
+Habitat_Behavior_en: Widespread on current-swept seaward outer reef slopes of the Indo-Pacific, schooling in midwater into the current for zooplankton and backing into crevices to lock in with its dorsal spine when alarmed.
+Physical_Characteristics_cn: 成鱼体长可达 35 至 50 厘米，通体呈深邃的蓝紫色至孔雀蓝，随光线折射呈现迷幻紫蓝光泽，上下颌露出一对标志性的亮红色尖牙，尾鳍上下叶拉出长丝。
+Physical_Characteristics_en: Adults reach about 35–50 cm with deep blue-purple to peacock-blue coloration shifting in light, prominent red teeth, and elongated filaments on the upper and lower caudal fin lobes.
+Conservation_Awareness_cn: 魔鬼炮弹依靠珊瑚礁外坡的复杂洞穴夜间栖身，规范潜水活动、杜绝炸鱼与底拖网破坏礁体结构是保护其家园的根本。
+Conservation_Awareness_en: Redtoothed triggerfish rely on complex outer-reef crevices for shelter, making responsible diving and preventing blast fishing or trawling essential to protect their habitat.

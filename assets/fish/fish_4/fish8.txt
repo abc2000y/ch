@@ -1,0 +1,18 @@
+name_cn: 医生鱼（飘飘 / 裂唇鱼）
+name_en: Bluestreak Cleaner Wrasse (Labroides dimidiatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁关键生态物种
+Conservation_Status_en: IUCN Least Concern (LC) · Key Coral Reef Ecological Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 医生鱼是印度洋—太平洋珊瑚礁中重要的“清洁”鱼类，在固定清洁站为多种礁鱼清理寄生虫与死皮，对维护礁区鱼群健康意义重大。
+description_en: Bluestreak cleaner wrasse is a key cleaning fish of Indo-Pacific coral reefs that removes parasites and dead tissue from client fishes at fixed stations, supporting reef fish health.
+Consumption_Note_cn: 体长约 10 至 14 厘米，体型纤细小巧，是珊瑚礁不可或缺的“海洋医生”，绝对不应捕食或滥捕。
+Consumption_Note_en: About 10–14 cm long with a slender small body; a vital reef "doctor" that should never be eaten or overharvested.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋珊瑚礁区，在固定礁石区域设立“清洁站”，通过独特的上下波浪式舞姿吸引石斑鱼、神仙鱼甚至鳐鱼前来，为其啄食体表寄生虫与死皮。
+Habitat_Behavior_en: Widespread across Indo-Pacific coral reefs, maintaining "cleaning stations" and using a bobbing dance to attract groupers, angelfish, and rays while picking ectoparasites and dead skin.
+Physical_Characteristics_cn: 头部呈淡金黄色，躯干银白至淡蓝，一道宽阔漆黑的纵带从吻尖贯穿眼睛直达尾鳍末端并逐渐加宽，体态轻盈灵动。
+Physical_Characteristics_en: Pale golden-yellow head, silvery-white to pale-blue body, and a broad jet-black stripe running from the snout through the eye and widening to the tip of the tail fin.
+Conservation_Awareness_cn: 科学研究表明，若珊瑚礁缺少医生鱼，大型礁鱼会因寄生虫滋生而大幅减少或迁离；保护医生鱼就是守护整片珊瑚礁的“医疗系统”。
+Conservation_Awareness_en: Studies show that losing cleaner wrasses can reduce or displace larger reef fishes due to parasites, so protecting them helps keep the reef's natural health system intact.

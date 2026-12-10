@@ -1,0 +1,18 @@
+name_cn: 纳氏鹞鲼（斑点鹰鳐 / 雪花鸭嘴燕魟）
+name_en: Spotted Eagle Ray (Aetobatus narinari)
+Protected_cn: 是（部分地区受保护 / IUCN 濒危）
+Protected_en: Yes (Protected in certain regions / IUCN Endangered)
+Conservation_Status_cn: IUCN 濒危 (EN) · CITES 附录 II 国际贸易管制物种
+Conservation_Status_en: IUCN Endangered (EN) · CITES Appendix II Regulated Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 纳氏鹞鲼（学名：Aetobatus narinari），俗称斑点鹰鳐或雪花鸭嘴燕魟，是一种广泛分布于全球热带与暖温带浅海及珊瑚礁周边的大型软骨鱼类。它以深邃背盘上宛如夜空繁星般的白色圆斑，以及如鸟翼般优雅舒展的胸鳍而闻名。作为软骨鱼类，其繁殖周期漫长、每胎产仔数量极少，因过度捕捞与沿海栖息地退化，已被世界自然保护联盟（IUCN）列为濒危物种并纳入《濒危野生动植物种国际贸易公约》（CITES）附录 II 严格管控。
+description_en: The Spotted Eagle Ray (Aetobatus narinari) is a large cartilaginous fish inhabiting tropical and warm-temperate shallow coastal waters and coral reef perimeters worldwide. Renowned for its dark dorsal disc adorned with starry white spots and graceful, wing-like pectoral fins, it glides effortlessly through the water column. Like other rays, it has a slow reproductive rate with very few pups per litter. Due to overfishing and coastal habitat degradation, it is listed as Endangered (EN) on the IUCN Red List and regulated under CITES Appendix II.
+Consumption_Note_cn: 严禁捕食！纳氏鹞鲼属于国际濒危软骨鱼类，野外种群数量持续下降且尾部基部生有带毒刺棘，既受国际公约与多国法规保护，也不具备常规食用安全性。
+Consumption_Note_en: Do not consume! The Spotted Eagle Ray is an internationally endangered cartilaginous species with declining wild populations and venomous spines at the base of its tail. Protected by international conventions and regional laws, it must not be harvested or eaten.
+Habitat_Behavior_cn: 栖息于印度洋—太平洋及大西洋热带与暖温带水深 1 至 80 米的珊瑚礁外坡、泻湖与开阔沙泥底海域。常独自或结成松散群体在近水面至中层水体巡游，偶尔会跃出水面；觅食时利用扁平如鸭嘴的吻部掘开海底沙层，以强健的齿板咬碎并捕食蛤蜊、牡蛎、海螺、螃蟹与虾类。
+Habitat_Behavior_en: Inhabits coral reef slopes, lagoons, and open sandy or muddy coastal waters from 1 to 80 meters deep across tropical and warm-temperate oceans. Often seen cruising solitarily or in loose schools in the water column and occasionally leaping clear of the surface. It uses its flat, duck-bill-like snout to dig into sandy bottoms and powerful tooth plates to crush clams, oysters, whelks, crabs, and shrimp.
+Physical_Characteristics_cn: 体盘宽可达 1.5 至 2.5 米（含细长鞭状尾全长可达 4 至 5 米），身体呈宽阔优雅的菱形扁平状，胸鳍尖端向两侧大幅延伸如飞鸟双翼。背部呈深蓝黑、深褐或炭灰色，密布大小均匀的纯白圆斑与环状星点，腹部洁白；头部前端突出如鸭嘴，尾部细长如鞭且基部生有 1 至 5 根带锯齿的毒刺。
+Physical_Characteristics_en: Possesses a broad, diamond-shaped disc reaching 1.5 to 2.5 meters in width (up to 4–5 meters in total length including its whip-like tail), with pointed pectoral fins extending like bird wings. The dark blue-black, deep brown, or charcoal dorsal surface is covered in uniform white spots and rings, contrasting with a pure white underside. Its protruding snout resembles a duck's bill, and its long whip-like tail bears 1 to 5 venomous serrated spines near the base.
+Conservation_Awareness_cn: 纳氏鹞鲼是珊瑚礁与浅海生态系统中极具观赏与生态价值的“水中飞鸟”，但其慢生长、低繁殖的生物学特性使其极难从渔业捕捞中恢复。坚决拒食、拒买鳐鱼制品，支持海洋保护区建设并杜绝沿海底拖网作业，才能让这些优雅的星空翼鳐继续在蔚蓝大海中自由翱翔。
+Conservation_Awareness_en: Revered as graceful "birds of the sea," Spotted Eagle Rays are ecologically vital to coral reef and coastal ecosystems, yet their slow growth and low reproductive output make them highly vulnerable to fishing pressure. Refusing ray products, supporting marine protected areas, and curbing coastal bottom trawling are essential to keeping these starry-winged rays gliding through our oceans.
