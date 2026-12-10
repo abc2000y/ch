@@ -2570,14 +2570,17 @@
                     }
                     return FISH_SPECIES[Math.floor(Math.random() * FISH_SPECIES.length)];
                 }
-                const weighted = [];
-                for (const sp of FISH_SPECIES) {
-                    const mult = (isHarpoonMode && sp.sizeTier === 'large') ? 2.2 : 1.0;
-                    const edibleMult = isStage4 && EDIBLE_FISH_IDS.has(sp.id) ? 4.0 : 1.0;
-                    const weight = Math.max(1, Math.round((sp.jumpProb || 0.3) * 10 * mult * edibleMult));
-                    for (let w = 0; w < weight; w++) weighted.push(sp);
+                // Jumping fish are selected evenly across size tiers and gear.
+                // Keep the special edible-fish preference in stage 4.
+                if (isStage4) {
+                    const ediblePool = [];
+                    for (const sp of FISH_SPECIES) {
+                        const weight = EDIBLE_FISH_IDS.has(sp.id) ? 4 : 1;
+                        for (let w = 0; w < weight; w++) ediblePool.push(sp);
+                    }
+                    return ediblePool[Math.floor(Math.random() * ediblePool.length)];
                 }
-                return weighted[Math.floor(Math.random() * weighted.length)];
+                return FISH_SPECIES[Math.floor(Math.random() * FISH_SPECIES.length)];
             }
 
             function createFishInstance(species, z, xNorm) {
@@ -2612,7 +2615,6 @@
                 const endZ = 0.48 + Math.random() * 0.16;
                 const startXNorm = 0.30 + Math.random() * 0.40;
                 const randomSizeJitter = 0.90 + Math.random() * 0.25;
-                const tierArcMult = sp.sizeTier === 'large' ? 1.18 : (sp.sizeTier === 'small' ? 0.92 : 1.0);
                 jumpingFish.push({
                     species: sp,
                     t: 0,
@@ -2621,7 +2623,7 @@
                     endZ,
                     startXNorm,
                     endXNorm: clamp(startXNorm + (Math.random() - 0.5) * 0.24, 0.25, 0.75),
-                    arcHeight: (65 + Math.random() * 55) * preset.amp * tierArcMult,
+                    arcHeight: (65 + Math.random() * 55) * preset.amp,
                     tailPhase: Math.random() * Math.PI * 2,
                     baseSize: (13 + Math.random() * 4) * JUMP_FISH_SCALE * randomSizeJitter,
                     entrySplashed: false,
@@ -2655,7 +2657,7 @@
                         const nextSp = pickRandomFishSpecies();
                         const replacement = createFishInstance(nextSp, 0.1, randomFrontLaneX());
                         Object.assign(fish, replacement);
-                        if (state.gameStarted && !state.roundEnded && Math.random() < (nextSp.jumpProb || 0.3) * 0.45) {
+                        if (state.gameStarted && !state.roundEnded && Math.random() < 0.135) { // Equal 13.5% chance for every fish size.
                             spawnJumpingFish(preset, nextSp);
                         }
                     }
@@ -3186,9 +3188,9 @@
                     ctx.globalAlpha = (1 - p) * 0.82;
                     ctx.fillStyle = 'rgba(12, 9, 24, 0.94)';
                     ctx.shadowColor = 'rgba(18, 10, 35, 0.55)';
-                    ctx.shadowBlur = 10;
+                    ctx.shadowBlur = 5;
                     ctx.beginPath();
-                    ctx.arc(ink.x, ink.y, ink.r * (0.85 + p * 1.15), 0, Math.PI * 2);
+                    ctx.arc(ink.x, ink.y, ink.r * 0.5 * (0.85 + p * 1.15), 0, Math.PI * 2);
                     ctx.fill();
                     ctx.restore();
                 }
