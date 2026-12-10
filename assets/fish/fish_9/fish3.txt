@@ -1,0 +1,18 @@
+name_cn: 狮子鱼近亲——斑马蓑鲉（斑马狮子鱼 / 环纹蓑鲉）
+name_en: Zebra Lionfish / Dwarf Zebra Lionfish (Dendrochirus zebra)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁大型至中型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Large-to-Medium Ornamental Fish
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 斑马蓑鲉是印度洋—太平洋珊瑚礁洞穴、岩缝与泻湖边缘常见的蓑鲉，红棕至棕褐底色带纯白垂直条纹且鳍棘具毒，常伏击小型甲壳类与小鱼。
+description_en: Zebra lionfish is a scorpionfish of reef caves, crevices, and lagoon edges across the Indo-Pacific with white vertical bars on reddish-brown to dark brown and venomous fin spines, ambushing small crustaceans and fishes.
+Consumption_Note_cn: 剪除带有毒腺的背鳍、腹鳍与臀鳍硬棘后鱼肉可食用，但因其鳍棘具毒性且主要作为观赏鱼，日常多作观赏展示，处理需极度小心。
+Consumption_Note_en: Edible after trimming venomous dorsal, pelvic, and anal spines, though venomous spines and primary use as an aquarium fish call for careful handling and mainly ornamental display.
+Habitat_Behavior_cn: 广泛栖息于印度洋—太平洋水深 1 至 50 米的珊瑚礁洞穴、岩缝与泻湖边缘，常倒悬或贴附于礁石阴影处伏击小型甲壳类与小鱼。
+Habitat_Behavior_en: Inhabits reef caves, crevices, and lagoon margins at 1–50 m across the Indo-Pacific, resting inverted or in shaded rock ledges to ambush small crustaceans and small fishes.
+Physical_Characteristics_cn: 体长可达 25 厘米，体形相对紧凑敦实，红棕至棕褐底色上分布着整齐醒目的纯白垂直条纹，胸鳍与背鳍展开如华丽羽扇，既有狮子鱼的威仪又显得紧凑精悍。
+Physical_Characteristics_en: Reaches about 25 cm with a relatively compact build, neat pure-white vertical bars over reddish-brown to dark brown, and broad fan-like pectoral and dorsal fins.
+Conservation_Awareness_cn: 珊瑚礁洞穴与岩缝是斑马蓑鲉重要的栖息与伏击场所，切勿随意向非原产海域放生外来蓑鲉，以免破坏当地本土生态平衡。
+Conservation_Awareness_en: Reef caves and crevices provide key shelter and ambush sites for zebra lionfish, so never release non-native lionfish into other waters where they can disrupt local ecosystems.

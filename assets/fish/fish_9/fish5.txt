@@ -1,0 +1,18 @@
+name_cn: 蓝环章鱼（豹纹蛸）
+name_en: Blue-ringed Octopus (Hapalochlaena spp.)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太浅海剧毒头足类
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Highly Venomous Cephalopod
+Edible_cn: 否
+Edible_en: No
+description_cn: 蓝环章鱼（豹纹蛸属，学名：Hapalochlaena spp.）是栖息于太平洋与印度洋潮间带及浅海珊瑚礁的微型剧毒头足类。平时它披着低调的沙黄或浅褐色伪装外衣，一旦受到惊扰或威胁，体表数十个电光蓝色同心圆环便会瞬间高频闪烁，释放出警告信号；其唾液腺含有剧毒的河鲀毒素（Tetrodotoxin），是海洋中最危险的生物之一。
+description_en: The Blue-ringed Octopus (genus Hapalochlaena) is a diminutive yet extraordinarily venomous cephalopod inhabiting tide pools and shallow coral reefs across the Pacific and Indian Oceans. Normally camouflaged in sandy yellow or light brown, it flashes dozens of iridescent electric-blue rings within fractions of a second when provoked; its salivary glands carry potent tetrodotoxin, making it one of the ocean's most dangerous creatures.
+Consumption_Note_cn: 极度危险，严禁触摸、捕捉与食用！蓝环章鱼体内的河鲀毒素耐高温、加热煮熟亦无法破坏，且目前尚无特效抗毒血清，误食或被咬伤可导致呼吸肌麻痹而致命。
+Consumption_Note_en: Extreme danger—strictly do not touch, capture, or consume! The tetrodotoxin carried by Blue-ringed Octopuses is heat-stable and cannot be destroyed by cooking, with no specific antivenom available; bites or ingestion can cause fatal respiratory paralysis.
+Habitat_Behavior_cn: 广泛分布于日本南部、中国东南沿海、东南亚至澳大利亚周边的潮间带岩池、珊瑚碎石缝隙及空贝壳内（水深多在 0 至 20 米）。性格低调害羞，白天多躲藏在岩缝或废弃螺壳中，夜间出洞捕食小型螃蟹、虾类与小鱼，受逼迫时先闪烁蓝环警告，必要时喷墨逃离。
+Habitat_Behavior_en: Widely distributed from southern Japan and Southeast Asia to Australia in intertidal rock pools, coral rubble crevices, and empty shells at depths of 0 to 20 meters. Shy and reclusive, it hides in crevices by day and hunts small crabs, shrimp, and fish at night, flashing its blue rings as a warning and ejecting ink to escape when cornered.
+Physical_Characteristics_cn: 成年全长仅 10 至 20 厘米（胴体仅高尔夫球大小），皮肤光滑或具细微疣突，浅黄褐底色上散布着 50 至 60 个镶黑边的圆环或条纹；受刺激时色素细胞快速扩张收缩，使圆环中心爆发出耀眼的荧光宝蓝色光芒。
+Physical_Characteristics_en: Measuring only 10 to 20 centimeters in total length (with a golf-ball-sized mantle), its smooth to slightly textured sandy-brown skin bears 50 to 60 dark-rimmed rings or bars; when agitated, rapid chromatophore expansion makes the centers blaze with electric sapphire-blue luminescence.
+Conservation_Awareness_cn: 蓝环章鱼从不主动攻击人类，只有被踩踏或用手抓握时才会自卫咬人；在海边赶海或潜水时保持安全观察距离、不随意翻动潮间带石块，既能保障人身安全也能守护这片微小的潮间带生态。
+Conservation_Awareness_en: Blue-ringed Octopuses never attack unprovoked and bite only when stepped on or handled. Keeping a respectful distance and refraining from overturning intertidal rocks during beachcombing or diving protects both human safety and fragile tide-pool ecosystems.

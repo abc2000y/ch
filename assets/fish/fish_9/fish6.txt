@@ -1,0 +1,18 @@
+name_cn: 蓝眼黄新娘近亲——珊瑚美人（珊瑚刺蝶鱼）
+name_en: Coral Beauty Angelfish (Centropyge bispinosa)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁经典观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Classic Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 珊瑚美人是印度洋—西太平洋珊瑚礁泻湖与礁坡常见的小型盖刺鱼，前象牙白淡金黄后电光紫蓝宝蓝并带波浪纹，常贴近珊瑚丛与岩缝啃食藻类及微型甲壳类。
+description_en: Coral beauty angelfish is a dwarf angelfish of reef lagoons and slopes across the Indo-West Pacific grading from ivory-white and pale gold anteriorly to electric violet-blue and royal blue posteriorly with wavy markings, picking algae and micro-crustaceans near corals and crevices.
+Consumption_Note_cn: 体长约 10 至 12 厘米，体型小巧侧扁，属极受欢迎的经典海水观赏鱼，不供食用。
+Consumption_Note_en: About 10–12 cm long and laterally compressed; a popular classic marine aquarium fish and not for consumption.
+Habitat_Behavior_cn: 广泛栖息于印度洋—西太平洋水深 5 至 45 米的珊瑚礁泻湖与礁坡，性格相对机敏活跃，常贴近珊瑚丛与岩缝啃食丝状藻类与微型甲壳类。
+Habitat_Behavior_en: Widespread in reef lagoons and slopes at 5–45 m across the Indo-West Pacific; fairly alert and active, picking filamentous algae and micro-crustaceans near corals and crevices.
+Physical_Characteristics_cn: 前半身呈柔和象牙白至淡金黄，向后渐变过渡为浓郁的电光紫蓝色与深邃宝蓝，体侧布满细密橙红与蓝紫波浪纹，背鳍与臀鳍边缘带亮蓝光泽，宛如水下晚霞。
+Physical_Characteristics_en: Soft ivory-white to pale golden-yellow front body grading into rich electric violet-blue and royal blue behind with fine orange-red and bluish-purple wavy markings and bright blue fin edging.
+Conservation_Awareness_cn: 杜绝使用毒鱼药物与炸鱼等破坏性捕捞方式、保护珊瑚礁微生境，才能让珊瑚美人在野外礁区持续展现绚丽色彩。
+Conservation_Awareness_en: Avoiding destructive fishing such as cyanide and blast fishing while protecting reef microhabitats helps keep coral beauty angelfish thriving in the wild.

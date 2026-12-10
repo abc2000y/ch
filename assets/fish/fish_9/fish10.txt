@@ -1,0 +1,18 @@
+name_cn: 黄金虾虎近亲——白线虾虎（蓝线虾虎 / 蓝带古比）
+name_en: Bluestreak Goby / Orange-spotted Goby 近亲：蓝斑扁头虾虎 (Cryptocentrus leptocephalus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 西太平洋珊瑚礁底栖观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Western Pacific Benthic Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 白线虾虎是西太平洋浅海珊瑚礁沙底与碎石交界区常见的小型底栖虾虎，淡灰黄至浅褐底色带细密蓝金点纹，常与枪虾共生维护沙洞并在洞口警戒。
+description_en: A small benthic goby of sand-rubble reef margins in the western Pacific with fine electric-blue and golden dots and short lines on pale greyish-yellow to tan, partnering with snapping shrimp to maintain burrows and watch entrances.
+Consumption_Note_cn: 体长约 7 至 9 厘米，体型小巧可爱，属珊瑚礁底栖海水观赏鱼，无食用价值。
+Consumption_Note_en: About 7–9 cm long with a compact, lively look; a benthic marine aquarium fish with no culinary value.
+Habitat_Behavior_cn: 栖息于西太平洋浅海珊瑚礁沙底与碎石交界区，常与枪虾结成共生伙伴共同维护地下沙洞，在洞口警戒并捕食小型底栖无脊椎动物。
+Habitat_Behavior_en: Inhabits sand-rubble margins of shallow western Pacific coral reefs in partnership with snapping shrimp to maintain sand burrows, keeping watch at the entrance and eating small benthic invertebrates.
+Physical_Characteristics_cn: 淡灰黄至浅褐底色上密布细密的荧光天蓝色与金黄色小点及短纹，背鳍与尾鳍边缘泛着淡蓝光泽，大眼睛灵动有神，小巧耐看。
+Physical_Characteristics_en: Pale greyish-yellow to light tan body speckled with fine electric sky-blue and golden dots and short dashes, faint blue fin edging, and alert large eyes.
+Conservation_Awareness_cn: 近岸泻湖与珊瑚沙底易受填海造陆与泥沙淤积影响，保护洁净的浅海沙底生境能为底栖共生鱼类保留安稳的家园。
+Conservation_Awareness_en: Nearshore lagoons and reef sand face reclamation and siltation pressures, so protecting clean shallow sand bottoms helps keep benthic symbiotic gobies safe.

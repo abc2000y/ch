@@ -1,0 +1,18 @@
+name_cn: 纹身吊近亲——黄帆吊（太平洋紫吊近亲：红海黄帆刺尾鲷 / 此处选红海黑点吊——蓝线刺尾鲷 / 线纹倒吊近亲：蓝点吊近亲——绿纹吊 / 棕纹刺尾鲷）
+name_en: Palette Surgeonfish 近亲：Chocolate Tang / Mimic Tang (Acanthurus pyroferus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁拟态观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Mimic Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 棕纹刺尾鲷（拟态吊）是印度洋—太平洋珊瑚礁泻湖与向海礁坡常见的刺尾鲷，成鱼巧克力棕带亮橙鳃后竖纹，幼鱼期会模仿小型神仙鱼以躲避捕食者。
+description_en: Mimic tang is a surgeonfish of reef lagoons and seaward slopes across the Indo-Pacific with a chocolate-brown adult body and black-edged orange bar behind the gill cover, while juveniles mimic dwarf angelfish to evade predators.
+Consumption_Note_cn: 体长约 20 至 25 厘米，体型侧扁肉薄，属有趣的海水观赏鱼，不作食用用途。
+Consumption_Note_en: About 20–25 cm long and laterally compressed with thin flesh; a notable marine aquarium fish and not used for food.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋珊瑚礁泻湖与向海礁坡，幼鱼期会模仿不同种类的火尾仙（如火焰神仙或黄眼火尾仙）以躲避捕食者，长大后呈现成鱼体色，日间喜啃食藻类。
+Habitat_Behavior_en: Widespread in reef lagoons and seaward slopes across the Indo-Pacific; juveniles mimic dwarf angelfish such as flame or yellow-eye angelfish to deter predators before adopting adult coloration while grazing algae by day.
+Physical_Characteristics_cn: 成鱼体色呈温润巧克力棕至深褐，鳃盖后方有一道醒目的亮橙色镶黑边竖纹，胸鳍带亮黄缘；幼鱼期则披着与小型神仙鱼几乎一致的亮黄或橘红拟态外衣，极具趣味性。
+Physical_Characteristics_en: Adults are warm chocolate-brown to dark brown with a black-edged bright orange vertical bar behind the gill cover and yellow-edged pectoral fins, while juveniles wear bright yellow or orange-red mimicry patterns resembling dwarf angelfish.
+Conservation_Awareness_cn: 拟态现象体现了珊瑚礁物种间精妙的生存演化关系，保护多样化的礁区鱼群与活珊瑚生境能延续这种神奇的自然拟态机制。
+Conservation_Awareness_en: Mimicry reflects intricate ecological relationships on coral reefs, so protecting diverse reef fish communities and live coral habitats helps sustain this natural phenomenon.

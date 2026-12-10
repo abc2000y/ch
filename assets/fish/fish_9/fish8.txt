@@ -1,0 +1,18 @@
+name_cn: 丝鳍快闪龙近亲——紫罗兰龙（紫罗兰丝鳍隆头鱼 / 紫罗兰鹦鲷）
+name_en: Violet Fairy Wrasse (Cirrhilabrus balteatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 马绍尔群岛特有观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Marshall Islands Endemic Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 紫罗兰龙是马绍尔群岛珊瑚礁外坡与碎石斜坡特有的隆头鱼，雄鱼具浓郁紫罗兰与洋红光泽及亮蓝金黄细纹，常在礁石上方成群捕食浮游动物。
+description_en: Violet fairy wrasse is a wrasse endemic to outer reef slopes and rubble in the Marshall Islands, with males displaying rich violet and magenta sheen with fine blue and gold lines while schooling above reefs for zooplankton.
+Consumption_Note_cn: 体长约 10 至 13 厘米，体型纤细修长，属马绍尔群岛特色观赏鱼，无食用价值。
+Consumption_Note_en: About 10–13 cm long with a slender body; a distinctive ornamental fish of the Marshall Islands with no culinary value.
+Habitat_Behavior_cn: 分布于马绍尔群岛水深 15 至 50 米的珊瑚礁外坡与碎石斜坡，常在礁石上方成群游弋捕食浮游动物，夜间钻入礁石缝隙休息。
+Habitat_Behavior_en: Found on outer reef slopes and rubble slopes at 15–50 m in the Marshall Islands, schooling above reefs to eat zooplankton and sheltering in crevices at night.
+Physical_Characteristics_cn: 雄鱼通体闪耀着浓郁迷人的紫罗兰色与洋红色光泽，体侧绘有亮蓝与金黄细纹，背鳍与尾鳍色彩绚丽，游动时如流动的紫罗兰花束。
+Physical_Characteristics_en: Males shimmer with rich violet and magenta tones, fine blue and golden lines along the sides, and colorful dorsal and caudal fins.
+Conservation_Awareness_cn: 远洋环礁生态系统对气候变化与海洋垃圾极为敏感，支持环礁海洋保护区建设与全球减碳有助于保护这类独特的环礁鱼群。
+Conservation_Awareness_en: Remote atoll ecosystems are sensitive to climate change and marine debris, so supporting atoll marine reserves and global emissions reductions helps protect these reef fishes.

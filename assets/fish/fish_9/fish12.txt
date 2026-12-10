@@ -1,0 +1,18 @@
+name_cn: 蓝点魔近亲——星点魔（蓝星雀鲷 / 星点刻齿雀鲷）
+name_en: Sapphire Devil Damselfish (Chrysiptera springeri)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁微型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Micro Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 星点魔是印度洋—西太平洋珊瑚礁与碎石区常见的小型雀鲷，电光宝蓝体表点缀细密浅蓝与亮白星点，性格较温顺并常贴近岩缝与珊瑚丛穿梭觅食。
+description_en: Sapphire devil damselfish is a small damselfish of coral reefs and rubble zones across the Indo-Pacific with fine pale-blue and white speckles over an electric royal-blue body, foraging calmly near crevices and corals.
+Consumption_Note_cn: 体长仅 5 至 6 厘米，娇小玲珑，属经典小型海水观赏鱼，无食用价值。
+Consumption_Note_en: Only 5–6 cm long and compact; a classic small marine ornamental fish with no culinary value.
+Habitat_Behavior_cn: 广泛分布于印度洋—西太平洋水深 5 至 30 米的珊瑚礁与碎石区，性格比传统蓝魔鬼温和许多，常贴近岩缝与珊瑚丛穿梭觅食浮游动物和藻类。
+Habitat_Behavior_en: Widespread on coral reefs and rubble at 5–30 m across the Indo-Pacific; calmer than traditional blue devil damselfish, weaving near crevices and corals to eat zooplankton and algae.
+Physical_Characteristics_cn: 通体闪耀着纯粹浓郁的电光宝蓝色，头部至前躯干点缀着无数细密如星尘般的浅蓝与亮白小点，尾鳍边缘带淡蓝光泽，宛如披着星空的蓝宝石。
+Physical_Characteristics_en: Pure deep electric royal-blue body covered from head to anterior trunk with fine pale-blue and white star-like speckles and faint blue edging on the tail fin.
+Conservation_Awareness_cn: 健康的珊瑚礁缝隙与碎石层是星点魔躲避天敌的天然庇护所，减少海洋塑料垃圾与碳排放、保护活珊瑚就能守护这片闪耀星蓝。
+Conservation_Awareness_en: Healthy reef crevices and rubble shelter sapphire devils from predators, so cutting marine plastic and emissions to protect live corals helps keep them safe.

@@ -1,0 +1,18 @@
+name_cn: 蓝纹神仙近亲——黑尾神仙（黑尾盖刺鱼 / 斑纹神仙）
+name_en: Blacktail Angelfish (Chaetodontoplus melanops)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁大型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Large Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 黑尾神仙是印度尼西亚、菲律宾及巴布亚新几内亚等西太平洋珊瑚礁区常见的大型盖刺鱼，银灰白头部与深邃漆黑躯干尾鳍对比鲜明，多栖息于礁壁洞穴与海绵丰富区域。
+description_en: Blacktail angelfish is a large angelfish of coral reefs in the western Pacific including Indonesia, the Philippines, and Papua New Guinea, pairing a silvery-white head with a deep black body and tail fin while inhabiting sponge-rich reef walls and caves.
+Consumption_Note_cn: 属珊瑚礁大型盖刺鱼类，主要作为大型海水展示缸观赏鱼，因潜在雪卡毒素蓄积风险且肉质粗硬，不建议食用。
+Consumption_Note_en: A large coral reef angelfish kept mainly for large marine display tanks; not recommended for eating due to potential ciguatera accumulation risk and tough, coarse flesh.
+Habitat_Behavior_cn: 分布于印度尼西亚、菲律宾及巴布亚新几内亚等西太平洋珊瑚礁区，多栖息于水深 10 至 40 米的礁壁洞穴与海绵丰富区域，性格相对沉稳。
+Habitat_Behavior_en: Found on coral reefs at 10–40 m in the western Pacific including Indonesia, the Philippines, and Papua New Guinea, favoring sponge-rich reef walls and caves with a relatively calm temperament.
+Physical_Characteristics_cn: 成鱼体长可达 25 至 30 厘米，头部呈醒目的银灰白色并带深色眼线，躯干与尾鳍则为浓郁深邃的漆黑至炭黑色，胸鳍点缀亮黄色边线，黑白分明、沉稳大气。
+Physical_Characteristics_en: Adults reach about 25–30 cm with a silvery-white head and dark eye line contrasting against a deep jet-black to charcoal body and tail fin and bright yellow edging on the pectoral fins.
+Conservation_Awareness_cn: 西太平洋珊瑚礁生物多样性丰富但也面临暖化与污染压力，保护珊瑚礁壁与海绵群落有助于维持黑尾神仙的野外生存空间。
+Conservation_Awareness_en: Western Pacific reefs are rich in biodiversity yet face warming and pollution pressures, so protecting reef walls and sponge communities helps maintain wild habitat for blacktail angelfish.

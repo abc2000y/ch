@@ -1,0 +1,18 @@
+name_cn: 医生鱼近亲——二色医生鱼（夏威夷医生鱼 / 夏威夷裂唇鱼）
+name_en: Hawaiian Cleaner Wrasse (Labroides phthirophagus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 夏威夷群岛特有物种
+Conservation_Status_en: IUCN Least Concern (LC) · Hawaiian Islands Endemic Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 二色医生鱼是夏威夷群岛及约翰斯顿环礁珊瑚礁区特有的清洁鱼类，头前躯明黄向后渐变黑蓝，在固定清洁站为大型鱼类清理寄生虫与死皮。
+description_en: Hawaiian cleaner wrasse is a cleaning wrasse endemic to coral reefs of the Hawaiian Islands and Johnston Atoll with a bright yellow head and front body grading to dark blue-black behind, cleaning parasites and dead tissue from larger fishes at fixed stations.
+Consumption_Note_cn: 体长约 8 至 12 厘米，体型纤细修长，是夏威夷珊瑚礁重要的清洁鱼类，绝不应捕食或滥捕。
+Consumption_Note_en: About 8–12 cm long with a slender body; an important reef cleaning fish in Hawaii that should never be eaten or overharvested.
+Habitat_Behavior_cn: 特产于夏威夷群岛及约翰斯顿环礁珊瑚礁区，在固定礁石清洁站为大型鱼类清理体表寄生虫、死皮与坏死组织，成鱼常成对活动。
+Habitat_Behavior_en: Endemic to coral reefs of the Hawaiian Islands and Johnston Atoll, cleaning ectoparasites, dead skin, and necrotic tissue from larger fishes at fixed reef cleaning stations, often in pairs as adults.
+Physical_Characteristics_cn: 头部与前躯呈亮丽明黄色，向后渐变为深邃黑蓝色，尾鳍上下缘镶有亮蓝与粉红边线，游动时尾鳍摆动带有明显的清洁信号姿态。
+Physical_Characteristics_en: Bright yellow head and anterior body grading to dark blue-black behind, with blue and pink edging along the upper and lower caudal fin margins and a distinct cleaning dance posture.
+Conservation_Awareness_cn: 清洁鱼类对维持礁区大型鱼类健康至关重要，夏威夷已实施严格的本土鱼类保护法规，守护清洁站生态即是守护整片礁群健康。
+Conservation_Awareness_en: Cleaner fishes support larger reef fish health, and Hawaii's native fish protections alongside safeguarding cleaning stations help keep reef communities healthy.

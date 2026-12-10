@@ -1,0 +1,18 @@
+name_cn: 喷射机近亲——尾斑鳚（双色鳚近亲：珍珠鳚 / 尾斑异齿鳚）
+name_en: Tailspot Blenny (Ecsenius stigmatura)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 菲律宾及印尼珊瑚礁微型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Philippine and Indonesian Coral Reef Micro Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 尾斑鳚是菲律宾、印度尼西亚及马来西亚等西太平洋珊瑚礁区常见的小型除藻鳚类，浅米黄至淡褐体表带尾柄基部黑圆斑，常在礁石表面啃食微藻并迅速钻孔避险。
+description_en: Tailspot blenny is a small algae-grazing blenny of western Pacific coral reefs in the Philippines, Indonesia, and Malaysia with a prominent black spot at the tail base on pale buff to light brown, grazing microalgae on rock surfaces and darting into holes when startled.
+Consumption_Note_cn: 体长仅 5 至 6 厘米，体型细长娇小，属活泼好动的微型除藻观赏鱼，不作为食用鱼。
+Consumption_Note_en: Only 5–6 cm long with a slender, delicate body; a lively micro algae-grazing aquarium fish and not used as food.
+Habitat_Behavior_cn: 分布于菲律宾、印度尼西亚及马来西亚等西太平洋珊瑚礁区，喜欢栖息于珊瑚礁枝桠或孔洞附近，常在礁石表面啃食微藻与有机碎屑，受惊时迅速钻入小孔。
+Habitat_Behavior_en: Found on western Pacific coral reefs in the Philippines, Indonesia, and Malaysia near coral branches or holes, grazing microalgae and detritus on rock surfaces and darting into small holes when alarmed.
+Physical_Characteristics_cn: 身体呈温润的浅米黄至半透明淡褐，眼下有一道精致深色短纹，最显著的是尾柄基部正中央点缀着一枚漆黑圆润的“尾斑”，小巧俏皮。
+Physical_Characteristics_en: Warm pale buff to translucent light-brown body with a small dark mark below the eye and a distinct round black "tailspot" centered at the base of the tail fin.
+Conservation_Awareness_cn: 微型除藻鳚鱼在珊瑚礁微生境中默默清理附着微藻，保护活体珊瑚礁与避免随意翻动海底礁石有助于留住这些可爱的小精灵。
+Conservation_Awareness_en: Small algae-grazing blennies help clear fine algae in reef microhabitats, so protecting live corals and avoiding turning over rocks helps keep them thriving.

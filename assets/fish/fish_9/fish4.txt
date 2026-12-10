@@ -1,0 +1,18 @@
+name_cn: 炮弹鱼近亲——泰坦炮弹（泰坦拟鳞鲀 / 巨型鳞鲀）
+name_en: Titan Triggerfish (Balistoides viridescens)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁大型鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Large Reef Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 泰坦炮弹是印度洋—太平洋珊瑚礁外坡与泻湖沙砾区体型魁梧的大型鳞鲀，颌齿坚硬能敲碎海胆与贝壳，繁殖期护巢攻击性较强。
+description_en: Titan triggerfish is a large, heavy-bodied triggerfish of outer reef slopes and lagoon rubble across the Indo-Pacific with strong jaws that crush sea urchins and shells and assertive nest defense during breeding.
+Consumption_Note_cn: 鳞鲀科大型鱼类皮肤坚韧如甲，部分珊瑚礁海域个体含有雪卡毒素，不建议食用，主要用于大型海水水族馆展示。
+Consumption_Note_en: Large triggerfishes have tough armor-like skin and may carry ciguatera toxins in some reefs; not recommended for eating, kept mainly in large public aquariums.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋珊瑚礁外坡与泻湖沙砾区，性格强悍、牙齿极度坚硬，喜啃食珊瑚枝梢与敲碎海胆、贝类外壳觅食；繁殖期护巢极凶猛。
+Habitat_Behavior_en: Widespread on outer reef slopes and lagoon rubble across the Indo-Pacific; assertive with strong teeth, nipping coral tips and crushing sea urchins and shelled prey, with strong nest defense when breeding.
+Physical_Characteristics_cn: 成鱼体长可达 60 至 75 厘米，体格魁梧霸气，橄榄绿至灰褐色鱼体上每片鳞片均带深色中心，眼部有深色面罩并勾勒金色眼线，嘴唇厚实呈浅黄至粉棕，威严十足。
+Physical_Characteristics_en: Adults reach about 60–75 cm with a stout, imposing build, olive-green to greyish-brown body with dark scale centers, a dark eye mask outlined in gold, and thick pale-yellow to brownish-pink lips.
+Conservation_Awareness_cn: 泰坦炮弹在珊瑚礁沙地挖坑觅食能促进底质翻动与养分循环，潜水时保持安全距离、不靠近其繁殖巢区是对人与鱼双方的保护。
+Conservation_Awareness_en: Digging in reef sand while foraging helps turn over sediments and cycle nutrients, so keeping a safe distance—especially from breeding nests—protects both divers and fish.

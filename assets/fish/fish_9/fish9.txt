@@ -1,0 +1,18 @@
+name_cn: 三间火箭（长吻镊口鱼 / 铜带蝴蝶鱼）
+name_en: Copperband Butterflyfish (Chelmon rostratus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁经典观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Classic Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 三间火箭是印度洋—西太平洋沿岸珊瑚礁、岩礁及泥沙混合泻湖常见的蝴蝶鱼，银白菱形体表具四条黑边铜橙宽带与长吻，善用细长吻部啄食岩缝蠕虫与小型无脊椎动物。
+description_en: Copperband butterflyfish is a classic butterflyfish of coastal coral reefs, rocky reefs, and silty lagoons in the Indo-West Pacific with four black-edged copper-orange bars on silver-white and a long snout used to pick worms and small invertebrates from crevices.
+Consumption_Note_cn: 体长约 15 至 20 厘米，体型极度侧扁多刺，属高颜值珊瑚礁观赏鱼，无食用价值。
+Consumption_Note_en: About 15–20 cm long with a strongly compressed, spiny body; a striking coral-reef ornamental fish with no culinary value.
+Habitat_Behavior_cn: 分布于印度洋—西太平洋沿岸珊瑚礁、岩礁及泥沙混合泻湖区，常独自或成对利用细长如镊子的吻部深入岩缝啄食多毛类蠕虫与小型垃圾海葵。
+Habitat_Behavior_en: Inhabits coastal coral reefs, rocky reefs, and silty lagoons across the Indo-West Pacific, probing crevices singly or in pairs with its long tweezer-like snout for polychaete worms and small anemones.
+Physical_Characteristics_cn: 银白晶莹的菱形侧扁体表上横贯四条镶黑边的亮铜橙色垂直宽带，背鳍后方点缀一枚镶白边的漆黑假眼斑，造型精致如精密工艺品。
+Physical_Characteristics_en: Silvery-white diamond-shaped compressed body crossed by four black-edged copper-orange vertical bands and a white-ringed black false eyespot on the rear dorsal fin.
+Conservation_Awareness_cn: 保护近岸珊瑚礁与海草泻湖免受泥沙淤积及生活污水污染，才能为三间火箭保留丰富的底栖蠕虫与小型无脊椎动物饵料。
+Conservation_Awareness_en: Protecting coastal reefs and seagrass lagoons from excess siltation and sewage preserves the benthic worms and small invertebrates that copperband butterflyfish feed on.
