@@ -1,0 +1,18 @@
+name_cn: 麒麟神仙（多棘甲尻鱼）
+name_en: Multibar Angelfish (Paracentropyge multifasciata)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 深水珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Deep Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 麒麟神仙是印度洋—太平洋较深珊瑚礁陡壁与洞穴阴影处常见的小型神仙鱼，黑白竖纹简洁优雅，性格谨慎害羞。
+description_en: Multibar angelfish is a shy, small angelfish of steeper, deeper coral reef walls and shaded caves across the Indo-Pacific, marked by clean vertical dark bands on a pale body.
+Consumption_Note_cn: 体长约 10 至 12 厘米，体型小巧侧扁，属精致幽暗礁壁观赏鱼，不供食用。
+Consumption_Note_en: About 10–12 cm long with a small, compressed body; a delicate ornamental fish of shaded reef walls and not for consumption.
+Habitat_Behavior_cn: 栖息于印度洋—太平洋水深 10 至 70 米的陡峭珊瑚礁壁、洞穴及悬崖阴影处，性格害羞谨慎，常倒悬游动啄食海绵与小型底栖生物。
+Habitat_Behavior_en: Inhabits steep coral reef walls, caves, and shaded overhangs at 10–70 m across the Indo-Pacific; shy and cautious, often swimming inverted to pick sponges and small benthos.
+Physical_Characteristics_cn: 洁白微带淡黄的底色上整齐排列着七至八条垂直深黑宽带，腹鳍与臀鳍边缘点缀细腻荧光蓝线，简约斑马纹极具现代美感。
+Physical_Characteristics_en: Creamy-white to pale-yellow body crossed by seven to eight neat vertical dark bands, with fine electric-blue edging on the pelvic and anal fins.
+Conservation_Awareness_cn: 深礁陡壁生态脆弱且恢复缓慢，规范水肺潜水行为、避免破坏洞穴海绵群落能保护这类隐秘而优雅的小型神仙鱼。
+Conservation_Awareness_en: Deep reef walls are delicate and slow to recover; responsible diving and avoiding damage to cave sponges help protect these secretive dwarf angelfish.

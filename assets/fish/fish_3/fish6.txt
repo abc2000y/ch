@@ -1,0 +1,18 @@
+name_cn: 蓝头蝶（丝带蝴蝶鱼）
+name_en: Bluecheek Butterflyfish / Larvatus Butterflyfish (Chaetodon larvatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 红海珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Red Sea Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 蓝头蝶是红海及亚丁湾活珊瑚礁中极具辨识度的蝴蝶鱼，橘红头部与蓝灰条纹躯干撞色鲜明，专一依赖造礁珊瑚虫生存。
+description_en: Bluecheek butterflyfish is a striking butterflyfish of Red Sea and Gulf of Aden living coral reefs, pairing an orange-red head with chevron-lined blue-grey flanks and feeding obligately on coral polyps.
+Consumption_Note_cn: 体长约 12 至 15 厘米，体极侧扁多刺，专食珊瑚虫，无食用价值，不供食用。
+Consumption_Note_en: About 12–15 cm long with a strongly compressed, spiny body; feeds obligately on coral polyps with no culinary value and is not for eating.
+Habitat_Behavior_cn: 特产于红海及亚丁湾茂密的活珊瑚礁区，常成对活动并守护固定珊瑚领地，几乎完全以造礁石珊瑚的珊瑚虫为食。
+Habitat_Behavior_en: Endemic to dense living coral reefs of the Red Sea and Gulf of Aden; swims mostly in pairs defending coral territories and feeding almost exclusively on stony coral polyps.
+Physical_Characteristics_cn: 躯干呈蓝灰色并排列整齐的亮黄色人字形细纹，整个头部与前胸则覆盖炽热的亮橘红色，犹如戴着亮橙色头盔，色彩撞色极其惊艳。
+Physical_Characteristics_en: Blue-grey flanks lined with neat bright-yellow chevrons and a vivid orange-red head and chest resembling a bright helmet for dramatic color contrast.
+Conservation_Awareness_cn: 蓝头蝶是专一性食珊瑚鱼类，一旦珊瑚白化死亡便会失去唯一食物来源，减缓全球变暖与保护活体珊瑚是其生存底线。
+Conservation_Awareness_en: As an obligate corallivore, bluecheek butterflyfish lose their primary food when corals bleach and die, making climate action and live-coral protection essential.

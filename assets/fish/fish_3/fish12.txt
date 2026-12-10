@@ -1,0 +1,18 @@
+name_cn: 月光神仙（蓝嘴黄新娘近亲——虎皮王 / 帝王刺蝶鱼）
+name_en: Tiger Angelfish (Apolemichthys kingi)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 西印度洋深礁珍稀观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Western Indian Ocean Deep Reef Rare Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 月光神仙是南非及莫桑比克沿岸深水珊瑚礁与岩礁区常见的小型至中型盖刺鱼，体侧具虎皮状深色波浪横纹与亮黄尾鳍，以海绵和被囊动物为食。
+description_en: Tiger angelfish is a deep coral and rocky reef angelfish off South Africa and Mozambique marked by tiger-like dark wavy bars and a bright yellow tail fin while feeding on sponges and tunicates.
+Consumption_Note_cn: 体长约 20 至 25 厘米，体型侧扁肉薄，属极度珍稀名贵的海水观赏鱼，无食用价值。
+Consumption_Note_en: About 20–25 cm long and laterally compressed with thin flesh; a rare, prized marine ornamental fish with no culinary value.
+Habitat_Behavior_cn: 分布于南非及莫桑比克沿岸水深 20 至 60 米的深水珊瑚礁与岩礁区，喜在洞穴与礁壁阴影处巡游，以海绵与被囊动物为食。
+Habitat_Behavior_en: Inhabits deep coral and rocky reefs at 20–60 m off South Africa and Mozambique, cruising caves and shaded reef walls to feed on sponges and tunicates.
+Physical_Characteristics_cn: 头部呈温润象牙白并覆有深灰斑纹，躯干闪耀柔和淡蓝灰与金黄色光泽，体侧排列多条虎皮状深色波浪横纹，尾鳍呈鲜亮明黄色，气质高冷优雅。
+Physical_Characteristics_en: Ivory-white head with dark grey markings, soft bluish-grey and golden-yellow body sheen with tiger-like dark wavy bars, and a bright yellow tail fin.
+Conservation_Awareness_cn: 深水珊瑚礁物种繁殖周期较长，规范深潜采捕管理与保护非洲东岸深水礁区生态对其野生种群延续尤为重要。
+Conservation_Awareness_en: Deep reef species have longer reproductive cycles, making regulated deep diving and protecting East African deep reefs important for wild persistence.

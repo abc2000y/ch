@@ -1,0 +1,18 @@
+name_cn: 丝鳍快闪龙（麦氏丝鳍鹦鲷）
+name_en: McCosker's Flasher Wrasse (Paracheilinus mccoskeri)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁小型至中型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Small-to-Medium Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 丝鳍快闪龙是印度洋珊瑚礁外坡碎石与珊瑚混合区常见的小型至中型隆头鱼，白天成群觅食浮游动物，黄昏求偶时体色与鳍展格外耀眼。
+description_en: McCosker's flasher wrasse is a lively small-to-medium wrasse of rubble and coral slopes in the Indian Ocean, schooling for zooplankton by day and flashing bright colors during dusk courtship.
+Consumption_Note_cn: 体长约 8 至 10 厘米，体型纤细轻盈，属高颜值海水观赏鱼，无食用价值。
+Consumption_Note_en: About 8–10 cm long with a slender, light body; a colorful marine ornamental fish with no culinary value.
+Habitat_Behavior_cn: 分布于印度洋珊瑚礁外坡的碎石与珊瑚混合区，白天成群悬浮在离底数米处捕食浮游动物，黄昏求偶时雄鱼会频繁展开背鳍闪烁体色。
+Habitat_Behavior_en: Inhabits mixed rubble and coral outer reef slopes in the Indian Ocean, hovering in groups a few meters above the bottom for zooplankton by day and flashing its raised dorsal fin during dusk courtship.
+Physical_Characteristics_cn: 雄鱼通体呈绚丽的珊瑚红与亮橙色调，体侧带电光蓝色细纵纹，展示时高耸的红色帆状背鳍完全撑开，宛如水中燃烧的火焰丝绸。
+Physical_Characteristics_en: Males display vivid coral-red and bright-orange tones with fine electric-blue longitudinal lines, spreading a tall sail-like red dorsal fin during courtship displays.
+Conservation_Awareness_cn: 珊瑚礁碎石坡常被误认为荒芜海底而被忽视，实际上它是众多隆头鱼群的繁殖与觅食场，应避免海底拖网与随意抛锚。
+Conservation_Awareness_en: Reef rubble slopes are often overlooked as barren despite serving as vital feeding and breeding areas for wrasses, making bottom trawling and careless anchoring key concerns.

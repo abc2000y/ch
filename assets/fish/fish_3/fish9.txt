@@ -1,0 +1,18 @@
+name_cn: 霞蝶近亲——银身蝶（银蝴蝶鱼 / 珍珠蝴蝶鱼）
+name_en: Pearlscale Butterflyfish (Chaetodon madagaskariensis)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印度洋珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indian Ocean Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 银身蝶是东非、马达加斯加至毛里求斯等西印度洋珊瑚礁斜坡常见的蝴蝶鱼，银灰白体表带深色细点与交错网格纹路及明黄鳍缘，常成对或小群巡游觅食。
+description_en: Pearlscale butterflyfish is a butterflyfish of coral reef slopes in the western Indian Ocean from East Africa and Madagascar to Mauritius with fine dark dots and cross-hatched lines on silver-white and yellow fin margins, foraging in pairs or small groups.
+Consumption_Note_cn: 体长约 12 至 14 厘米，鱼体侧扁多刺，属精致海水观赏鱼，无食用价值。
+Consumption_Note_en: About 12–14 cm long with a compressed, spiny body; a delicate marine aquarium fish with no culinary value.
+Habitat_Behavior_cn: 分布于东非、马达加斯加至毛里求斯等西印度洋珊瑚礁斜坡，常成对或小群巡游，以珊瑚虫、多毛类蠕虫及底栖小型无脊椎动物为食。
+Habitat_Behavior_en: Inhabits coral reef slopes in the western Indian Ocean from East Africa and Madagascar to Mauritius, cruising in pairs or small groups to feed on coral polyps, polychaete worms, and small benthic invertebrates.
+Physical_Characteristics_cn: 银灰白底色上排列着无数深色细点与交错网格纹路，宛如披着一层细腻的珍珠网纱，背鳍与臀鳍边缘点缀明黄色，尾鳍呈鲜亮明黄色，优雅清丽。
+Physical_Characteristics_en: Silvery greyish-white body patterned with fine dark spots and intersecting grid lines like a fine mesh, with yellow edging on the dorsal and anal fins and a bright yellow tail fin.
+Conservation_Awareness_cn: 西印度洋珊瑚礁面临水温升高与沿岸开发威胁，保护活体珊瑚礁与减少塑料垃圾入海有助于守护这类银光闪闪的礁区蝶鱼。
+Conservation_Awareness_en: Western Indian Ocean reefs face warming and coastal development pressures, so protecting live corals and cutting marine plastic helps safeguard these butterflyfish.

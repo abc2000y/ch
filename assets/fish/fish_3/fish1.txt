@@ -1,0 +1,18 @@
+name_cn: 女王神仙鱼（额斑刺蝶鱼）
+name_en: Queen Angelfish (Holacanthus ciliaris)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 西大西洋珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Western Atlantic Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 女王神仙鱼是西大西洋珊瑚礁中极具代表性的大型盖刺鱼，体色华丽且额部具“皇冠”斑纹，常在礁坡巡游觅食海绵与底栖生物。
+description_en: Queen angelfish is a signature large angelfish of western Atlantic coral reefs, famed for dazzling coloration and a crown-like forehead mark while patrolling reef slopes for sponges and benthos.
+Consumption_Note_cn: 属西大西洋珊瑚礁大型盖刺鱼类，主要作为高颜值海水观赏鱼，因潜在雪卡毒素蓄积风险且肉质不佳，不建议食用。
+Consumption_Note_en: A large western Atlantic coral reef angelfish kept primarily as a high-appeal marine ornamental fish; not recommended for eating due to potential ciguatera risk and poor culinary quality.
+Habitat_Behavior_cn: 分布于佛罗里达、巴哈马、加勒比海至巴西沿海的珊瑚礁区，常独自或成对在珊瑚礁斜坡巡游，主要以海绵、被囊动物及藻类为食。
+Habitat_Behavior_en: Found on coral reefs from Florida, the Bahamas, and the Caribbean to Brazil; patrols reef slopes singly or in pairs, feeding mainly on sponges, tunicates, and algae.
+Physical_Characteristics_cn: 成鱼体长可达 35 至 45 厘米，通体呈电光蓝与金黄色交织的华丽光泽，头顶有一枚带亮蓝圆环的黑斑宛如“皇冠”，背鳍与臀鳍向后拉出飘逸丝状长尖。
+Physical_Characteristics_en: Adults reach about 35–45 cm with a dazzling blend of electric-blue and golden-yellow tones, a dark crown-like spot ringed in bright blue on the forehead, and trailing filaments on the dorsal and anal fins.
+Conservation_Awareness_cn: 女王神仙鱼是加勒比珊瑚礁的标志性物种，保护原生海绵群落与珊瑚礁生态、杜绝破坏性捕捞是守护其艳丽身姿的关键。
+Conservation_Awareness_en: Queen angelfish are iconic on Caribbean reefs; protecting native sponge communities and reef ecosystems while preventing destructive fishing is key to keeping them thriving.

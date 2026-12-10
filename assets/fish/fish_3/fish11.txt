@@ -1,0 +1,18 @@
+name_cn: 三间火箭近亲——黄火箭（黄长吻镊口鱼 / 长嘴蝶）
+name_en: Yellow Longnose Butterflyfish (Forcipiger flavissimus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁经典观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Classic Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 黄火箭是印度洋—太平洋向海珊瑚礁外坡常见的蝴蝶鱼，柠檬黄躯干配黑白分界头部与细长管状吻部，常成对或成小群倒悬游动啄食珊瑚缝隙小生物。
+description_en: Yellow longnose butterflyfish is a butterflyfish of seaward outer reef slopes in the Indo-Pacific with a lemon-yellow body, sharp black-and-white head pattern, and long tubular snout, swimming singly, in pairs, or in small groups to pick worms and small invertebrates from crevices.
+Consumption_Note_cn: 体长约 18 至 22 厘米，体型侧扁多刺，属经典热带珊瑚礁观赏鱼，无食用价值。
+Consumption_Note_en: About 18–22 cm long with a compressed, spiny body; a classic tropical reef ornamental fish with no culinary value.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋水深 2 至 110 米的向海珊瑚礁外坡，常成对或成小群倒悬游动，用极度细长的管状吻部深入珊瑚缝隙啄食蠕虫、海胆管足与小型甲壳类。
+Habitat_Behavior_en: Inhabits seaward outer reef slopes at 2–110 m across the Indo-Pacific, often hovering or angling in pairs or small groups and using its elongated tubular snout to extract worms, sea urchin tube feet, and small crustaceans from crevices.
+Physical_Characteristics_cn: 躯干呈纯净耀眼的柠檬黄色，头部上半部漆黑、下半部雪白，形成锋利的黑白分界线，臀鳍后方点缀一枚精致小黑点，灵动如一把明黄色小镊子。
+Physical_Characteristics_en: Bright lemon-yellow body with a sharp split between a black upper head and white lower head and a neat black spot near the rear anal fin.
+Conservation_Awareness_cn: 黄火箭依赖结构复杂的造礁珊瑚与岩缝获取食物，防止珊瑚白化与机械破坏能为它们保留丰富的天然缝隙猎场。
+Conservation_Awareness_en: Yellow longnose butterflyfish depend on complex coral and rock crevices for prey, so preventing bleaching and physical reef damage preserves their foraging habitat.

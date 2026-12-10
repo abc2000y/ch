@@ -1,0 +1,18 @@
+name_cn: 月眉蝶近亲——红尾蝶（红尾蝴蝶鱼 / 尾红蝴蝶鱼）
+name_en: Redtail Butterflyfish (Chaetodon collare)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印度洋珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indian Ocean Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 红尾蝶是印度洋、安达曼海及泰国湾珊瑚礁与岩礁区常见的蝴蝶鱼，巧克力棕至炭黑躯干配纯白眼带与鲜亮朱红尾基，常成群或成对巡游觅食珊瑚虫与藻类。
+description_en: Redtail butterflyfish is a butterflyfish of coral and rocky reefs in the Indian Ocean, Andaman Sea, and Gulf of Thailand featuring a white eye bar and bright vermilion tail base on a chocolate-brown to charcoal body while foraging in pairs or groups on coral polyps and algae.
+Consumption_Note_cn: 体长约 15 至 18 厘米，鱼体侧扁多刺，属高颜值珊瑚礁观赏鱼，无食用价值。
+Consumption_Note_en: About 15–18 cm long with a compressed, spiny body; a striking coral-reef ornamental fish with no culinary value.
+Habitat_Behavior_cn: 分布于印度洋、安达曼海及泰国湾水深 3 至 20 米的珊瑚礁与岩礁区，常成群或成对巡游，以珊瑚虫、藻类及底栖小型无脊椎动物为食。
+Habitat_Behavior_en: Found on coral and rocky reefs at 3–20 m in the Indian Ocean, Andaman Sea, and Gulf of Thailand, cruising in pairs or groups to feed on coral polyps, algae, and small benthic invertebrates.
+Physical_Characteristics_cn: 躯干呈深邃巧克力棕至炭黑，眼部有一道醒目的纯白竖带，鳃盖后缘及胸鳍基部点缀亮白与微蓝光泽，尾鳍基部呈鲜亮朱红色并带黑白纹带，撞色极富戏剧感。
+Physical_Characteristics_en: Chocolate-brown to charcoal body with a crisp white vertical eye bar, white and faint blue accents on the gill cover and pectoral base, and a bright vermilion tail base with black-and-white markings.
+Conservation_Awareness_cn: 红尾蝶依赖健康茂密的珊瑚礁群落获取食物，减少海洋塑料垃圾与沿岸生活污水排海能守护这片清澈的印度洋礁区。
+Conservation_Awareness_en: Redtail butterflyfish depend on healthy coral communities for food, so cutting marine plastic and coastal sewage helps keep Indian Ocean reefs clean.

@@ -1,0 +1,18 @@
+name_cn: 法老乌贼（虎斑乌贼）
+name_en: Pharaoh Cuttlefish (Sepia pharaonis)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太重要经济与观赏头足类
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Commercial & Display Cephalopod
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 法老乌贼（学名：Sepia pharaonis）是印度洋—西太平洋海域体型较大、辨识度极高的常见乌贼。它以体背醒目的深棕与象牙白虎斑条纹以及优雅波浪状游姿著称，既具备极高的海洋馆展示观赏价值，也是沿海重要的优质食用头足类，烹饪前需去除体内钙质内壳（海螵蛸）与墨囊。
+description_en: The Pharaoh Cuttlefish (Sepia pharaonis) is a large, striking cuttlefish species native to the Indo-West Pacific. Renowned for its bold tiger-like stripes of dark brown and ivory white and its graceful, undulating fin locomotion, it is both a prized public aquarium exhibit and a valued coastal food cephalopod, requiring removal of its calcareous cuttlebone and ink sac before cooking.
+Consumption_Note_cn: 肉质厚实爽脆、味道鲜美，适合白灼、爆炒、烧烤或制作墨鱼丸；内壳（海螵蛸）亦是传统中药材。选购时建议优先选择正规可持续渔业捕捞或人工养殖个体。
+Consumption_Note_en: Its thick, crisp, and sweet flesh is prized for blanching, stir-frying, grilling, or making cuttlefish balls, while its internal cuttlebone is also used in traditional medicine. Consumers should prioritize sustainably harvested or aquacultured sources.
+Habitat_Behavior_cn: 广泛分布于红海、波斯湾、印度洋至西太平洋水深 1 至 130 米的近岸珊瑚礁、海草床与沙泥底海域。白天多贴近礁石或沙底利用斑纹伪装潜伏，黄昏与夜间积极捕食鱼类、螃蟹与虾类，遇敌时喷出浓黑墨汁掩护逃脱。
+Habitat_Behavior_en: Widely distributed from the Red Sea and Persian Gulf across the Indian Ocean to the Western Pacific at depths of 1 to 130 meters over reefs, seagrass beds, and sandy bottoms. During the day it relies on striped camouflage near the seabed, emerging at dusk and night to hunt fish, crabs, and shrimp while ejecting dense black ink to evade predators.
+Physical_Characteristics_cn: 成年胴长可达 35 至 42 厘米（体重可达 4 至 5 公斤），躯干宽厚呈椭圆形，内部具舟形白色石灰质内壳，周身环绕一圈波浪形半透明肉鳍。雄鱼求偶时体背呈现对比强烈的深褐与纯白虎斑横纹，腕足外侧闪耀荧光蓝紫边线。
+Physical_Characteristics_en: Reaching a mantle length of 35–42 centimeters and weights up to 4–5 kilograms, it has a broad, oval torso housing an internal boat-shaped calcareous cuttlebone and surrounded by a continuous undulating fin skirt. Courting males display dramatic dark brown and crisp white tiger stripes alongside iridescent blue-violet arm edges.
+Conservation_Awareness_cn: 法老乌贼在繁殖季会集中游向近岸珊瑚礁与海草区产卵，保护春季产卵场、实施休渔期管理并减少近海塑料污染，有助于维持其健康稳定的渔业与生态种群。
+Conservation_Awareness_en: Pharaoh Cuttlefish congregate in shallow coral reefs and seagrass beds during spawning seasons. Protecting coastal spawning grounds, enforcing seasonal fishing closures, and curbing marine plastic pollution help sustain healthy wild populations.

@@ -1,0 +1,18 @@
+name_cn: 鸡心倒吊（红海鸡心刺尾鲷）
+name_en: Achilles Tang (Acanthurus achilles)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 太平洋中东部珊瑚礁鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Central-Eastern Pacific Coral Reef Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 鸡心倒吊是夏威夷及大洋洲岛屿周边浅水激流浪涌带中极具辨识度的刺尾鲷，墨黑体色配亮橙泪滴斑，对高溶氧环境要求高。
+description_en: Achilles tang is a distinctive surgeonfish of high-flow shallow surge zones around Hawaii and Oceania, marked by a velvety dark body and bright orange-red teardrop patch and demanding high dissolved oxygen.
+Consumption_Note_cn: 体长约 20 至 25 厘米（大型个体近 30 厘米），体型侧扁肉少，属名贵海水观赏鱼，不供食用。
+Consumption_Note_en: About 20–25 cm long (with large individuals near 30 cm) and laterally compressed with little flesh; a prized marine aquarium fish and not for consumption.
+Habitat_Behavior_cn: 栖息于夏威夷及大洋洲岛屿周边水流湍急、含氧量极高的浅水向海浪涌带，游速迅猛、领地意识极强，日间不断刮食礁石上的附着藻类。
+Habitat_Behavior_en: Inhabits fast-flowing, well-oxygenated shallow seaward surge zones around Hawaii and Oceania; swift and strongly territorial, scraping attached algae from rocks during the day.
+Physical_Characteristics_cn: 通体呈深邃如墨的天鹅绒黑棕色，尾柄前侧有一枚极度醒目的泪滴状亮橙红色大斑块，背鳍、臀鳍及尾鳍边缘亦镶有亮橙红细线。
+Physical_Characteristics_en: Deep velvety black-brown body with a prominent teardrop-shaped bright orange-red patch on the caudal peduncle and fine orange-red edging on the dorsal, anal, and caudal fins.
+Conservation_Awareness_cn: 鸡心倒吊对水质溶氧与激流生境极为挑剔，保护太平洋岛屿周边洁净的浅礁浪涌带对其生存至关重要。
+Conservation_Awareness_en: Achilles tangs are sensitive to dissolved oxygen and surge habitats; protecting clean shallow reef surge zones around Pacific islands is vital for their survival.

@@ -1,0 +1,18 @@
+name_cn: 炮弹鱼——小丑炮弹（花斑拟鳞鲀）
+name_en: Clown Triggerfish (Balistoides conspicillum)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁大型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Large Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 炮弹鱼小丑炮弹是印度洋—太平洋珊瑚礁外坡陡壁上色彩对比强烈的大型鳞鲀，颌齿坚硬，能捕食海胆等硬壳底栖无脊椎动物。
+description_en: Clown triggerfish is a boldly patterned large triggerfish of Indo-Pacific outer reef walls with strong jaws capable of preying on sea urchins and hard-shelled benthos.
+Consumption_Note_cn: 鳞鲀科鱼类皮肤坚韧如革，部分热带礁区个体可能含有雪卡毒素或内脏毒素，不建议食用，主要用于大型纯鱼缸观赏。
+Consumption_Note_en: Triggerfishes have tough leathery skin and may pose ciguatera or visceral toxin risks in some tropical reefs; not recommended for eating, kept mainly in large fish-only aquariums.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋珊瑚礁外坡陡壁，性格独立凶猛、牙齿坚硬，喜捕食海胆、贝类、螃蟹等硬壳底栖无脊椎动物。
+Habitat_Behavior_en: Widespread on steep outer reef slopes across the Indo-Pacific; independent and assertive with strong teeth, preying on sea urchins, mollusks, crabs, and other hard-shelled benthos.
+Physical_Characteristics_cn: 成鱼体长可达 35 至 50 厘米，上半身为深黑底色配金黄网纹，下半身布满醒目的纯白大圆斑，嘴唇呈明艳橘黄色，造型极具艺术冲击力。
+Physical_Characteristics_en: Adults reach about 35–50 cm with a black upper body netted in golden yellow, large white spots on the lower body, and bright orange-yellow lips for striking visual contrast.
+Conservation_Awareness_cn: 小丑炮弹能控制海胆数量防止珊瑚礁被过度啃食，保护大型捕食性礁鱼有助于维持珊瑚礁食物网的顶级平衡。
+Conservation_Awareness_en: Clown triggerfish help regulate sea urchin numbers and prevent overgrazing on reefs, so protecting large predatory reef fishes supports food-web balance.

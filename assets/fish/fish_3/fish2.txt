@@ -1,0 +1,18 @@
+name_cn: 蓝环神仙的远亲——灰神仙鱼（黑盖刺鱼）
+name_en: Gray Angelfish (Pomacanthus arcuatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 西大西洋珊瑚礁鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Western Atlantic Coral Reef Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 灰神仙鱼是西大西洋热带及亚热带珊瑚礁与海草床附近常见的大型盖刺鱼，体态宽阔稳重，幼鱼常参与礁区清洁互动。
+description_en: Gray angelfish is a broad, sturdy large angelfish of tropical and subtropical western Atlantic reefs and nearby seagrass beds, with juveniles acting as cleaners.
+Consumption_Note_cn: 属热带珊瑚礁大型杂食/海绵食性鱼类，存在雪卡毒素蓄积隐患，不作食用推荐。
+Consumption_Note_en: A large tropical reef omnivore/spongivore with potential ciguatera accumulation risk; not recommended for eating.
+Habitat_Behavior_cn: 栖息于西大西洋热带及亚热带珊瑚礁与海草床附近，性格沉稳大胆，常成对巡游，幼鱼同样会在礁区清洁站为其他鱼类清理寄生虫。
+Habitat_Behavior_en: Inhabits tropical and subtropical western Atlantic coral reefs and nearby seagrass beds; calm and bold, often cruising in pairs, while juveniles clean parasites from other fishes at cleaning stations.
+Physical_Characteristics_cn: 成鱼体长可达 40 至 50 厘米，体型宽阔高大，全身覆盖优雅的银灰色鳞片并点缀细密深色斑点，胸鳍内侧呈亮黄色，气质大气稳重。
+Physical_Characteristics_en: Adults reach about 40–50 cm with a broad, deep body covered in silvery-grey scales speckled with fine dark dots and a bright yellow inner pectoral fin.
+Conservation_Awareness_cn: 大型神仙鱼生长较慢且对海绵资源依赖度高，减少近岸渔网误捕并维护海洋保护区有助于保持其种群稳定。
+Conservation_Awareness_en: Large angelfish grow slowly and rely heavily on sponge resources; reducing coastal net bycatch and maintaining marine protected areas helps keep populations stable.
