@@ -1,0 +1,18 @@
+name_cn: 蓝点鳐（蓝斑条尾魟）
+name_en: Bluespotted Ribbontail Ray (Taeniura lymma)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太浅海珊瑚礁底栖鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Shallow Reef Benthic Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 蓝点鳐是印度洋—西太平洋浅海珊瑚礁沙底与泻湖常见的大型底栖软骨鱼，黄褐体盘密布电光蓝圆斑且尾具蓝纵带，涨潮时游向浅滩觅食底栖无脊椎动物。
+description_en: Bluespotted ribbontail ray is a benthic ray of shallow coral-reef sand and lagoons across the Indo-West Pacific with glowing electric-blue spots on a tan disc and blue tail stripes, moving into shallows on rising tides to hunt benthic invertebrates.
+Consumption_Note_cn: 属珊瑚礁软骨鱼类，尾刺具毒腺且野外种群受栖息地退化威胁，不建议捕食，主要用于大型海洋馆生态展示。
+Consumption_Note_en: A coral-reef cartilaginous fish with a venomous tail spine and habitat pressures in the wild; not recommended for harvest, kept mainly for large public aquarium displays.
+Habitat_Behavior_cn: 广泛分布于印度洋—西太平洋水深 1 至 30 米的珊瑚礁沙底与泻湖区，白天常半埋在珊瑚礁洞穴或沙地中休息，涨潮时随水流游向浅滩觅食贝类、虾蟹与蠕虫。
+Habitat_Behavior_en: Widespread on reef sand and lagoons at 1–30 m across the Indo-West Pacific, resting partly buried in caves or sand by day and moving onto shallows on rising tides to eat mollusks, shrimp, crabs, and worms.
+Physical_Characteristics_cn: 体盘宽约 30 至 35 厘米（全长可达 70 厘米），椭圆扁平的黄褐色背盘上密布璀璨发光的电光蓝色圆斑，尾部两侧延伸出两条亮蓝色纵带，游动时如水下飞毯般优雅。
+Physical_Characteristics_en: Oval flattened tan disc about 30–35 cm wide (up to about 70 cm total length) covered in glowing electric-blue spots with two bright blue stripes along the tail.
+Conservation_Awareness_cn: 浅海珊瑚礁沙底与泻湖是蓝点鳐的重要繁殖与觅食场，杜绝底拖网作业、保护红树林与珊瑚礁连通生境对其种群延续至关重要。
+Conservation_Awareness_en: Shallow reef sand and lagoons serve as key feeding and nursery grounds for bluespotted ribbontail rays, making ban on bottom trawling and protection of mangrove-reef connectivity vital.

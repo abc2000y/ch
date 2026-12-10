@@ -1,0 +1,18 @@
+name_cn: 黑边公子小丑（黑背心小丑 / 佩氏双锯鱼）
+name_en: True Percula Clownfish (Amphiprion percula)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 人工繁育成熟物种
+Conservation_Status_en: IUCN Least Concern (LC) · Well-Established Captive-Bred Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 黑边公子小丑是新几内亚、所罗门群岛及大堡礁北部浅海珊瑚礁常见的小丑鱼，亮橘红体表配三条黑边白带，专一与公主海葵、地毯海葵共生。
+description_en: True percula clownfish is a small anemonefish of shallow reefs in New Guinea, the Solomon Islands, and the northern Great Barrier Reef with three black-edged white bars on bright orange-red, living with magnificent or carpet anemones.
+Consumption_Note_cn: 体长约 7 至 9 厘米，属全球最受欢迎的经典海水观赏鱼之一，不作食用用途。
+Consumption_Note_en: About 7–9 cm long; one of the most popular classic marine ornamental fishes and not used for food.
+Habitat_Behavior_cn: 分布于新几内亚、所罗门群岛及大堡礁北部浅海珊瑚礁，专一与公主海葵、地毯海葵共生，性格温顺恋家，常成对在海葵触手间摇摆游动。
+Habitat_Behavior_en: Inhabits shallow reefs off New Guinea, the Solomon Islands, and the northern Great Barrier Reef with magnificent or carpet anemones; calm and home-bound, weaving in pairs among tentacles.
+Physical_Characteristics_cn: 通体呈浓郁饱和的亮橘红色，横贯三条如拼图般不规则的雪白宽带，每条白带外侧均镶有厚重醒目的纯黑宽边，色彩对比比普通公子小丑更加浓烈。
+Physical_Characteristics_en: Rich bright orange-red body crossed by three somewhat irregular white bars heavily bordered in bold black for stronger contrast than typical ocellaris clownfish.
+Conservation_Awareness_cn: 野生海葵在珊瑚白化事件中极易死亡，坚持选购人工繁殖的黑边公子小丑、拒买野生海葵，能有效减轻珊瑚礁共生系统的压力。
+Conservation_Awareness_en: Wild anemones suffer during bleaching events, so choosing captive-bred true percula clownfish and avoiding wild anemones helps ease reef symbiosis pressure.

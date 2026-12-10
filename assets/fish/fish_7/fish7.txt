@@ -1,0 +1,18 @@
+name_cn: 蓝眼黄新娘近亲——波塔神仙（夏威夷火焰仙 / 波特刺蝶鱼）
+name_en: Potter's Angelfish (Centropyge potteri)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 夏威夷群岛特有物种
+Conservation_Status_en: IUCN Least Concern (LC) · Hawaiian Islands Endemic Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 波塔神仙是夏威夷群岛及约翰斯顿环礁特有的小型盖刺鱼，前亮橙红后午夜蓝并带黑蓝波浪网纹，贴近岩壁与珊瑚丛啃食微藻与有机碎屑。
+description_en: Potter's angelfish is a dwarf angelfish endemic to the Hawaiian Islands and Johnston Atoll, grading from bright orange-red anteriorly to midnight blue posteriorly with fine dark-blue wavy patterning while grazing microalgae and detritus near rocks and corals.
+Consumption_Note_cn: 体长约 10 至 12 厘米，体型小巧侧扁，属夏威夷群岛代表性观赏鱼，无食用价值。
+Consumption_Note_en: About 10–12 cm long and laterally compressed; a signature ornamental fish of the Hawaiian Islands with no culinary value.
+Habitat_Behavior_cn: 仅分布于夏威夷群岛及约翰斯顿环礁水深 5 至 130 米的珊瑚礁与玄武岩礁区，喜贴近岩壁与指状珊瑚丛啃食微藻与有机碎屑。
+Habitat_Behavior_en: Restricted to coral and basalt reefs at 5–130 m in the Hawaiian Islands and Johnston Atoll, grazing microalgae and organic detritus close to rock faces and finger corals.
+Physical_Characteristics_cn: 前半身呈绚丽的亮橙红色，向后渐变为深邃午夜蓝，全身上下密布如虎皮纹与珍珠点交织的精细黑蓝波浪网纹，背鳍与臀鳍边缘镶荧光蓝线，华丽迷人。
+Physical_Characteristics_en: Bright orange-red front body grading to midnight blue behind, covered in fine dark-blue wavy reticulations with electric-blue edging along the dorsal and anal fins.
+Conservation_Awareness_cn: 夏威夷群岛高度重视本土特有鱼类保育并已全面禁捕野生观赏鱼，支持原产地生态保护政策、拒绝非法走私采捕是对它的最好守护。
+Conservation_Awareness_en: Hawaii strongly protects native endemic fishes and restricts wild aquarium collection, so respecting local conservation rules and avoiding illegal harvest helps protect them.

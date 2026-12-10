@@ -1,0 +1,18 @@
+name_cn: 玫瑰龙（红眼玫瑰丝鳍隆头鱼 / 红背丝鳍鹦鲷）
+name_en: Rosy-scales Fairy Wrasse / Roseafascia Fairy Wrasse (Cirrhilabrus roseafascia)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 西太平洋深礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Western Pacific Deep Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 玫瑰龙是西太平洋深水珊瑚礁碎石坡上的隆头鱼，雄鱼具玫瑰粉与珊瑚红渐变及品红侧带，喜在弱光岩礁上方成小群巡游捕食浮游动物。
+description_en: Roseafascia fairy wrasse is a wrasse of deeper coral-rubble slopes in the western Pacific, with males showing rosy-pink to coral-red coloration and a magenta side band while schooling over low-light reefs for zooplankton.
+Consumption_Note_cn: 体长约 10 至 13 厘米，体型纤长优雅，属名贵深水海水观赏鱼，不供食用。
+Consumption_Note_en: About 10–13 cm long with a slender, graceful body; a prized deep-water marine aquarium fish and not for consumption.
+Habitat_Behavior_cn: 分布于西太平洋水深 30 至 80 米的深水珊瑚礁碎石坡，喜在弱光深海岩礁上方成小群巡游捕食浮游动物，夜间钻入礁缝吐出黏液茧休息。
+Habitat_Behavior_en: Found on deep coral-rubble slopes at 30–80 m in the western Pacific, schooling above low-light reefs to eat zooplankton and sheltering in crevices with a mucus cocoon at night.
+Physical_Characteristics_cn: 雄鱼通体呈浪漫的玫瑰粉与珊瑚红渐变，体侧中央横贯一道浓郁的品红色宽带，背鳍高耸且缀有亮黄与电光蓝边纹，游姿飘逸如水中丝带。
+Physical_Characteristics_en: Males display rosy-pink to coral-red coloration with a rich magenta band along the mid-flank and a tall dorsal fin edged in bright yellow and electric blue.
+Conservation_Awareness_cn: 深水珊瑚礁坡生态系统脆弱且极易受海底废弃渔具缠绕破坏，清理海洋幽灵渔网有助于保护这些深海精灵。
+Conservation_Awareness_en: Deep coral-rubble slopes are vulnerable to entanglement from lost fishing gear, so removing ghost nets helps protect these reef fishes.

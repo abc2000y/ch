@@ -1,0 +1,18 @@
+name_cn: 红海黄金神仙（阿拉伯新娘 / 黄尾盖刺鱼）
+name_en: Arabian Angelfish / Yellowbar Angelfish (Pomacanthus maculosus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 红海及波斯湾大型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Red Sea and Persian Gulf Large Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 红海黄金神仙是红海、波斯湾至东非沿岸珊瑚礁与岩礁区常见的大型盖刺鱼，深邃宝蓝至紫蓝色体表中央具亮金黄地图状大斑块，喜在礁石洞穴与海绵丰富区域巡游觅食。
+description_en: Arabian angelfish is a large angelfish of coral and rocky reefs from the Red Sea and Persian Gulf to East Africa, featuring a bright golden-yellow map-like patch on a deep royal-blue to purple-blue body while foraging near caves and sponges.
+Consumption_Note_cn: 属热带珊瑚礁大型盖刺鱼类，主要作为大型海水展示缸观赏鱼，因潜在雪卡毒素蓄积风险且肉质粗硬，不建议食用。
+Consumption_Note_en: A large tropical reef angelfish kept primarily for large marine display tanks; not recommended for eating due to potential ciguatera accumulation risk and tough, coarse flesh.
+Habitat_Behavior_cn: 分布于红海、波斯湾至东非沿岸水深 4 至 50 米的珊瑚礁与岩礁区，耐受力较强，喜独自在礁石洞穴与海绵丰富区域巡游觅食。
+Habitat_Behavior_en: Found on coral and rocky reefs at 4–50 m from the Red Sea and Persian Gulf to East Africa; relatively hardy and preferring to patrol singly around reef caves and sponge-rich areas.
+Physical_Characteristics_cn: 成鱼体长可达 40 至 50 厘米，通体呈深邃皇家宝蓝至紫蓝色，躯干中央绘有一片醒目的亮金黄色地图状大斑块，尾鳍半透明并点缀蓝黄细纹，气派非凡。
+Physical_Characteristics_en: Adults reach about 40–50 cm with a deep royal-blue to purple-blue body, a bold bright golden-yellow map-like patch across the mid-flank, and a translucent tail fin marked with fine blue and yellow lines.
+Conservation_Awareness_cn: 波斯湾与红海近岸填海与航运对珊瑚礁压力显著，加强区域海洋保护区管理、减少近岸排污能有效守护这一地域代表物种。
+Conservation_Awareness_en: Nearshore reclamation and shipping pressure reefs in the Persian Gulf and Red Sea, so stronger regional marine protected areas and reduced coastal sewage help safeguard this signature species.

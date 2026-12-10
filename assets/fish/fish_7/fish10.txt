@@ -1,0 +1,18 @@
+name_cn: 喷射机近亲——金头虾虎（金头瓦片虾虎 / 丝鳍古比）
+name_en: Yellowhead Sleeper Goby / Golden-headed Sleeper Goby (Valenciennea strigata)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁翻砂功能鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Sand-Sifting Coral Reef Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 金头虾虎是印度洋—太平洋浅海泻湖与珊瑚礁沙质底区常见的小型虾虎，金黄头部带眼下蓝纹、珍珠白躯干，常成对吞沙过滤有机物并滤出洁净细沙。
+description_en: Yellowhead sleeper goby is a sand-sifting goby of shallow lagoons and sandy reef bottoms across the Indo-Pacific with a golden-yellow head, blue subocular streak, and pearly-white body, taking in sand in pairs to filter organic matter and release clean sand.
+Consumption_Note_cn: 体长约 10 至 14 厘米，体型修长灵动，属珊瑚礁重要清洁翻砂观赏鱼，无食用价值。
+Consumption_Note_en: About 10–14 cm long with a slender, nimble body; an important sand-sifting aquarium fish with no culinary value.
+Habitat_Behavior_cn: 广泛栖息于印度洋—太平洋浅海泻湖与珊瑚礁沙质底区，常一夫一妻成对活动，不断用大嘴吞入海底白沙、过滤其中的微型有机物后从鳃孔滤出洁净细沙。
+Habitat_Behavior_en: Widespread on shallow lagoons and sandy reef bottoms of the Indo-Pacific, usually in pairs taking mouthfuls of sand to filter out tiny organic matter and expelling clean sand through the gill openings.
+Physical_Characteristics_cn: 整个头部闪耀着纯粹浓郁的亮金黄色，眼下绘有一道锐利的电光蓝色斜纹，躯干呈纯净珍珠白并泛淡蓝光泽，体态修长优雅。
+Physical_Characteristics_en: Bright golden-yellow head with a sharp electric-blue stripe below the eye and a clean pearly-white body with a faint bluish sheen.
+Conservation_Awareness_cn: 金头虾虎是珊瑚礁沙底的天然“翻砂清洁工”，能防止海底沙床板结发黑，保护洁净无污染的近岸泻湖沙底就是保护它们的工作家园。
+Conservation_Awareness_en: Acting as natural sand cleaners, yellowhead sleeper gobies help keep reef sands aerated and clean, so protecting unpolluted lagoon sand beds safeguards their habitat.

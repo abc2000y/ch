@@ -1,0 +1,18 @@
+name_cn: 太平洋天狗吊（长吻鼻鱼近亲——丝尾鼻鱼 / 纹面天狗）
+name_en: Orangespine Unicornfish (Naso lituratus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 太平洋珊瑚礁大型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Pacific Coral Reef Large Ornamental Fish
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 太平洋天狗吊是太平洋热带珊瑚礁外坡、水道与泻湖常见的大型草食性鼻鱼，脸部具黑黄几何面罩纹且尾柄带亮橙骨刺，喜啃食马尾藻与网地藻等大型褐藻。
+description_en: Orangespine unicornfish is a large herbivorous unicornfish of outer reef slopes, channels, and lagoons on Pacific reefs, marked by black-and-yellow facial markings and bright orange caudal spines while grazing large brown algae like Sargassum and Dictyota.
+Consumption_Note_cn: 在太平洋岛屿部分地区有少量传统食用记录，但部分珊瑚礁区存在雪卡毒素蓄积风险，且尾柄两侧具亮橙色锋利骨刺，如今主要作为大型观赏鱼。
+Consumption_Note_en: Occasionally eaten traditionally in parts of the Pacific islands, but some reefs carry ciguatera risk and sharp bright-orange caudal spines require care, with the species now kept mainly as a large aquarium fish.
+Habitat_Behavior_cn: 广泛栖息于太平洋热带珊瑚礁外坡、水道与泻湖区，常结小群巡游，以马尾藻、网地藻等大型叶状褐藻为主食。
+Habitat_Behavior_en: Widespread on tropical Pacific outer reef slopes, channels, and lagoons, cruising in small groups and feeding mainly on leafy brown algae such as Sargassum and Dictyota.
+Physical_Characteristics_cn: 成鱼体长可达 40 至 45 厘米，流线型身躯呈温润石板灰褐色，脸部带有黑黄相间的几何面罩纹与亮橙色嘴唇，尾柄两侧镶有两对耀眼的亮橙色骨刺，帅气十足。
+Physical_Characteristics_en: Adults reach about 40–45 cm with a streamlined slate grey-brown body, black-and-yellow geometric facial markings, bright orange lips, and two pairs of bright orange spines on each side of the caudal peduncle.
+Conservation_Awareness_cn: 天狗吊专门啃食其他草食鱼不愿吃的大型褐藻，是防止珊瑚礁被海藻覆盖的关键角色，保护大型草食礁鱼即是维持珊瑚礁生态平衡。
+Conservation_Awareness_en: Orangespine unicornfish consume large brown algae avoided by many other herbivores, helping prevent algal overgrowth on corals and supporting reef balance.

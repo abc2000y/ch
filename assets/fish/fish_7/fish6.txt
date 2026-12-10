@@ -1,0 +1,18 @@
+name_cn: 火背神仙（非洲火焰仙 / 橙背刺蝶鱼）
+name_en: African Flameback Angelfish (Centropyge acanthops)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 西印度洋珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Western Indian Ocean Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 火背神仙是东非至南非沿岸珊瑚碎石区与礁坡常见的小型盖刺鱼，头背及背鳍亮金橙色、下半身与臀鳍深宝蓝，贴近碎珊瑚缝隙敏捷啄食藻类与微型甲壳类。
+description_en: African flameback angelfish is a lively dwarf angelfish of coral rubble and reef slopes from East Africa to South Africa with bright golden-orange head, back, and dorsal fin against a deep royal-blue lower body and anal fin, darting near rubble for algae and micro-crustaceans.
+Consumption_Note_cn: 体长约 8 至 10 厘米，体型小巧紧凑，属活力十足的海水观赏鱼，不供食用。
+Consumption_Note_en: About 8–10 cm long with a compact body; an active marine aquarium fish and not for consumption.
+Habitat_Behavior_cn: 栖息于东非至南非沿岸水深 6 至 40 米的珊瑚碎石区与礁坡，性格勇敢好动，常贴近海底碎珊瑚缝隙快速穿梭啄食藻类与微型甲壳类。
+Habitat_Behavior_en: Inhabits coral rubble and reef slopes at 6–40 m from East Africa to South Africa; bold and active, darting closely along rubble crevices to pick algae and small crustaceans.
+Physical_Characteristics_cn: 头部、背部及整个背鳍闪耀着炽热的亮金橙色，下半身与臀鳍则呈深邃浓郁的宝蓝色，眼周环绕电光蓝眼影，尾鳍半透明微黄，撞色鲜明饱满。
+Physical_Characteristics_en: Bright golden-orange head, back, and entire dorsal fin contrasting with a deep royal-blue lower body and anal fin, electric-blue eye shading, and a translucent slightly yellowish tail fin.
+Conservation_Awareness_cn: 西印度洋珊瑚碎石带是许多小型盖刺鱼的天然家园，规范观赏鱼采捕配额并保护沿岸珊瑚碎石生境对其种群稳定至关重要。
+Conservation_Awareness_en: Western Indian Ocean coral rubble zones shelter many dwarf angelfish, making harvest management and coastal rubble habitat protection important for population stability.

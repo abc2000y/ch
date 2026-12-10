@@ -1,0 +1,18 @@
+name_cn: 蜂鸟短尾鱿鱼（贝氏耳乌贼）
+name_en: Hummingbird Bobtail Squid (Euprymna berryi)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太浅海微型夜行头足类
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Micro Nocturnal Cephalopod
+Edible_cn: 否
+Edible_en: No
+description_cn: 蜂鸟短尾鱿鱼（学名：Euprymna berryi）是一种栖息于印度洋—西太平洋浅海的微型头足类，因体型娇小如蜂鸟且游动时一对半圆形肉鳍如小翅膀般高频扇动而得名。它同样拥有体内共生发光细菌，能在夜间发出柔和微光，且体表色彩变化丰富，是微距海洋摄影与神经科学研究的热门明星。
+description_en: The Hummingbird Bobtail Squid (Euprymna berryi) is a tiny cephalopod native to shallow Indo-West Pacific waters, named for its hummingbird-like size and rounded fins that flutter rapidly like miniature wings. Housing symbiotic bioluminescent bacteria, it emits a gentle ventral glow at night and displays vivid chromatophore patterns, making it a favorite of macro photographers and neuroscience researchers.
+Consumption_Note_cn: 体长仅三四厘米，体型极其袖珍，无任何食用价值，仅作海洋生物科普观察与科研展示。
+Consumption_Note_en: At only 3 to 4 centimeters long, this tiny cephalopod has no culinary value and is appreciated exclusively for marine education, macro observation, and scientific research.
+Habitat_Behavior_cn: 分布于日本南部、中国南海、菲律宾、印度尼西亚至印度洋沿岸水深 1 至 20 米的浅海沙质底与海草床区。白天擅长用腕足拨沙将全身埋入海底休眠，只留一双大眼睛露在沙面上；夜间钻出沙层在近底水层捕食小型虾类。
+Habitat_Behavior_en: Found across shallow sandy bottoms and seagrass beds at depths of 1 to 20 meters from southern Japan and the South China Sea through the Philippines and Indonesia to the Indian Ocean. It buries itself in sand during the day with only its eyes peeking out, emerging at night to hunt small shrimp near the seabed.
+Physical_Characteristics_cn: 成年全长仅 3 至 4 厘米，圆滚滚的短胖胴体两侧生有一对半圆形耳状肉鳍。通体呈水晶半透明银白色，体表点缀着鲜艳的红褐、亮橙与金黄色细密斑点，受到惊吓时可瞬间变为深栗红色并喷出小团墨汁。
+Physical_Characteristics_en: Reaching just 3 to 4 centimeters in total length, its plump, rounded mantle features a pair of semicircular ear-like fins. Its crystal-translucent silver-white body is speckled with vivid reddish-brown, bright orange, and golden spots, flushing deep chestnut-red and releasing a small puff of ink when startled.
+Conservation_Awareness_cn: 蜂鸟短尾鱿鱼依赖近岸洁净的细沙底质与海草床作为日间藏身所，减少沿海工程填海与底拖网扰动，能为这些精致的水下小精灵保留安心栖息地。
+Conservation_Awareness_en: Hummingbird Bobtail Squids rely on clean coastal fine-sand substrates and seagrass meadows for daytime concealment. Limiting coastal reclamation and bottom trawling preserves safe refuges for these delicate marine gems.

@@ -1,0 +1,18 @@
+name_cn: 草莓鱼近亲——双色草莓（紫黄拟雀鲷）
+name_en: Royal Dottyback / Bicolor Dottyback (Pictichromis paccagnellae)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁微型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Micro Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 双色草莓是印度洋—西太平洋珊瑚礁陡壁与岩洞阴影处常见的小型拟雀鲷，前荧光洋红紫后明艳金黄撞色分明，现已实现较成熟的人工繁育。
+description_en: Royal dottyback is a vivid small dottyback of steep reef walls and shaded caves in the Indo-Pacific with a sharp split between fluorescent magenta-purple anteriorly and bright golden-yellow posteriorly, now widely captive-bred.
+Consumption_Note_cn: 体长仅 6 至 7 厘米，体型小巧鲜艳，属经典小型海水观赏鱼，无食用价值。
+Consumption_Note_en: Only 6–7 cm long with a small, vivid body; a classic small marine ornamental fish with no culinary value.
+Habitat_Behavior_cn: 栖息于印度洋—西太平洋水深 5 至 50 米的珊瑚礁陡壁与岩洞阴影处，性格机警领地性强，常贴近洞口倒悬巡逻捕食小型甲壳类。
+Habitat_Behavior_en: Inhabits steep reef walls and shaded caves at 5–50 m across the Indo-Pacific; alert and territorial, patrolling upside-down near crevices to feed on small crustaceans.
+Physical_Characteristics_cn: 身体前半部分呈极致浓烈的荧光洋红紫，后半部分则突然切换为纯粹明艳的金黄色，中部由一道细窄白线垂直分隔，撞色冲击力堪称一绝。
+Physical_Characteristics_en: Intense fluorescent magenta-purple front body shifting abruptly to bright golden-yellow behind with a narrow white vertical divider and bold color contrast.
+Conservation_Awareness_cn: 如今双色草莓已实现大规模人工繁育，选择人工繁殖个体既能欣赏它惊艳的紫黄撞色，又能避免对野外珊瑚礁壁造成采捕干扰。
+Conservation_Awareness_en: Large-scale captive breeding is now established for royal dottybacks, allowing aquarists to enjoy their vivid colors while reducing collection pressure on wild reef walls.

@@ -1,0 +1,18 @@
+name_cn: 蓝点魔近亲——黄腹蓝魔（金腹刻齿雀鲷）
+name_en: Azure Demoiselle (Chrysiptera hemicyanea)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印澳群岛浅礁微型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Australian Shallow Reef Micro Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 黄腹蓝魔是东印度洋至西太平洋珊瑚礁泻湖与浅海分枝珊瑚丛常见的小型雀鲷，上半身电光宝蓝、腹部与尾鳍亮金黄，常以小群体围绕珊瑚枝桠觅食。
+description_en: Azure demoiselle is a small damselfish of reef lagoons and shallow branching corals from the eastern Indian Ocean to the western Pacific with electric royal-blue upper coloration and bright yellow belly and tail fin, foraging in small groups around coral branches.
+Consumption_Note_cn: 体长仅 5 至 7 厘米，娇小玲珑，属温和好看的小型海水观赏鱼，不作为食用鱼。
+Consumption_Note_en: Only 5–7 cm long and compact; a gentle, colorful small marine ornamental fish and not used as food.
+Habitat_Behavior_cn: 分布于东印度洋至西太平洋珊瑚礁泻湖与浅海分枝珊瑚丛，性格相对温和，喜以小群体围绕造礁珊瑚枝桠穿梭捕食浮游生物与藻类。
+Habitat_Behavior_en: Found in reef lagoons and shallow branching corals from the eastern Indian Ocean to the western Pacific; relatively calm, weaving in small groups around coral branches to eat plankton and algae.
+Physical_Characteristics_cn: 头部与上半身呈璀璨饱和的电光宝蓝色，腹部、臀鳍及尾鳍则呈现耀眼的明黄色，蓝黄斜切分割线条利落明快，光彩夺目。
+Physical_Characteristics_en: Bright electric royal-blue head and upper body contrasting sharply with a bright yellow belly, anal fin, and caudal fin.
+Conservation_Awareness_cn: 造礁石珊瑚的枝桠间是黄腹蓝魔赖以躲避天敌的天然堡垒，减少海洋塑料垃圾与碳排放、守护活珊瑚就能留住这抹亮丽蓝黄。
+Conservation_Awareness_en: Branching stony corals shelter azure demoiselles from predators, so cutting marine plastic and emissions to protect live corals helps keep them safe.

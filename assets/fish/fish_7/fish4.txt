@@ -1,0 +1,18 @@
+name_cn: 皇后神仙近亲——可可斯神仙（可可斯刺蝶鱼）
+name_en: Cocos Angelfish / Clipperton Angelfish (Holacanthus limbaughi)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 东太平洋海岛特有物种
+Conservation_Status_en: IUCN Least Concern (LC) · Eastern Pacific Island Endemic Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 可可斯神仙是狭域分布于东太平洋克利珀顿岛火山岩礁与珊瑚礁坡的特有大型盖刺鱼，天鹅绒黑蓝体色配体侧白斑与蓝鳍缘，常成小群在峭壁洞穴附近觅食。
+description_en: Cocos angelfish is a large angelfish endemic to volcanic and coral reef slopes around Clipperton Island in the eastern Pacific, showing a velvety dark blue-black body with a white flank spot and blue fin edges while foraging in small groups near cliffs.
+Consumption_Note_cn: 仅分布于偏远大洋海岛周边岩礁，属珍稀观赏鱼类，无食用价值，严禁商业滥捕。
+Consumption_Note_en: Restricted to rocky reefs off a remote oceanic island; a rare ornamental species with no food value and no commercial overharvesting.
+Habitat_Behavior_cn: 狭域分布于东太平洋克利珀顿岛水深 6 至 100 米的火山岩礁与珊瑚礁坡，常成小群活动于峭壁洞穴附近，以海绵、被囊动物及底栖藻类为食。
+Habitat_Behavior_en: Restricted to volcanic and coral reef slopes at 6–100 m around Clipperton Island in the eastern Pacific, moving in small groups near cliff caves to eat sponges, tunicates, and benthic algae.
+Physical_Characteristics_cn: 成鱼体长可达 30 至 35 厘米，浑身呈深邃天鹅绒黑蓝色，体侧中央点缀一枚醒目的纯白圆斑，胸鳍与尾鳍边缘泛着清冷亮蓝色光泽，冷艳神秘。
+Physical_Characteristics_en: Adults reach about 30–35 cm with a velvety black-blue body, a distinct central white spot on each flank, and cool bright-blue edging on the pectoral and caudal fins.
+Conservation_Awareness_cn: 大洋孤岛特有物种分布极度受限，维护克利珀顿岛周边海洋保护区、打击远洋非法捕捞是保护这类孤岛珍稀鱼类的唯一防线。
+Conservation_Awareness_en: Endemic island species have very limited ranges, making marine protected areas around Clipperton Island and curbing illegal fishing essential to protect them.
