@@ -1,0 +1,18 @@
+name_cn: 蓝面神仙鱼（黄面盖刺鱼）
+name_en: Blueface Angelfish (Pomacanthus xanthometopon)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁观赏鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 蓝面神仙鱼是印度洋—西太平洋泻湖与外礁斜坡上极具观赏魅力的大型盖刺鱼，面部蓝黄斑纹极具辨识度，成鱼多单独活动于洞穴周边。
+description_en: Blueface angelfish is a striking large angelfish of Indo-West Pacific lagoons and outer reef slopes, recognizable by its blue-and-yellow facial markings and adults patrolling near caves.
+Consumption_Note_cn: 属珊瑚礁大型盖刺鱼类，主要作为海水观赏鱼，因潜在雪卡毒素蓄积风险且肉质粗糙，不建议食用。
+Consumption_Note_en: A large coral reef angelfish kept primarily as a marine ornamental fish; not recommended for eating due to potential ciguatera toxin accumulation and coarse flesh.
+Habitat_Behavior_cn: 分布于印度洋—西太平洋水深 5 至 25 米的泻湖与外礁斜坡，成鱼多单独活动于洞穴附近，喜食海绵、被囊动物及底栖无脊椎动物。
+Habitat_Behavior_en: Found at 5–25 m in lagoons and outer reef slopes across the Indo-West Pacific; adults usually move singly near caves and feed on sponges, tunicates, and benthic invertebrates.
+Physical_Characteristics_cn: 成年体长可达 35 至 40 厘米，面部呈亮蓝色网格状花纹并配有一圈醒目金黄色眼罩，躯干鳞片镶亮蓝边，背鳍后缘具黑色眼斑。
+Physical_Characteristics_en: Adults reach about 35–40 cm with a bright blue reticulated face pattern, a bold golden-yellow eye mask, bright blue-edged body scales, and a black ocellus on the rear dorsal fin.
+Conservation_Awareness_cn: 保护沿海珊瑚礁壁与海绵群落、拒绝非法破坏性捕捞，才能让这类色彩华丽的大型神仙鱼在野外持续繁衍。
+Conservation_Awareness_en: Protecting coastal reef walls and sponge communities while rejecting destructive fishing helps keep these colorful large angelfish thriving in the wild.

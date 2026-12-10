@@ -1,0 +1,18 @@
+name_cn: 红海黄金蝶（金带蝴蝶鱼）
+name_en: Golden Butterflyfish (Chaetodon semilarvatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 红海代表性观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Red Sea Signature Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 红海黄金蝶是红海与亚丁湾珊瑚礁中极具代表性的金橙色蝴蝶鱼，常成群悬浮于桌状珊瑚下，黄昏后转向活跃觅食。
+description_en: Golden butterflyfish is a signature golden-orange butterflyfish of Red Sea and Gulf of Aden reefs, hovering in groups beneath table corals by day and feeding more actively around dusk.
+Consumption_Note_cn: 体长约 18 至 23 厘米，鱼体侧扁多刺，属经典热带珊瑚礁观赏鱼，不作食用用途。
+Consumption_Note_en: About 18–23 cm long with a laterally compressed, spiny body; a classic tropical reef ornamental fish and not used for food.
+Habitat_Behavior_cn: 主要分布于红海与亚丁湾珊瑚礁区，白天常成对或结成数十尾的壮观鱼群静止悬浮在桌状珊瑚下方，黄昏后开始积极觅食珊瑚虫与无脊椎动物。
+Habitat_Behavior_en: Found mainly on Red Sea and Gulf of Aden reefs; rests in pairs or groups of dozens beneath table corals by day and feeds more actively on coral polyps and invertebrates after dusk.
+Physical_Characteristics_cn: 通体覆盖温暖明亮的金橙黄色，体侧排列多条细腻的橘红色垂直细纹，眼后有一块深蓝灰色面罩状斑块，宛如水中流动的黄金。
+Physical_Characteristics_en: Warm bright golden-orange body with fine vertical reddish-orange lines along the sides and a dark blue-grey mask-like patch behind the eye.
+Conservation_Awareness_cn: 红海黄金蝶高度依赖健康茂密的造礁珊瑚作为日间庇护所，保护红海原生珊瑚群落即可守护这一标志性美景。
+Conservation_Awareness_en: Golden butterflyfish rely closely on dense, healthy reef-building corals for daytime shelter; protecting native Red Sea corals preserves this iconic sight.

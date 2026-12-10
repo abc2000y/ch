@@ -1,0 +1,18 @@
+name_cn: 皇后神仙近亲——法国神仙鱼
+name_en: French Angelfish (Pomacanthus paru)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 西大西洋珊瑚礁鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Western Atlantic Coral Reef Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 法国神仙鱼是西大西洋浅海珊瑚礁中体态高雅的大型盖刺鱼，成鱼常成对活动，幼鱼还能参与礁区“清洁”互动。
+description_en: French angelfish is an elegant large angelfish of shallow western Atlantic coral reefs, often swimming in pairs as adults while juveniles help pick parasites from larger fishes.
+Consumption_Note_cn: 属西大西洋热带珊瑚礁大型观赏鱼，野味偏重且部分海域存在雪卡毒素隐患，不建议作为食用鱼。
+Consumption_Note_en: A large western Atlantic tropical reef ornamental fish with strong gamey flavor and potential ciguatera risk in some areas; not recommended as a food fish.
+Habitat_Behavior_cn: 栖息于西大西洋（佛罗里达至巴西及加勒比海）浅海珊瑚礁，成鱼常成对出没，幼鱼还会充当“清洁工”帮大型鱼类啄食体表寄生虫。
+Habitat_Behavior_en: Inhabits shallow coral reefs of the western Atlantic (from Florida to Brazil and the Caribbean); adults often travel in pairs, while juveniles act as cleaners picking ectoparasites off larger fishes.
+Physical_Characteristics_cn: 成鱼体长可达 35 至 40 厘米，浑身呈深邃天鹅绒黑灰色，每片大鳞片边缘均勾勒出细腻的亮金黄色新月形金边，华贵典雅。
+Physical_Characteristics_en: Adults reach about 35–40 cm in velvety dark grey-black, with each large scale rimmed by a fine bright golden-yellow crescent edge.
+Conservation_Awareness_cn: 幼鱼在珊瑚礁清洁站中扮演重要生态角色，维持珊瑚礁生物多样性有助于保护整个礁区的自然健康循环。
+Conservation_Awareness_en: Juveniles play a valuable role at reef cleaning stations; maintaining coral reef biodiversity supports natural health cycles across the reef.

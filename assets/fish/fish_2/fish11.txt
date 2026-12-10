@@ -1,0 +1,18 @@
+name_cn: 青魔（蓝绿光背雀鲷）
+name_en: Blue-green Chromis (Chromis viridis)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 造礁珊瑚共生鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Reef-Building Coral Associated Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 青魔是印度洋—太平洋泻湖与浅礁中常见的群游型小型雀鲷，体色呈柔和的薄荷绿至冰晶蓝光泽，常聚集在鹿角珊瑚上方。
+description_en: Blue-green chromis is a schooling small damselfish of Indo-Pacific lagoons and shallow reefs with a soft mint-green to icy-blue sheen, often hovering above staghorn corals.
+Consumption_Note_cn: 体长约 6 至 8 厘米，娇小玲珑，属群游型海水观赏鱼，不作为食用鱼。
+Consumption_Note_en: About 6–8 cm long and compact; a schooling marine ornamental fish and not used as food.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋受保护的泻湖与浅礁区，喜欢成百上千尾密集集群游弋于分枝状鹿角珊瑚上方，受惊时齐刷刷钻入珊瑚枝桠间。
+Habitat_Behavior_en: Widespread in sheltered lagoons and shallow reefs of the Indo-Pacific, forming large schools above branching staghorn corals and diving into the branches when startled.
+Physical_Characteristics_cn: 通体散发柔和的薄荷绿至冰晶蓝金属光泽，随水流摆动和光线角度变化会折射出梦幻的珠光质感，极富群游美感。
+Physical_Characteristics_en: Shimmering soft mint-green to icy-blue metallic sheen that reflects pearlescent tones with movement and light angles, creating a striking schooling effect.
+Conservation_Awareness_cn: 青魔高度依赖健康繁茂的鹿角珊瑚作为庇护所，珊瑚白化与死去会直接令成群青魔失去家园，保护珊瑚礁就是保护万千小生命。
+Conservation_Awareness_en: Blue-green chromis depend closely on healthy branching corals for shelter; coral bleaching and mortality cost schools their homes, so protecting reefs protects many small lives.

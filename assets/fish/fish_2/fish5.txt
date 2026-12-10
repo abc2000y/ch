@@ -1,0 +1,18 @@
+name_cn: 深海乌贼
+name_en: Cuttlefish (Sepiida)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: 常见头足类 · 注重栖息地保护
+Conservation_Status_en: Common Cephalopod · Habitat Protection Emphasized
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 深海乌贼（乌贼目头足类）是海洋中智商极高、变色拟态能力出众的软体动物，体内具有独特的石灰质内壳（海螵蛸），靠喷水推进与波浪状肉鳍在深浅海底灵活游弋。
+description_en: Cuttlefish (order Sepiida) are highly intelligent marine cephalopods renowned for rapid color-changing camouflage, an internal calcareous cuttlebone for buoyancy control, and agile movement using undulating fins and jet propulsion.
+Consumption_Note_cn: 肉质鲜嫩爽脆、富含优质蛋白，是全球沿海常见的美味海产；烹饪前需去除内脏、墨囊与硬质内壳，部分较深海域个体应确保来源安全新鲜。
+Consumption_Note_en: Tender, crisp, and rich in lean protein, cuttlefish are widely enjoyed as seafood; remove the viscera, ink sac, and internal cuttlebone before cooking, and ensure fresh, safe sourcing for deeper-water catches.
+Habitat_Behavior_cn: 广泛分布于热带至温带近岸大陆架及较深海域的沙泥底与岩礁区，昼夜常贴近海底捕食虾蟹与小型鱼类；遇险时能瞬间变换体表色斑融入环境，或喷出浓黑墨汁掩护逃脱。
+Habitat_Behavior_en: Widely distributed across tropical to temperate continental shelves and deeper sand-mud or rocky bottoms, hunting shrimp, crabs, and small fishes near the seabed while using instant skin-pattern camouflage or ink clouds to evade predators.
+Physical_Characteristics_cn: 躯干呈扁平椭圆形，周缘环绕一圈可波浪摆动的窄长肉鳍，头部长有八条腕足与两条可迅速弹射捕猎的长触腕，拥有独特的 W 形瞳孔与可快速变色的色素细胞皮肤。
+Physical_Characteristics_en: Flattened oval body rimmed by a continuous undulating fin, eight arms plus two extendable feeding tentacles, distinctive W-shaped pupils, and chromatophore-rich skin capable of rapid color and texture shifts.
+Conservation_Awareness_cn: 乌贼生命周期较短且依赖近岸海草床、海藻林与海底硬质底物产卵，减少底拖网对海底产卵场的破坏、遵守休渔期规定是维持其资源可持续的关键。
+Conservation_Awareness_en: Cuttlefish have relatively short lifespans and rely on coastal seagrass beds, macroalgae, and hard substrates for spawning; curbing bottom trawling on spawning grounds and respecting seasonal closures are key to sustainable populations.

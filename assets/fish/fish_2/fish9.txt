@@ -1,0 +1,18 @@
+name_cn: 透红小丑鱼（棘颊雀鲷）
+name_en: Maroon Clownfish (Premnas biaculeatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 人工繁育常见物种
+Conservation_Status_en: IUCN Least Concern (LC) · Common Captive-Bred Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 透红小丑鱼是印度洋—西太平洋珊瑚礁中专一与奶嘴海葵共生的小丑鱼，体色深酒红且领地性极强，人工繁育较为常见。
+description_en: Maroon clownfish is a deep-maroon anemonefish of Indo-West Pacific reefs closely tied to bubble-tip anemones, known for strong territoriality and common captive breeding.
+Consumption_Note_cn: 体长约 8 至 15 厘米（雄鱼较小约 6 至 8 厘米），属著名海水观赏鱼，不作食用用途。
+Consumption_Note_en: About 8–15 cm long (with smaller males around 6–8 cm); a well-known marine ornamental fish and not used for food.
+Habitat_Behavior_cn: 分布于印度洋—西太平洋热带珊瑚礁，专一与奶嘴海葵共生，领地意识在所有小丑鱼中最强，会勇敢驱赶靠近海葵的入侵者。
+Habitat_Behavior_en: Inhabits tropical Indo-West Pacific coral reefs in obligate symbiosis with bubble-tip anemones, showing strong territorial defense against intruders near its host.
+Physical_Characteristics_cn: 体色呈浓郁丝绒般的深酒红至栗红色，身体横贯三条窄而醒目的纯白（部分亚种为金黄色）条纹，鳃盖下缘长有两根向后的尖刺。
+Physical_Characteristics_en: Velvety deep maroon to chestnut body crossed by three narrow white (or golden in some variants) bars, with two backward-pointing spines on the lower cheek/operculum.
+Conservation_Awareness_cn: 奶嘴海葵在野外常遭过度采捕，选择人工繁殖的透红小丑鱼与人工分株海葵，能有效保护原生珊瑚礁共生生态。
+Conservation_Awareness_en: Wild bubble-tip anemones face collection pressure; choosing captive-bred maroon clownfish and propagated anemones helps protect native reef symbioses.

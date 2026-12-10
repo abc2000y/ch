@@ -1,0 +1,18 @@
+name_cn: 紫雷达到达（紫雷达 / 瑰丽线塘鳢）
+name_en: Purple Firefish (Nemateleotris magnifica)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁穴居观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Burrow-Dwelling Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 紫雷达到达是印度洋—太平洋珊瑚礁斜坡与沙砾底质上常见的小型线塘鳢，体色由金黄、银白渐变为紫红，警惕性较高。
+description_en: Purple firefish is a slender small dartfish of Indo-Pacific reef slopes and gravel bottoms, grading from golden-yellow and white to purple-red with quick burrow retreats.
+Consumption_Note_cn: 体长约 7 至 9 厘米，体型纤细娇小，属精致小型海水观赏鱼，不供食用。
+Consumption_Note_en: About 7–9 cm long with a slender, delicate body; a refined marine ornamental fish and not for consumption.
+Habitat_Behavior_cn: 栖息于印度洋—太平洋水深 6 至 60 米的珊瑚礁外坡与沙砾底质，通常贴近洞穴上方迎流悬浮捕食浮游动物，遇险瞬间退回洞穴。
+Habitat_Behavior_en: Found at 6–60 m on outer reef slopes and gravel bottoms across the Indo-Pacific, hovering into the current near burrows to pick zooplankton and darting inside when threatened.
+Physical_Characteristics_cn: 头部呈明快金黄色，躯干前半段为洁白银色，向后逐渐过渡为炽热的橘红色与深紫红色，第一背鳍如细长天线般高高竖起。
+Physical_Characteristics_en: Bright golden-yellow head, silvery-white front trunk grading into fiery orange-red and deep purple-red behind, with a tall antenna-like first dorsal spine.
+Conservation_Awareness_cn: 珊瑚礁沙砾坡面的自然洞穴是许多小型塘鳢的避难所，潜水时保持中性浮力、不触碰扰动海底底质是良好的海洋保护习惯。
+Conservation_Awareness_en: Natural burrows on reef gravel slopes shelter small dartfishes; maintaining neutral buoyancy and avoiding substrate disturbance while diving supports habitat protection.

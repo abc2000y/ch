@@ -1,0 +1,18 @@
+name_cn: 加勒比礁鱿鱼（加勒比拟乌贼）
+name_en: Caribbean Reef Squid (Sepioteuthis sepioidea)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 西大西洋珊瑚礁头足类
+Conservation_Status_en: IUCN Least Concern (LC) · Western Atlantic Reef Cephalopod
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 加勒比礁鱿鱼（学名：Sepioteuthis sepioidea）是加勒比海珊瑚礁中最具代表性的头足类之一，也是少数全天候活跃于浅海礁区的鱿鱼。它们拥有高度发达的神经系统与复杂体色语言，能通过体表色素细胞向同伴发出求偶、警戒或社交信号，甚至能做到身体左右两侧同时呈现截然不同的色彩模式。
+description_en: The Caribbean Reef Squid (Sepioteuthis sepioidea) is one of the most iconic cephalopods of Caribbean coral reefs and one of the few squids active near shallow reefs day and night. Possessing a highly developed nervous system and a sophisticated visual language, it communicates courtship, warnings, and social cues via chromatophores—even displaying two completely different color patterns on the left and right sides of its body simultaneously.
+Consumption_Note_cn: 肉质鲜嫩弹滑，在加勒比海部分沿海地区有少量传统食用记录，但因其个体较小、在珊瑚礁生态与潜水观赏中具有极高价值，日常不作大规模商业食用捕捞，主要作为生态观赏与科研物种。
+Consumption_Note_en: Its flesh is tender and sweet, with minor traditional consumption in parts of the Caribbean. However, due to its modest size and high ecological and recreational diving value on coral reefs, it is not targeted for large-scale commercial harvest and is primarily appreciated for reef observation and marine research.
+Habitat_Behavior_cn: 广泛分布于佛罗里达、巴哈马、加勒比海至委内瑞拉沿岸水深 1 至 20 米的珊瑚礁坪与海草床上方。常结成 4 至 30 只的紧凑群体悬浮在水中迎流排成斜线，白天捕食小型鱼类与浮游甲壳类，对潜水员表现出强烈好奇心。
+Habitat_Behavior_en: Widely distributed across shallow coral reef flats and seagrass beds at depths of 1 to 20 meters from Florida and the Bahamas through the Caribbean to Venezuela. Often hovering in cohesive schools of 4 to 30 individuals arranged in diagonal formations, they hunt small fish and planktonic crustaceans while showing remarkable curiosity toward divers.
+Physical_Characteristics_cn: 成年体长约 15 至 20 厘米，身体呈流线鱼雷状，两侧从头后延伸至尾端长有宽大波浪状透明肉鳍，一双大眼睛闪耀着璀璨的翡翠绿与青蓝色光泽。体色可在水晶半透明、琥珀金、翡翠绿、深棕与黑白斑马纹之间瞬息万变。
+Physical_Characteristics_en: Growing to 15–20 centimeters in length, it features a streamlined, torpedo-shaped body flanked by wide, undulating translucent fins running nearly the full length of the mantle, and large eyes gleaming with emerald-green and cyan iridescence. Its body shifts seamlessly among crystal translucency, amber gold, emerald green, deep brown, and zebra-like stripes.
+Conservation_Awareness_cn: 加勒比礁鱿鱼将鱼卵产在活珊瑚或海藻丛的缝隙中，珊瑚白化与海草床退化会直接威胁其下一代孵化；保护加勒比海珊瑚礁与减少沿岸生活污水排放是守护这群“水下语言大师”的关键。
+Conservation_Awareness_en: Caribbean Reef Squids deposit their egg clusters inside crevices of live coral and macroalgae, making coral bleaching and seagrass loss direct threats to their reproduction. Protecting Caribbean reefs and reducing coastal runoff are vital to safeguarding these underwater communicators.

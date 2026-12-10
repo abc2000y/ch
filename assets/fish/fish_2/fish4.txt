@@ -1,0 +1,18 @@
+name_cn: 粉蓝倒吊（白胸刺尾鲷）
+name_en: Powder Blue Tang (Acanthurus leucosternon)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印度洋珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indian Ocean Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 粉蓝倒吊是印度洋浅水珊瑚礁坪与礁坡中配色清新的刺尾鲷，对水质含氧量与礁区环境较为敏感，是广受喜爱的海水观赏鱼。
+description_en: Powder blue tang is a distinctively colored surgeonfish of shallow Indian Ocean reef flats and slopes, sensitive to water quality and oxygenation and popular in marine aquariums.
+Consumption_Note_cn: 体长约 20 至 25 厘米（部分大型个体近 30 厘米），体型扁薄，属知名海水观赏鱼，不供食用。
+Consumption_Note_en: About 20–25 cm long (with some large individuals near 30 cm) and laterally compressed; a well-known marine aquarium fish and not for consumption.
+Habitat_Behavior_cn: 广泛栖息于印度洋清澈、水流充沛的浅水珊瑚礁坪与礁坡，对水质含氧量要求较高，日间常大群或成对啃食底栖微藻。
+Habitat_Behavior_en: Inhabits clear, well-oxygenated shallow reef flats and slopes across the Indian Ocean, grazing benthic microalgae in groups or pairs during the day.
+Physical_Characteristics_cn: 通体呈柔和清透的粉天蓝色，头部为漆黑色配纯白喉斑，背鳍与尾柄呈现鲜明亮黄色，配色清新干净、对比度极佳。
+Physical_Characteristics_en: Soft powder sky-blue body, jet-black head with a pure white throat patch, and bright yellow dorsal fin and caudal peduncle creating strong visual contrast.
+Conservation_Awareness_cn: 粉蓝倒吊对海水水质和珊瑚礁完整性极为敏感，减少海洋塑料污染与碳排放有助于减缓印度洋珊瑚白化。
+Conservation_Awareness_en: Powder blue tangs are sensitive to water quality and reef integrity; reducing marine plastic pollution and carbon emissions helps curb coral bleaching in the Indian Ocean.

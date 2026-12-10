@@ -1,0 +1,18 @@
+name_cn: 红海骑士（纵带刺尾鲷）
+name_en: Sohal Surgeonfish (Acanthurus sohal)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 区域特有珊瑚礁鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Regionally Endemic Coral Reef Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 红海骑士是红海及周边浅水珊瑚礁坪外缘颇具代表性的刺尾鲷，游速迅捷、领地意识强，体表条纹与鳍缘色彩对比鲜明。
+description_en: Sohal surgeonfish is a signature surgeonfish of shallow outer reef flats in the Red Sea and nearby waters, known for swift swimming, strong territoriality, and crisp striping.
+Consumption_Note_cn: 主要分布于红海与阿拉伯海周边，虽偶有当地渔获记录，但尾柄具亮橙色锋利骨刺且常作为顶级观赏鱼，不作日常食用推荐。
+Consumption_Note_en: Found mainly around the Red Sea and Arabian Sea; despite occasional local catches, it has sharp bright-orange caudal spines and is prized as an ornamental fish rather than a daily food fish.
+Habitat_Behavior_cn: 特产于红海及波斯湾浅水珊瑚礁坪外缘，游速极快且领地性极强，白天不断巡游刮食礁石表面的丝状绿藻与红藻。
+Habitat_Behavior_en: Endemic to shallow outer reef flats of the Red Sea and Persian Gulf; fast-swimming and strongly territorial, grazing filamentous green and red algae off rock surfaces by day.
+Physical_Characteristics_cn: 体长可达 35 至 40 厘米，银灰蓝底色上绘有密集而笔直的深蓝水平细条纹，胸鳍与尾鳍边缘镶有耀眼的亮橙色边线，气场十足。
+Physical_Characteristics_en: Reaches about 35–40 cm with a silvery grey-blue body covered in dense straight dark-blue horizontal lines and bright orange edging along the pectoral and caudal fins.
+Conservation_Awareness_cn: 红海珊瑚礁是独特的区域性海洋宝库，控制沿海开发污染与规范潜水旅游行为对保护该特有物种至关重要。
+Conservation_Awareness_en: Red Sea reefs are a distinctive regional marine treasure; curbing coastal pollution and guiding responsible diving tourism are vital to protecting this endemic species.

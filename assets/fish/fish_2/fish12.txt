@@ -1,0 +1,18 @@
+name_cn: 六线龙（六带拟唇鱼）
+name_en: Sixline Wrasse (Pseudocheilinus hexataenia)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁小型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Small Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 六线龙是印度洋—太平洋珊瑚礁枝桠丛与岩缝间常见的小型隆头鱼，体纹鲜明且巡游觅食活跃，在控制礁区寄生虫方面发挥着积极作用。
+description_en: Sixline wrasse is a common small wrasse among coral branches and crevices in the Indo-Pacific, notable for bold stripes and active patrolling that helps manage reef parasites.
+Consumption_Note_cn: 体长约 6 至 8 厘米，体小纤细，属珊瑚礁小型功能性观赏鱼，不供食用。
+Consumption_Note_en: Reaching about 6–8 cm with a small, slender body; a small functional coral reef ornamental fish and not for consumption.
+Habitat_Behavior_cn: 栖息于印度洋—太平洋珊瑚礁枝桠丛与岩缝间，整日不知疲倦地穿梭巡逻，专门捕食隐藏在珊瑚缝隙中的小型甲壳类与寄生扁虫。
+Habitat_Behavior_en: Lives among coral branches and rock crevices across the Indo-Pacific, weaving tirelessly through the reef to eat small crustaceans and parasitic flatworms hidden in crevices.
+Physical_Characteristics_cn: 橘红与紫蓝色相间的身躯上绘有六条笔直的亮橙色水平纵纹，双眼有两道白色横纹，尾柄上方点缀一枚精致的黑色眼斑。
+Physical_Characteristics_en: Orange-red and purplish-blue body marked with six straight bright-orange horizontal stripes, two white bars across each eye, and a neat black ocellus on the upper tail base.
+Conservation_Awareness_cn: 健康的珊瑚礁生物群落依靠像六线龙这样的小型捕食者来控制寄生虫数量，维护珊瑚礁生态链完整性是海洋保护的核心。
+Conservation_Awareness_en: Healthy coral reef communities rely on small predators like sixline wrasses to keep parasites in check; maintaining food-web integrity is central to marine conservation.

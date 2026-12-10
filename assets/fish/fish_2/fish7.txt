@@ -1,0 +1,18 @@
+name_cn: 三色龙（红海霓虹隆头鱼 / 五彩鳗龙）
+name_en: Exquisite Fairy Wrasse (Cirrhilabrus exquisitus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁小型至中型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Small-to-Medium Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 三色龙是印度洋—太平洋珊瑚礁外坡常见的小型至中型仙女隆头鱼，雄鱼体色绚丽多变，求偶展示时色彩格外耀眼。
+description_en: Exquisite fairy wrasse is a lively small-to-medium wrasse of Indo-Pacific outer reef slopes, with males displaying vivid, shifting colors during courtship.
+Consumption_Note_cn: 体长约 10 至 12 厘米，体型纤长小巧，属高颜值海水观赏鱼，无食用价值。
+Consumption_Note_en: About 10–12 cm long with a slender small body; a colorful marine aquarium fish with no food value.
+Habitat_Behavior_cn: 分布于印度洋—太平洋水流适中的珊瑚礁外坡与碎石区，喜在礁顶上方数米处成群游弋捕食浮游动物，夜间钻入礁缝分泌黏液茧休息。
+Habitat_Behavior_en: Inhabits current-swept outer reef slopes and rubble zones of the Indo-Pacific, schooling a few meters above the reef to eat zooplankton and sheltering in crevices at night.
+Physical_Characteristics_cn: 雄鱼体色绚丽多变，融合翠绿、酒红、宝蓝与金黄条纹，求偶展示时各鳍完全张开，色彩如霓虹般闪耀。
+Physical_Characteristics_en: Males show vivid patterns blending emerald green, burgundy, royal blue, and golden-yellow stripes, flaring their fins in bright display during courtship.
+Conservation_Awareness_cn: 珊瑚礁外坡的浮游生态链支撑着大量隆头鱼群的生存，减少近海化学径流与微塑料排放可守护其食物来源。
+Conservation_Awareness_en: Outer-reef pelagic food webs support many wrasse populations; reducing coastal chemical runoff and microplastics helps protect their prey base.
