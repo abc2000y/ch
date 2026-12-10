@@ -1,0 +1,18 @@
+name_cn: 丝鳍鹦鹉鱼——红丝绒龙（红天鹅绒丝鳍隆头鱼）
+name_en: Red Velvet Fairy Wrasse (Cirrhilabrus rubrisquamis)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印度洋深礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indian Ocean Deep Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 红丝绒龙是马尔代夫及斯里兰卡周边较深珊瑚礁碎石斜坡上的隆头鱼，雄鱼通体洋红玫红并具电光蓝鳍缘，常成群悬浮觅食浮游动物。
+description_en: Red velvet fairy wrasse is a wrasse of deeper coral-rubble slopes around the Maldives and Sri Lanka, with males showing rich magenta-crimson scales and electric-blue fin edges while schooling for zooplankton.
+Consumption_Note_cn: 体长约 9 至 12 厘米，体型纤细修长，属名贵海水观赏鱼，不供食用。
+Consumption_Note_en: About 9–12 cm long with a slender body; a prized marine aquarium fish and not for consumption.
+Habitat_Behavior_cn: 分布于马尔代夫及斯里兰卡周边水深 20 至 50 米的珊瑚礁碎石斜坡，常成群悬浮在水层中捕食浮游动物，夜间钻入礁石缝隙吐出黏液茧安睡。
+Habitat_Behavior_en: Found on coral-rubble slopes at 20–50 m around the Maldives and Sri Lanka, hovering in groups for zooplankton and sheltering in crevices with a mucus cocoon at night.
+Physical_Characteristics_cn: 雄鱼通体披着浓郁如天鹅绒般的洋红与玫红色鳞片，腹部银白，背鳍与腹鳍镶有电光蓝色边线，游动时红蓝光影流转，华丽夺目。
+Physical_Characteristics_en: Males feature velvety magenta-crimson scales, a silvery-white belly, and electric-blue edging on the dorsal and pelvic fins.
+Conservation_Awareness_cn: 保护深水珊瑚礁碎石坡免受海底拖网与垃圾污染，能有效维持隆头鱼类天然的繁殖场与食物网生态。
+Conservation_Awareness_en: Protecting deeper coral-rubble slopes from bottom trawling and debris helps sustain natural spawning grounds and food webs for wrasses.

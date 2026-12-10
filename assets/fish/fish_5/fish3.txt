@@ -1,0 +1,18 @@
+name_cn: 苏眉鱼（波纹唇鱼）
+name_en: Humphead Wrasse / Napoleon Wrasse (Cheilinus undulatus)
+Protected_cn: 是（国家二级保护水生野生动物 / CITES 附录 II）
+Protected_en: Yes (Class II National Protected Aquatic Wildlife / CITES Appendix II)
+Conservation_Status_cn: IUCN 濒危 (EN) · 国家二级重点保护野生动物 · CITES 附录 II
+Conservation_Status_en: IUCN Endangered (EN) · National Class II Protected Wildlife · CITES Appendix II
+Edible_cn: 否
+Edible_en: No
+description_cn: 苏眉鱼是印度洋—太平洋珊瑚礁外坡与泻湖渠道中体型庞大的濒危隆头鱼，额部具标志性肉瘤，能捕食棘冠海星等无脊椎动物，须严加保护。
+description_en: Humphead wrasse is a large endangered wrasse of outer reef slopes and lagoon channels across the Indo-Pacific, developing a signature forehead hump and preying on crown-of-thorns starfish and other invertebrates.
+Consumption_Note_cn: 严禁食用与非法捕捞！苏眉鱼属国家重点保护濒危物种，且大型个体极易在体内富集高浓度雪卡毒素，食用既违法又存在严重中毒风险。
+Consumption_Note_en: Strictly prohibited from consumption and illegal harvest! Protected as an endangered species and capable of accumulating high ciguatera toxin levels in large individuals, posing both legal and health hazards.
+Habitat_Behavior_cn: 栖息于印度洋—太平洋水深 1 至 100 米的珊瑚礁外坡与泻湖渠道，行动沉稳优雅，喜捕食棘冠海星、海胆、贝类及甲壳类动物。
+Habitat_Behavior_en: Inhabits outer reef slopes and lagoon channels at 1–100 m across the Indo-Pacific, moving calmly and gracefully while preying on crown-of-thorns starfish, sea urchins, mollusks, and crustaceans.
+Physical_Characteristics_cn: 成鱼体长可达 1 至 2 米，额头随年龄增长隆起标志性肉瘤，通体呈翠绿至孔雀蓝绿色，体侧鳞片带垂直深色波纹，眼周绘有迷宫般细腻蓝绿花纹。
+Physical_Characteristics_en: Adults reach about 1–2 m with a prominent forehead hump developing with age, emerald to peacock blue-green coloration, vertical dark wavy lines on scales, and intricate blue-green lines around the eyes.
+Conservation_Awareness_cn: 苏眉鱼生长极为缓慢且少数能捕食破坏珊瑚的棘冠海星，是珊瑚礁不可替代的顶级守护者；坚决拒食、拒买野生苏眉鱼，守护海中“微笑巨人”。
+Conservation_Awareness_en: Slow-growing and among the few predators of coral-damaging crown-of-thorns starfish, humphead wrasses play a vital reef role; refusing wild meat or trade helps protect these "gentle giants."

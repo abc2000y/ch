@@ -1,0 +1,18 @@
+name_cn: 番茄小丑（白条双锯鱼）
+name_en: Tomato Clownfish (Amphiprion frenatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 人工繁育成熟物种
+Conservation_Status_en: IUCN Least Concern (LC) · Well-Established Captive-Bred Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 番茄小丑是西太平洋浅海泻湖与珊瑚礁斜坡常见的小丑鱼，成鱼体色熟番茄红至深酒红并具眼后白带，专一与奶嘴海葵共生。
+description_en: Tomato clownfish is a small anemonefish of shallow western Pacific lagoons and reef slopes, maturing to tomato-red or deep maroon with a white post-ocular bar in obligate symbiosis with bubble-tip anemones.
+Consumption_Note_cn: 体长约 8 至 12 厘米，属经典海水观赏鱼，不作食用用途。
+Consumption_Note_en: About 8–12 cm long; a classic marine ornamental fish and not used for food.
+Habitat_Behavior_cn: 分布于西太平洋浅海泻湖与珊瑚礁斜坡，专一与奶嘴海葵共生，性格泼辣护巢，会积极驱赶靠近海葵的入侵者。
+Habitat_Behavior_en: Inhabits shallow lagoons and reef slopes of the western Pacific in obligate symbiosis with bubble-tip anemones, fiercely defending its host against intruders.
+Physical_Characteristics_cn: 幼鱼通体鲜红并带两至三条白纹，成年后体色转为浓郁的熟番茄红至深酒红色，仅在眼后保留一条醒目的镶黑边雪白垂直宽带，喜庆亮眼。
+Physical_Characteristics_en: Juveniles are bright red with two to three white bars, while adults deepen to tomato-red or maroon keeping a prominent black-edged white bar behind the eye.
+Conservation_Awareness_cn: 野生奶嘴海葵繁殖缓慢且极易因过度采捕而枯竭，选择人工繁殖的番茄小丑与人工分株海葵，是保护珊瑚礁共生家园的最佳方式。
+Conservation_Awareness_en: Wild bubble-tip anemones grow slowly and face collection pressure; choosing captive-bred tomato clownfish and propagated anemones helps protect reef symbioses.

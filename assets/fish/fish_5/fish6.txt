@@ -1,0 +1,18 @@
+name_cn: 黄金吊近亲——黑三角吊（褐刺尾鲷 / 蓝眼吊）
+name_en: Scopas Tang / Twotone Tang (Zebrasoma scopas)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁常见草食鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Common Herbivorous Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 黑三角吊是印度洋—太平洋珊瑚礁泻湖与外礁坪常见的草食性刺尾鲷，体色由前浅褐渐变至后深褐并带细密蓝点，日间啃食丝状藻类。
+description_en: Scopas tang is a common herbivorous surgeonfish of Indo-Pacific reef lagoons and outer reef flats, grading from light tan-olive anteriorly to dark brown posteriorly with fine blue speckles while grazing filamentous algae.
+Consumption_Note_cn: 体长约 15 至 20 厘米，体型扁薄，属海水观赏与除藻功能鱼类，不作食用推荐。
+Consumption_Note_en: About 15–20 cm long with a compressed body; used as an aquarium and algae-grazing fish and not recommended for eating.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋珊瑚礁泻湖与外礁坪，常成小群或单尾巡游啃食岩石表面的丝状藻类，夜间藏身珊瑚缝隙休息。
+Habitat_Behavior_en: Widespread in Indo-Pacific coral reef lagoons and outer reef flats, grazing filamentous algae off rock surfaces alone or in small groups by day and sheltering in coral crevices at night.
+Physical_Characteristics_cn: 前半身呈温润金黄色至橄榄褐渐变，后半身转为深邃丝绒黑褐色，体表遍布细密珠光蓝点与水平微纹，尾柄白色骨刺醒目，低调中透出高级质感。
+Physical_Characteristics_en: Grades from warm golden-yellow or olive-brown anteriorly to velvety dark brown posteriorly, covered in fine pearlescent blue dots and faint horizontal lines with a distinct white caudal spine.
+Conservation_Awareness_cn: 黑三角吊作为勤劳的礁区草食鱼类，时刻清理附着藻类以维持珊瑚健康，保护海洋食草鱼群即是保护珊瑚礁的生命力。
+Conservation_Awareness_en: As an active reef herbivore, scopas tang helps keep algal growth in check for coral health, so protecting grazing reef fishes supports reef vitality.

@@ -1,0 +1,18 @@
+name_cn: 纹身吊（黑斑刺尾鲷 / 大帆吊）
+name_en: Sailfin Tang (Zebrasoma velifer)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 太平洋珊瑚礁草食鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Pacific Coral Reef Herbivorous Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 纹身吊是太平洋热带珊瑚礁泻湖与向海礁坡常见的草食性刺尾鲷，背鳍与臀鳍展开如巨帆，啃食藻类有助于抑制海藻过度蔓延。
+description_en: Sailfin tang is a herbivorous surgeonfish of tropical Pacific reef lagoons and seaward slopes that erects tall sail-like dorsal and anal fins and grazes algae to curb overgrowth.
+Consumption_Note_cn: 体长约 30 至 40 厘米，体型极度侧扁、鱼骨多肉薄，属知名海水观赏鱼，不作食用用途。
+Consumption_Note_en: About 30–40 cm long, strongly compressed with many bones and thin flesh; a well-known marine aquarium fish and not used for food.
+Habitat_Behavior_cn: 广泛栖息于太平洋热带珊瑚礁泻湖与向海礁坡，白天活跃于浅礁上方啃食各种大型海藻与丝状藻类，性格较强悍。
+Habitat_Behavior_en: Widespread in tropical Pacific coral reef lagoons and seaward slopes, grazing macroalgae and filamentous algae over shallow reefs by day with assertive behavior.
+Physical_Characteristics_cn: 身体呈圆盘状，背鳍与臀鳍极其宽大高耸，展开时如同一面迎风招展的巨帆；体侧布满深棕与明黄相间的垂直条纹及细腻斑点，气势恢宏。
+Physical_Characteristics_en: Disc-shaped body with very tall, broad dorsal and anal fins that flare like a large sail, marked by alternating dark brown and bright yellow vertical bars and fine speckles.
+Conservation_Awareness_cn: 大帆吊是珊瑚礁重要的大型除藻卫士，保护草食性礁鱼群落能够有效抑制海藻过度蔓延、保障幼小珊瑚虫的附着空间。
+Conservation_Awareness_en: As an important large algae grazer on reefs, sailfin tangs help curb macroalgal overgrowth and preserve settlement space for juvenile corals.

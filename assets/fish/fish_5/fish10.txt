@@ -1,0 +1,18 @@
+name_cn: 红雷达（火焰线塘鳢）
+name_en: Firefish Goby / Magnificent Dartfish (Nemateleotris magnifica)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁穴居观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Burrow-Dwelling Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 红雷达是印度洋—太平洋珊瑚礁外坡与沙砾底区常见的小型线塘鳢，前白后橘紫渐变且第一背鳍如旗杆摆动，常成对在洞口迎流觅食。
+description_en: Firefish goby is a small dartfish of outer reef slopes and gravel bottoms in the Indo-Pacific, grading from white anteriorly to fiery orange-red and purple-red behind with a flag-like dorsal spine while hovering near burrows.
+Consumption_Note_cn: 体长约 7 至 9 厘米，体型娇小纤细，属极受欢迎的小型海水观赏鱼，无食用价值。
+Consumption_Note_en: About 7–9 cm long with a slender body; a popular small marine aquarium fish with no culinary value.
+Habitat_Behavior_cn: 广泛栖息于印度洋—太平洋水深 6 至 60 米的珊瑚礁外坡与沙砾底区，常成对悬浮于洞穴上方迎流捕食浮游动物，遇险瞬间闪电般缩回洞内。
+Habitat_Behavior_en: Found at 6–60 m on outer reef slopes and gravel bottoms across the Indo-Pacific, often hovering in pairs above burrows to catch zooplankton and darting inside when startled.
+Physical_Characteristics_cn: 头部呈明快金黄色，躯干前半部洁白如玉，向后平滑过渡为炽热的橘红色与深紫红色，第一背鳍极度延长如旗杆般有节奏地上下摆动。
+Physical_Characteristics_en: Golden-yellow head and white front body grading into fiery orange-red and deep purple-red behind, with a tall flag-like first dorsal spine that bobs rhythmically.
+Conservation_Awareness_cn: 珊瑚礁沙底的天然洞穴是小型塘鳢赖以避险的港湾，潜水时保持安全距离、不触碰扰动海底沙砾层即可保护它们的居所。
+Conservation_Awareness_en: Natural sand-slope burrows shelter small dartfishes; keeping a respectful distance and avoiding substrate disturbance while diving protects their homes.

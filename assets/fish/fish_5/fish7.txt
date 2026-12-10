@@ -1,0 +1,18 @@
+name_cn: 月光蝶（斜纹蝴蝶鱼）
+name_en: Melon Butterflyfish / Sunburst Butterflyfish (Chaetodon trifasciatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印度洋珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indian Ocean Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 月光蝶是印度洋泻湖与浅水珊瑚礁常见的小型至中型蝴蝶鱼，银白至淡金黄体表带蓝紫斜纹，常成对巡游觅食珊瑚虫黏液与小型无脊椎动物。
+description_en: Melon butterflyfish is a butterflyfish of Indian Ocean lagoons and shallow reefs with bluish-violet diagonal stripes over silver-white to pale gold, foraging in pairs on coral mucus and small invertebrates.
+Consumption_Note_cn: 体长约 12 至 15 厘米，鱼体侧扁多刺，属精致海水观赏鱼，无食用价值。
+Consumption_Note_en: About 12–15 cm long with a compressed, spiny body; a delicate marine ornamental fish with no culinary value.
+Habitat_Behavior_cn: 栖息于印度洋水深 3 至 20 米的泻湖与浅水珊瑚礁区，通常严格一夫一妻成对巡游，共同守护一片领地并啄食珊瑚虫黏液与小型无脊椎动物。
+Habitat_Behavior_en: Inhabits lagoons and shallow coral reefs at 3–20 m in the Indian Ocean; typically swims in pairs defending a territory and picking coral mucus and small invertebrates.
+Physical_Characteristics_cn: 椭圆形银白至淡金黄色身体上排列着多条柔和的蓝紫色弧形斜纹，脸部与尾柄点缀黑黄相间条纹，色彩温婉柔美如月光倾泻。
+Physical_Characteristics_en: Oval silver-white to pale golden-yellow body with soft bluish-violet curved diagonal stripes and black-and-yellow markings on the face and tail base.
+Conservation_Awareness_cn: 成对生活的蝴蝶鱼对珊瑚礁健康极为敏感，减缓海水升温导致的珊瑚白化、设立珊瑚保育区是守护这类温婉海鱼的根本。
+Conservation_Awareness_en: Pair-bonding butterflyfishes are sensitive to reef health; curbing warming-induced bleaching and establishing coral reserves helps protect them.

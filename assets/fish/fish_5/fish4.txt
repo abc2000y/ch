@@ -1,0 +1,18 @@
+name_cn: 霞蝶（金字塔蝴蝶鱼）
+name_en: Pyramid Butterflyfish (Hemitaurichthys polylepis)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 太平洋珊瑚礁群游观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Pacific Coral Reef Schooling Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 霞蝶是太平洋珊瑚礁外坡水流充沛中上层水域中常见的群游型蝴蝶鱼，常成百上千尾密集集群捕食浮游动物，体色呈几何拼色。
+description_en: Pyramid butterflyfish is a schooling butterflyfish of current-swept midwater outer reef slopes in the Pacific, gathering in large groups for zooplankton with a geometric color pattern.
+Consumption_Note_cn: 体长约 18 至 20 厘米，鱼体侧扁多刺，属高颜值群游海水观赏鱼，无食用价值。
+Consumption_Note_en: About 18–20 cm long with a compressed, spiny body; a schooling marine ornamental fish with no culinary value.
+Habitat_Behavior_cn: 广泛分布于太平洋珊瑚礁外坡水流充沛的中上层水域，不同于多数独行蝴蝶鱼，霞蝶常成百上千尾密集集群迎流捕食浮游动物，且极少啄食珊瑚。
+Habitat_Behavior_en: Widespread in current-swept midwater over Pacific outer reef slopes; unlike most solitary butterflyfishes, it forms dense schools of dozens to hundreds facing currents for zooplankton with minimal coral nipping.
+Physical_Characteristics_cn: 头部呈深邃巧克力褐色，躯干中央如同一座洁白晶莹的金字塔，背部、腹部及尾鳍前方则渲染着鲜亮耀眼的明黄色，几何色块分割极其现代摩登。
+Physical_Characteristics_en: Chocolate-brown head, a crisp white pyramid-shaped patch across the mid-body, and bright yellow back, belly, and anterior tail fin for a bold geometric look.
+Conservation_Awareness_cn: 珊瑚礁外坡的洁净海流为群游浮游食性鱼类提供丰富饵料，减少海洋微塑料与化学径流污染是守护这片“水中银河”的关键。
+Conservation_Awareness_en: Clean outer-reef currents supply plankton for schooling planktivores; reducing marine microplastics and chemical runoff helps protect these schooling aggregations.

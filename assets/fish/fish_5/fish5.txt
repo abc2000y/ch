@@ -1,0 +1,18 @@
+name_cn: 夏威夷短尾鱿鱼（夏威夷耳乌贼）
+name_en: Hawaiian Bobtail Squid (Euprymna scolopes)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 夏威夷浅海夜行发光头足类
+Conservation_Status_en: IUCN Least Concern (LC) · Hawaiian Nocturnal Bioluminescent Cephalopod
+Edible_cn: 否
+Edible_en: No
+description_cn: 夏威夷短尾鱿鱼（学名：Euprymna scolopes）是一种原产于夏威夷群岛浅海的微型头足类，因其体内发光器官与费氏弧菌（Vibrio fischeri）建立的经典生物共生关系而闻名科学界。夜间它能调节腹部发出的蓝绿色生物荧光强度，精准匹配月光亮度以消除海底剪影，堪称自然界“光学隐身衣”的杰作。
+description_en: The Hawaiian Bobtail Squid (Euprymna scolopes) is a diminutive cephalopod native to shallow Hawaiian waters, celebrated in marine biology for its symbiotic relationship with bioluminescent Vibrio fischeri bacteria housed in its light organ. At night, it modulates ventral blue-green bioluminescence to match overhead moonlight—a phenomenon called counter-illumination—erasing its shadow to evade predators.
+Consumption_Note_cn: 体型极度娇小（仅数厘米），无任何食用价值，主要作为海洋生物发光与动物—微生物共生研究的重要模式生物及深海微距摄影明星。
+Consumption_Note_en: Extremely tiny at only a few centimeters long, it has no culinary value and is cherished solely as a premier model organism for studying animal-microbe symbiosis and bioluminescence, as well as a macro photography subject.
+Habitat_Behavior_cn: 仅分布于夏威夷群岛及中途岛周边水深 0.5 至 10 米的浅海沙质底与海草泻湖区。昼伏夜出，白天会用腕足扬起细沙将自己完美埋入沙底只露出一双眼睛，天黑后钻出沙面在浅水区捕食小型端足类与糠虾。
+Habitat_Behavior_en: Endemic to shallow sandy bottoms and seagrass lagoons at depths of 0.5 to 10 meters around the Hawaiian Islands and Midway Atoll. Strictly nocturnal, it buries itself beneath sand during the day with only its eyes exposed, emerging after dusk to hunt small amphipods and mysid shrimp.
+Physical_Characteristics_cn: 成年全长仅 3 至 5 厘米，胴体圆润如一颗小糖果，两侧生有一对半圆形小耳状肉鳍。半透明乳白底色上点缀着大小不一的深褐与焦糖色豹纹斑点，腹部内置精密发光器，可透出柔和梦幻的蓝绿微光。
+Physical_Characteristics_en: Measuring just 3 to 5 centimeters in total length, its plump, candy-like mantle is flanked by a pair of rounded, ear-like fins. Its translucent milky-white body is dotted with dark brown and caramel leopard spots, concealing a specialized ventral light organ that emits a soft blue-green glow.
+Conservation_Awareness_cn: 夏威夷短尾鱿鱼高度依赖近岸洁净的浅海沙坪与海草床栖息，控制沿海光污染（过强人造灯光会干扰其夜间反照明隐身机制）与减少沿岸排污对其生存至关重要。
+Conservation_Awareness_en: Hawaiian Bobtail Squids depend on clean, shallow sandy flats and seagrass beds. Reducing coastal artificial light pollution—which disrupts their nocturnal counter-illumination camouflage—and limiting coastal runoff are essential to protecting their habitat.

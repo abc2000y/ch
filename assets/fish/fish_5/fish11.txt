@@ -1,0 +1,18 @@
+name_cn: 斑马虾虎（斑马雷氏虾虎）
+name_en: Zebra Dartfish (Ptereleotris zebra)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁群游小型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Schooling Small Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 斑马虾虎是印度洋—太平洋珊瑚礁向海坡常见的群游型小型鱼类，体侧具粉红镶蓝垂直斑马纹与燕尾鳍，遇险时多尾同钻礁洞避难。
+description_en: Zebra dartfish is a schooling small fish of seaward reef slopes in the Indo-Pacific, marked by pink-and-blue vertical bars and a swallowtail fin while retreating into shared crevices when alarmed.
+Consumption_Note_cn: 体长约 8 至 10 厘米，体型修长如梭，属温和群游型小型海水观赏鱼，不供食用。
+Consumption_Note_en: About 8–10 cm long with a slender spindle-like body; a calm schooling small marine ornamental fish and not for consumption.
+Habitat_Behavior_cn: 分布于印度洋—太平洋水流适中的珊瑚礁向海坡，常成群悬浮在离底一两米的水层中捕食浮游生物，受惊时多尾鱼会同时钻入同一个礁洞避难。
+Habitat_Behavior_en: Inhabits current-moderate seaward reef slopes across the Indo-Pacific, hovering in groups a meter or two above the bottom for plankton and darting together into crevices when startled.
+Physical_Characteristics_cn: 银灰至粉绿色修长鱼体上整齐排列着近二十条细腻的粉红镶蓝边垂直斑马纹，下颌点缀一抹亮蓝色唇线，尾鳍呈优雅的燕尾状。
+Physical_Characteristics_en: Slender silvery-grey to greenish-pink body with nearly twenty fine pink vertical bars edged in blue, a bright blue lower-lip accent, and a graceful swallowtail fin.
+Conservation_Awareness_cn: 健康的珊瑚礁洞穴群落能同时庇护数十尾斑马虾虎，保护造礁珊瑚结构完整性就是守护整群小鱼的集体避风港。
+Conservation_Awareness_en: Healthy reef crevice networks shelter dozens of zebra dartfishes at once, so protecting reef-building coral structure safeguards their shared refuge.

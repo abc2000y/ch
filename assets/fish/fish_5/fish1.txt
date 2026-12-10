@@ -1,0 +1,18 @@
+name_cn: 蓝环神仙的远亲——马鞍神仙鱼（六带刺蝶鱼）
+name_en: Sixbar Angelfish (Pomacanthus sexstriatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁大型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Large Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 马鞍神仙鱼是西太平洋及东印度洋珊瑚礁斜坡与泻湖中常见的大型盖刺鱼，体侧具五至六条深黑褐宽条纹且鳞片带蓝点，常成对巡游觅食海绵与被囊动物。
+description_en: Sixbar angelfish is a large angelfish of coral reef slopes and lagoons in the western Pacific and eastern Indian Ocean, marked by five to six broad dark bars and blue-centered scales while foraging in pairs on sponges and tunicates.
+Consumption_Note_cn: 属珊瑚礁大型盖刺鱼类，主要作为大型海水展示缸观赏鱼，因潜在雪卡毒素蓄积风险且肉质粗韧，不建议食用。
+Consumption_Note_en: A large coral reef angelfish kept mainly for large marine display tanks; not recommended for eating due to potential ciguatera accumulation risk and tough, coarse flesh.
+Habitat_Behavior_cn: 分布于西太平洋及东印度洋水深 3 至 50 米的珊瑚礁斜坡与泻湖，常成对活动，喜食海绵与被囊动物，受惊时会发出低沉的咕噜声警告。
+Habitat_Behavior_en: Found at 3–50 m on coral reef slopes and lagoons across the western Pacific and eastern Indian Ocean; often moves in pairs, feeding on sponges and tunicates and emitting low grunts when alarmed.
+Physical_Characteristics_cn: 成鱼体长可达 40 至 46 厘米，金棕至明黄色体表上横贯五至六条宽阔的深黑褐色垂直条纹，头部深黑并在眼后有一道纯白竖带，每片鳞片中心带蓝点，庄重典雅。
+Physical_Characteristics_en: Adults reach about 40–46 cm with five to six broad dark brownish-black vertical bars across a golden-brown to yellow body, a dark head with a white bar behind the eye, and a blue dot in each scale center.
+Conservation_Awareness_cn: 大型神仙鱼对珊瑚礁海绵群落和洞穴隐蔽处依赖度高，杜绝破坏性采捕与海底污染有助于维护其野外繁殖种群。
+Conservation_Awareness_en: Large angelfish rely heavily on reef sponge communities and cave shelters; preventing destructive collection and benthic pollution helps maintain wild breeding populations.

@@ -1,0 +1,18 @@
+name_cn: 蓝点魔（天蓝雀鲷 / 霓虹雀鲷）
+name_en: Neon Damselfish (Pomacentrus coelestis)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太浅礁群游观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Shallow Reef Schooling Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 蓝点魔是印度洋—西太平洋浅海珊瑚碎石区与外礁斜坡常见的小型雀鲷，电光天蓝与亮金黄配色鲜明，常成群活动于礁石上方。
+description_en: Neon damselfish is a lively small damselfish of shallow coral rubble and outer reef slopes in the Indo-West Pacific, pairing electric sky-blue upper coloration with bright golden-yellow below in active schools.
+Consumption_Note_cn: 体长约 6 至 8 厘米，娇小灵动，属常见小型海水观赏鱼，不作为食用鱼。
+Consumption_Note_en: About 6–8 cm long and compact; a common small marine ornamental fish and not used as food.
+Habitat_Behavior_cn: 广泛栖息于印度洋—西太平洋水深 1 至 20 米的珊瑚碎石区与外礁斜坡，性格活泼机敏，常成群在礁石上方穿梭捕食浮游动物与藻类。
+Habitat_Behavior_en: Widespread at 1–20 m across coral rubble zones and outer reef slopes of the Indo-West Pacific; lively and alert, darting in schools above the reef to eat zooplankton and algae.
+Physical_Characteristics_cn: 身体上半部闪耀着极度纯粹的电光天蓝色，腹部、臀鳍与尾鳍则呈对比鲜明的亮金黄色，宛如蓝天与阳光在水中的完美融合。
+Physical_Characteristics_en: Pure electric sky-blue upper body contrasting with bright golden-yellow belly, anal fin, and caudal fin like sky and sunlight meeting underwater.
+Conservation_Awareness_cn: 近岸珊瑚碎石带与浅礁斜坡是众多小型雀鲷的栖息与繁殖场所，减少沿海塑料废弃物与生活污水排海能守护这片蔚蓝生机。
+Conservation_Awareness_en: Nearshore coral rubble and shallow reef slopes shelter and breed many small damselfishes; cutting coastal plastic waste and sewage helps protect this vibrant habitat.
