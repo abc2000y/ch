@@ -1,0 +1,18 @@
+name_cn: 蓝环神仙的远亲——可可斯神仙鱼（可可斯刺蝶鱼 / 或选国王神仙鱼）
+name_en: King Angelfish (Holacanthus passer)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 东太平洋珊瑚礁大型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Eastern Pacific Large Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 可可斯神仙鱼（国王神仙鱼）是东太平洋沿岸岩礁与珊瑚礁区常见的大型盖刺鱼，深邃宝蓝与青铜蓝体色配纯白垂直宽带，常独自或成小群巡游觅食海绵与浮游生物。
+description_en: King angelfish is a large angelfish of rocky and coral reefs along the eastern Pacific, featuring deep royal-blue to bronze-blue coloration with a crisp white vertical bar while foraging singly or in small groups on sponges and plankton.
+Consumption_Note_cn: 属东太平洋热带珊瑚礁大型盖刺鱼类，主要作为名贵海水观赏鱼，因潜在雪卡毒素蓄积风险且肉质粗硬，不建议食用。
+Consumption_Note_en: A large eastern Pacific tropical reef angelfish kept primarily as a prized marine ornamental fish; not recommended for eating due to potential ciguatera risk and tough, coarse flesh.
+Habitat_Behavior_cn: 分布于加利福尼亚湾至秘鲁及加拉帕戈斯群岛沿岸岩礁与珊瑚礁区，性格大胆活跃，常独自或成小群巡游，以海绵、被囊动物及浮游生物为食。
+Habitat_Behavior_en: Found on rocky and coral reefs from the Gulf of California to Peru and the Galapagos Islands; bold and active, cruising singly or in small groups to feed on sponges, tunicates, and plankton.
+Physical_Characteristics_cn: 成鱼体长可达 35 至 40 厘米，通体呈深邃如墨的宝蓝与青铜蓝色，鳃盖后方横贯一道笔直耀眼的纯白垂直宽带，腹鳍纯白、尾鳍亮橙黄，冷峻华贵。
+Physical_Characteristics_en: Adults reach about 35–40 cm with a deep royal-blue to bronze-blue body, a straight white vertical band behind the gill cover, white pelvic fins, and a bright orange-yellow caudal fin.
+Conservation_Awareness_cn: 国王神仙鱼是东太平洋岩礁生态的标志性物种，支持加拉帕戈斯等海洋保护区建设、杜绝非法采捕是守护其自然家园的核心。
+Conservation_Awareness_en: King angelfish are iconic on eastern Pacific rocky reefs; supporting marine reserves like the Galapagos and preventing illegal collection is central to protecting their home.

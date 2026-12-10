@@ -1,0 +1,18 @@
+name_cn: 独角吊（长吻鼻鱼）
+name_en: Bluespine Unicornfish (Naso unicornis)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁大型鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Large Coral Reef Fish
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 独角吊是印度洋—太平洋向海珊瑚礁外坡与通道常见的大型草食性鼻鱼，前额具骨质长角且尾柄带亮蓝骨刺，喜结群巡游啃食马尾藻等大型褐藻。
+description_en: Bluespine unicornfish is a large herbivorous unicornfish of outer reef slopes and channels in the Indo-Pacific, sporting a bony forehead horn and bright blue caudal spines while schooling to graze large brown algae like Sargassum.
+Consumption_Note_cn: 在太平洋岛屿部分地区有传统食用记录，但大型个体在部分礁区存在雪卡毒素蓄积风险，且尾柄两侧各具两枚亮蓝色锋利骨刺，处理与食用需极度谨慎。
+Consumption_Note_en: Traditionally eaten in some Pacific islands, though large individuals in certain reefs carry ciguatera risk and sharp bright-blue caudal spines require careful handling.
+Habitat_Behavior_cn: 广泛分布于印度洋—太平洋水流湍急的向海珊瑚礁外坡与通道，喜结群巡游于中上层水域，主要啃食马尾藻等大型褐藻。
+Habitat_Behavior_en: Widespread on current-swept seaward outer reef slopes and channels across the Indo-Pacific, schooling in midwater and grazing large brown algae such as Sargassum.
+Physical_Characteristics_cn: 成鱼体长可达 60 至 70 厘米，体色呈温润银灰蓝至橄榄绿，前额随年龄增长向前伸出一根笔直如独角兽般的骨质长角，尾柄骨刺闪耀电光蓝色，造型奇特威武。
+Physical_Characteristics_en: Adults reach about 60–70 cm with silvery grey-blue to olive-green coloration, a forward-projecting bony horn on the forehead developing with age, and bright electric-blue caudal spines.
+Conservation_Awareness_cn: 独角吊是少数能啃食大型马尾藻的草食性大鱼，能防止大型海藻覆盖活珊瑚，保护草食大鱼群对珊瑚礁生态恢复至关重要。
+Conservation_Awareness_en: Bluespine unicornfish are among the few large herbivores that graze large Sargassum algae and prevent coral overgrowth, making their protection vital for reef recovery.

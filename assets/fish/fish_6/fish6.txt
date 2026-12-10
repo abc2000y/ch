@@ -1,0 +1,18 @@
+name_cn: 黄金吊近亲——斑马吊（三带刺尾鲷 / 五带刺尾鲷）
+name_en: Convict Tang (Acanthurus triostegus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太浅礁群游草食鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Shallow Reef Schooling Herbivorous Fish
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 斑马吊是印度洋—太平洋浅水泻湖与珊瑚礁坪常见的群游草食性刺尾鲷，银白体表具六条黑垂直斑马条纹，常成群横扫礁石啃食丝状绿藻。
+description_en: Convict tang is a schooling herbivorous surgeonfish of shallow lagoons and reef flats in the Indo-Pacific, marked by six vertical black bars on a pale body and grazing filamentous green algae in large groups.
+Consumption_Note_cn: 在夏威夷及太平洋岛屿部分地区有传统捕食，但体型侧扁、鱼骨较多且尾柄具小型骨刺，如今更多作为珊瑚礁生态观赏鱼。
+Consumption_Note_en: Traditionally eaten in parts of Hawaii and the Pacific islands, though laterally compressed with many bones and small caudal spines, and now often viewed as a reef ecological and aquarium fish.
+Habitat_Behavior_cn: 广泛栖息于印度洋—太平洋浅水泻湖与珊瑚礁坪，喜欢成百上千尾结成庞大的“游牧军团”横扫礁石，集体啃食丝状绿藻。
+Habitat_Behavior_en: Widespread in shallow lagoons and reef flats across the Indo-Pacific, forming large roaming schools of dozens to hundreds that graze filamentous green algae together.
+Physical_Characteristics_cn: 体长约 18 至 22 厘米，银白微带淡黄绿的精致身躯上整齐排列着六条笔直漆黑的垂直斑马条纹，第一条穿过眼睛、最后一条落在尾柄，简约醒目。
+Physical_Characteristics_en: About 18–22 cm long with a pale silvery-greenish body crossed by six straight black vertical bars, starting through the eye and ending on the caudal peduncle.
+Conservation_Awareness_cn: 斑马吊群游啃藻能有效抑制领地性雀鲷的藻园扩张、为珊瑚幼体腾出附着空间，保护群游草食鱼群即是守护珊瑚礁新生力。
+Conservation_Awareness_en: Schooling grazing by convict tangs helps curb damselfish algal mats and open settlement space for juvenile corals, supporting reef renewal.

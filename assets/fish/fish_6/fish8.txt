@@ -1,0 +1,18 @@
+name_cn: 红龙（台湾盔鱼 / 盖氏盔鱼——幼鱼期最美）
+name_en: Red Coris Wrasse (Coris gaimard)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 红龙是印度洋—太平洋珊瑚礁与碎石沙底交界区常见的变色隆头鱼，幼鱼朱红带白马鞍斑，成鱼转为深蓝绿带蓝点，夜间常钻入沙底安睡。
+description_en: Red coris wrasse is a color-shifting wrasse of coral-rubble and sand reef margins in the Indo-Pacific, bright red with white saddles as a juvenile and dark blue-green with blue spots as an adult while burying in sand at night.
+Consumption_Note_cn: 成鱼体长可达 35 厘米（常见观赏期为 10 至 20 厘米中型阶段），属高颜值变色隆头鱼，不作食用推荐。
+Consumption_Note_en: Adults can reach about 35 cm (commonly seen at 10–20 cm in aquariums); a striking color-changing wrasse and not recommended for eating.
+Habitat_Behavior_cn: 栖息于印度洋—太平洋珊瑚礁与碎石沙底交界区，白天在礁石间翻找甲壳类、贝类与海胆为食，夜间则直接钻入沙底深处安睡。
+Habitat_Behavior_en: Inhabits sand-rubble edges of Indo-Pacific coral reefs, foraging among rocks for crustaceans, mollusks, and sea urchins by day and burying into deep sand at night.
+Physical_Characteristics_cn: 幼鱼期通体呈炽热的朱红色，背部整齐排列五块镶黑边的纯白马鞍状斑块，宛如水中游动的小锦鲤；成年后则蜕变为深蓝绿带璀璨蓝点与亮黄尾鳍的华丽模样。
+Physical_Characteristics_en: Juveniles are bright vermilion-red with five black-edged white saddle patches along the back, while adults shift to dark blue-green with bright blue spots and a bright yellow tail fin.
+Conservation_Awareness_cn: 珊瑚礁周边的洁净沙质底床是红龙夜间钻沙躲避天敌的卧室，避免海底采砂与底拖网作业能守护它们的天然睡床。
+Conservation_Awareness_en: Clean sandy bottoms around reefs provide night burial shelter for red coris wrasses, making protection from sand mining and trawling important.

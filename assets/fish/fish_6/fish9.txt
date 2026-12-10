@@ -1,0 +1,18 @@
+name_cn: 澳洲黑双带小丑（宽带双锯鱼 / 鞍背小丑）
+name_en: Saddleback Clownfish (Amphiprion polymnus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 人工繁育成熟物种
+Conservation_Status_en: IUCN Least Concern (LC) · Well-Established Captive-Bred Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 澳洲黑双带小丑是西太平洋受保护泻湖与沙泥底质浅礁区常见的小丑鱼，深褐黑体表配两条白带（中带呈“马鞍”状），常与地毯海葵或紫点海葵共生。
+description_en: Saddleback clownfish is a small anemonefish of sheltered lagoons and silty-sand shallow reefs in the western Pacific with two white bars (the middle forming a saddle) on a dark body, living with carpet or bubble/purple-tip anemones.
+Consumption_Note_cn: 体长约 8 至 12 厘米，属经典海水观赏鱼，不作食用用途。
+Consumption_Note_en: About 8–12 cm long; a classic marine ornamental fish and not used for food.
+Habitat_Behavior_cn: 分布于西太平洋受保护的泻湖与沙泥底质浅礁区，常与地毯海葵或紫点海葵共生，性格活泼可爱，喜在海葵触手间上下翻滚嬉戏。
+Habitat_Behavior_en: Inhabits sheltered lagoons and silty-sand shallow reefs of the western Pacific alongside carpet or long-tentacle/purple-tip anemones, playing lively among tentacles.
+Physical_Characteristics_cn: 深黑褐色至黑棕色的躯干上横贯两条雪白宽带，其中中间的白带向上延伸至背鳍形成独特的“马鞍”形状，尾鳍边缘亦镶有亮白边框，复古俏皮。
+Physical_Characteristics_en: Dark brownish-black body crossed by two broad white bars—the middle one extending up onto the dorsal fin like a saddle—with white edging along the tail fin.
+Conservation_Awareness_cn: 地毯海葵在野外生长缓慢且极易因商业采捕而减少，坚持选择人工繁殖的鞍背小丑、保护原生海葵栖息地是负责任的海洋守护行为。
+Conservation_Awareness_en: Wild carpet anemones grow slowly and face collection pressure, so choosing captive-bred saddleback clownfish and protecting host habitats supports reef conservation.

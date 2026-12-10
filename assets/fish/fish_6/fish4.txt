@@ -1,0 +1,18 @@
+name_cn: 斑马海鳝（黑环裸胸鳝 / 或选大斑裸胸鳝——豹纹海鳝）
+name_en: Honeycomb Moray / Laced Moray (Gymnothorax favagineus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁大型夜行鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Large Nocturnal Reef Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 斑马海鳝是印度洋—太平洋珊瑚礁洞穴与岩缝中常见的大型夜行性海鳝，体表密布黑蜂窝状圆斑，白天常探头洞口呼吸，夜间捕食鱼类与甲壳类。
+description_en: Honeycomb moray is a large nocturnal moray of Indo-Pacific reef caves and crevices covered in dense dark honeycomb spots, poking its head out by day to breathe and hunting fish and crustaceans at night.
+Consumption_Note_cn: 大型珊瑚礁海鳝处于食物链顶端，体内极易蓄积高浓度雪卡毒素，且咬合力强，不建议食用，主要用于大型水族馆展示。
+Consumption_Note_en: Large coral reef morays sit high in the food web and can accumulate high ciguatera toxin levels, alongside a strong bite; not recommended for eating, kept mainly in large public aquariums.
+Habitat_Behavior_cn: 栖息于印度洋—太平洋水深 1 至 50 米的珊瑚礁洞穴与岩缝中，白天常将头部探出洞口张合呼吸，夜间出洞捕食小型鱼类与章鱼、甲壳类。
+Habitat_Behavior_en: Inhabits coral reef caves and crevices at 1–50 m across the Indo-Pacific, often extending its head from a hole by day to breathe and emerging at night to hunt small fishes, octopuses, and crustaceans.
+Physical_Characteristics_cn: 成鱼体长可达 1.8 至 2.5 米（常见展示个体约 80 至 120 厘米），修长蛇形鱼体通体洁白至浅灰，密布大小均匀的纯黑蜂窝状圆斑，宛如水下水墨画卷。
+Physical_Characteristics_en: Adults can reach about 1.8–2.5 m (commonly around 80–120 cm in displays) with a long snake-like white-to-light-grey body covered in uniform black honeycomb-like spots.
+Conservation_Awareness_cn: 海鳝是珊瑚礁夜间生态的重要顶级捕食者，潜水时切勿用手伸入礁洞或投喂刺激海鳝，尊重野生动物安全距离即是保护海洋和谐。
+Conservation_Awareness_en: Morays serve as important nocturnal reef predators; keeping a safe distance and avoiding reaching into crevices or feeding them helps maintain reef harmony.

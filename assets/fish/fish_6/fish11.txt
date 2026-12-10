@@ -1,0 +1,18 @@
+name_cn: 糖果狐（双斑拟唇鱼 / 粉红糖果龙）
+name_en: Pink-streaked Wrasse (Pseudocheilinops ataenia)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 西太平洋微型珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Western Pacific Micro Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 糖果狐是西太平洋珊瑚礁枝桠丛与岩缝间常见的小型隆头鱼，珊瑚粉与蜜桃橙体色带金黄纵纹与尾柄黑斑，性情害羞温和。
+description_en: Pink-streaked wrasse is a shy, gentle small wrasse among coral branches and crevices in the western Pacific, featuring coral-pink to peach-orange coloration with fine golden stripes and a dark spot near the tail base.
+Consumption_Note_cn: 体长仅 5 至 6 厘米，体型极度娇小温顺，属精致微型海水观赏鱼，无食用价值。
+Consumption_Note_en: Only 5–6 cm long with a tiny, gentle body; a delicate micro marine aquarium fish with no culinary value.
+Habitat_Behavior_cn: 分布于西太平洋珊瑚礁枝桠丛与岩缝间，性格害羞温和，喜在茂密的分枝珊瑚深处谨慎穿梭，捕食微小的底栖甲壳类动物。
+Habitat_Behavior_en: Lives among coral branches and rock crevices in the western Pacific; shy and gentle, weaving cautiously deep within branching corals to eat tiny benthic crustaceans.
+Physical_Characteristics_cn: 通体呈甜美温润的珊瑚粉与蜜桃橙色调，体侧绘有数条细腻的金黄色水平细纵纹，尾柄上方点缀一枚精致的黑眼斑，宛如一颗晶莹的水果糖。
+Physical_Characteristics_en: Warm coral-pink to peach-orange body with fine golden horizontal stripes along the sides and a neat dark spot above the tail base.
+Conservation_Awareness_cn: 微型礁鱼需要健康茂密的分枝状石珊瑚提供全天候庇护，保护浅海珊瑚礁免受升温白化与污染侵害，才能留住这些精致的小生命。
+Conservation_Awareness_en: Micro reef fishes rely on healthy branching corals for shelter, so protecting shallow reefs from warming, bleaching, and pollution helps keep these tiny species safe.

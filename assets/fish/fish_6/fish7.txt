@@ -1,0 +1,18 @@
+name_cn: 月眉蝶（月斑蝴蝶鱼）
+name_en: Raccoon Butterflyfish (Chaetodon lunula)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁常见观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Common Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 月眉蝶是印度洋—太平洋珊瑚礁泻湖与向海礁坡常见的蝴蝶鱼，金黄体表带红褐斜纹与黑白“浣熊眼罩”，黄昏与夜间尤为活跃。
+description_en: Raccoon butterflyfish is a common butterflyfish of Indo-Pacific lagoons and seaward reef slopes with reddish-brown diagonal stripes on a golden body and a black-and-white mask, most active at dusk and night.
+Consumption_Note_cn: 体长约 18 至 20 厘米，鱼体侧扁多刺，属经典热带珊瑚礁观赏鱼，不供食用。
+Consumption_Note_en: About 18–20 cm long with a compressed, spiny body; a classic tropical reef ornamental fish and not for consumption.
+Habitat_Behavior_cn: 分布于印度洋—太平洋珊瑚礁泻湖与向海礁坡，黄昏与夜间尤为活跃，喜捕食裸鳃类海蛞蝓、多毛类蠕虫、珊瑚虫及藻类。
+Habitat_Behavior_en: Found in lagoons and seaward reef slopes across the Indo-Pacific, especially active around dusk and night while preying on nudibranchs, polychaete worms, coral polyps, and algae.
+Physical_Characteristics_cn: 金黄色体表上斜向排列着红褐色条纹，眼部戴着一副醒目的纯黑“浣熊眼罩”并镶有亮白宽边，背鳍基部与尾柄点缀黑色眼斑，灵动俏皮。
+Physical_Characteristics_en: Golden-yellow body with reddish-brown diagonal stripes, a bold black "raccoon mask" edged in bright white over the eye, and dark eyespots near the rear dorsal fin and tail base.
+Conservation_Awareness_cn: 夜间活跃的蝴蝶鱼依赖健康的珊瑚礁夜栖避难所，减少近岸灯光污染与渔网破坏有助于维护礁区昼夜生态节律。
+Conservation_Awareness_en: Nocturnally active butterflyfishes rely on healthy reef shelters, so reducing nearshore light pollution and net damage supports natural day-night reef rhythms.

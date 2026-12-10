@@ -1,0 +1,18 @@
+name_cn: 蓝眼天竺鲷（丝鳍长鳍天竺鲷 / 玻璃灯鱼）
+name_en: Threadfin Cardinalfish / Blue-eyed Cardinalfish (Zoramia leptacantha)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太浅礁群游微型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Shallow Reef Schooling Micro Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 蓝眼天竺鲷是印度洋—西太平洋受保护泻湖与浅海分枝珊瑚上方常见的群游微型鱼类，体近半透明且眼带电光蓝，白天常成群悬停于鹿角珊瑚上方。
+description_en: Threadfin cardinalfish is a schooling micro-fish of sheltered lagoons and branching corals in the Indo-West Pacific, nearly translucent with electric-blue eyes and hovering in groups over staghorn corals by day.
+Consumption_Note_cn: 体长约 5 至 6 厘米，通体近乎半透明，属群游型小型海水观赏鱼，不作为食用鱼。
+Consumption_Note_en: About 5–6 cm long and nearly translucent; a schooling small marine ornamental fish and not used as food.
+Habitat_Behavior_cn: 广泛栖息于印度洋—西太平洋受保护的泻湖与浅海分枝珊瑚上方，白天常成百上千尾密集悬停成一团闪亮的鱼云，夜间散开捕食浮游生物。
+Habitat_Behavior_en: Widespread above sheltered lagoons and shallow branching corals in the Indo-West Pacific, hovering in dense sparkling clouds by day and dispersing at night to feed on plankton.
+Physical_Characteristics_cn: 身体晶莹剔透如水晶玻璃，鳃盖与腹部点缀细腻的荧光蓝绿与金黄色斜纹，一双大眼睛闪耀着璀璨的电光蓝色光芒，群游时极具梦幻氛围。
+Physical_Characteristics_en: Crystal-clear glassy body with fine fluorescent blue-green and golden-yellow diagonal markings on the gill cover and belly, glowing electric-blue eyes, and a shimmering schooling look.
+Conservation_Awareness_cn: 蓝眼天竺鲷高度依赖造礁鹿角珊瑚作为日间集体避难所，保护每一片近岸珊瑚丛就是守护整片水下星河。
+Conservation_Awareness_en: Threadfin cardinalfish rely on reef-building staghorn corals for daytime shelter, so protecting nearshore coral patches safeguards these shimmering schools.

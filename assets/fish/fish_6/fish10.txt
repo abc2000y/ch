@@ -1,0 +1,18 @@
+name_cn: 黄金蝶（黑背蝴蝶鱼 / 密点蝴蝶鱼）
+name_en: Saddled Butterflyfish (Chaetodon ephippium)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 太平洋珊瑚礁观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Pacific Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 黄金蝶是印度洋—太平洋清澈泻湖与向海珊瑚礁中体态优雅的蝴蝶鱼，背部具黑白马鞍斑并带背鳍长丝，成对巡游觅食珊瑚虫与底栖生物。
+description_en: Saddled butterflyfish is an elegant butterflyfish of clear lagoons and seaward reefs in the Indo-Pacific, marked by a black-and-white saddle patch and trailing dorsal filament while foraging in pairs.
+Consumption_Note_cn: 体长约 20 至 25 厘米，鱼体极度侧扁多刺，属经典热带珊瑚礁观赏鱼，无食用价值。
+Consumption_Note_en: About 20–25 cm long with a strongly compressed, spiny body; a classic tropical reef ornamental fish with no culinary value.
+Habitat_Behavior_cn: 栖息于印度洋—太平洋水质清澈的泻湖与向海珊瑚礁，成鱼常成对巡游，以珊瑚虫、海绵、藻类及小型底栖无脊椎动物为食。
+Habitat_Behavior_en: Inhabits clear lagoons and seaward coral reefs across the Indo-Pacific, swimming mostly in pairs and feeding on coral polyps, sponges, algae, and small benthic invertebrates.
+Physical_Characteristics_cn: 银灰白底色上背部后方覆盖一块巨大的纯黑马鞍状斑块并镶有亮白宽边，腹部与尾鳍点缀明黄色条纹，背鳍末端拉出飘逸长丝，构图极具高级感。
+Physical_Characteristics_en: Silvery-greyish-white body with a large black saddle patch rimmed in bright white on the rear back, yellow markings on the belly and tail fin, and a trailing dorsal filament.
+Conservation_Awareness_cn: 鞍斑蝴蝶鱼依赖健康多元的珊瑚礁群落获取食物，减少塑料垃圾入海与沿海污水排放可保护它们赖以生存的清澈礁区。
+Conservation_Awareness_en: Saddled butterflyfish depend on diverse healthy reef communities for food; cutting marine plastic and coastal sewage helps keep their clear reef habitats intact.

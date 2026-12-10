@@ -1,0 +1,18 @@
+name_cn: 萤火鱿（萤火虫鱿鱼 / 荧光乌贼）
+name_en: Firefly Squid (Watasenia scintillans)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 西北太平洋深海发光头足类
+Conservation_Status_en: IUCN Least Concern (LC) · Northwest Pacific Bioluminescent Cephalopod
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 萤火鱿（学名：Watasenia scintillans）是一种栖息于西北太平洋深海的小型生物发光头足类，全身密布数百个能够发出璀璨钴蓝色冷光的发光器。每年春季繁殖季，数以百万计的萤火鱿从深海浮游至日本富山湾浅海产卵，将整片海岸点亮为如梦似幻的“蓝色荧光海”，成为世界闻名的海洋奇观。
+description_en: The Firefly Squid (Watasenia scintillans) is a small bioluminescent cephalopod inhabiting the deep waters of the Northwest Pacific, equipped with hundreds of photophores that emit brilliant cobalt-blue light. Each spring during spawning season, millions ascend from the depths into the shallow waters of Japan's Toyama Bay, illuminating the coastline in a breathtaking sea of blue light.
+Consumption_Note_cn: 在日本富山湾等地是春季限定的传统时令海产，常整只白灼后蘸醋味噌食用；但因萤火鱿内脏可能携带旋尾线虫（寄生虫），**切勿生食**，务必充分煮熟或经过严格深冷处理后食用。
+Consumption_Note_en: Celebrated as a spring seasonal delicacy in Japan's Toyama Bay, it is traditionally boiled whole and served with vinegar-miso sauce. However, because its viscera can harbor parasitic nematodes (Spiruroid larvae), it must **never be eaten raw** unless properly deep-frozen, and should be thoroughly cooked.
+Habitat_Behavior_cn: 分布于日本海、鄂霍次克海及西北太平洋水深 200 至 600 米的深海区，具有显著的昼夜垂直洄游习性——白天潜伏深海避光，夜间上浮至中上层水域捕食浮游甲壳类与小鱼，春季集中前往大陆架浅水区产卵。
+Habitat_Behavior_en: Distributed across the Sea of Japan, Sea of Okhotsk, and Northwest Pacific at depths of 200 to 600 meters, exhibiting strong diel vertical migration—resting in dark depths by day and ascending at night to feed on planktonic crustaceans and small fish, before gathering in shallow shelf waters each spring to spawn.
+Physical_Characteristics_cn: 成年胴长仅 5 至 7 厘米，体型小巧纤细，背部呈红褐色，腹部布满数以百计的微米级发光器，第四对腕足尖端还长有三枚大型球状发光器，激发时闪耀出如星辰般的电光蓝辉光。
+Physical_Characteristics_en: Measuring just 5 to 7 centimeters in mantle length, this slender squid has a reddish-brown dorsal surface and hundreds of tiny photophores scattered across its underside, plus three larger bulbous photophores at the tips of its fourth pair of arms that flash electric cobalt-blue light.
+Conservation_Awareness_cn: 日本富山湾已被列为天然纪念物保护区以规范萤火鱿捕捞与观光；维持深海与近岸水体洁净、科学控制春季定置网捕捞配额，能让这一深海蓝光奇观永续闪耀。
+Conservation_Awareness_en: Toyama Bay's spawning grounds are designated as a Special Natural Monument in Japan to regulate fishing and ecotourism. Maintaining clean marine waters and enforcing sustainable seasonal catch quotas ensure this deep-sea blue light spectacle endures.

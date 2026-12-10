@@ -1,0 +1,18 @@
+name_cn: 白点狗头（星斑叉鼻鲀）
+name_en: Stars-and-stripes Puffer (Arothron hispidus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁大型观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Indo-Pacific Large Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 白点狗头是印度洋—太平洋泻湖、海草床与外海珊瑚礁斜坡常见的大型河鲀，浑圆体表密布白点，性情温和好奇，喜啃食海藻、海绵及软体动物。
+description_en: Stars-and-stripes puffer is a large puffer of lagoons, seagrass beds, and outer reef slopes across the Indo-Pacific, marked by dense white spots on a rounded body and foraging calmly on algae, sponges, and mollusks.
+Consumption_Note_cn: 严重警告：鲀科鱼类内脏、皮肤及血液中含有剧毒的河鲀毒素（Tetrodotoxin），绝对禁止食用，误食可致命。
+Consumption_Note_en: Warning: pufferfishes contain lethal tetrodotoxin in internal organs, skin, and blood; never eat them, as ingestion can be fatal.
+Habitat_Behavior_cn: 广泛栖息于印度洋—太平洋泻湖、河口海草床与外海珊瑚礁斜坡，性情温和好奇，喜用强健的喙状牙齿啃食海藻、碎屑、海绵及软体动物。
+Habitat_Behavior_en: Widespread in lagoons, estuarine seagrass beds, and outer reef slopes across the Indo-Pacific; calm and curious, using strong beak-like teeth to graze algae, detritus, sponges, and mollusks.
+Physical_Characteristics_cn: 成鱼体长可达 45 至 50 厘米，橄榄绿至灰褐色浑圆鱼体上密布璀璨如繁星的纯白圆点，腹部绘有黑白相间的平行纵纹，胸鳍基部点缀黑白同心圆眼斑，憨态可掬。
+Physical_Characteristics_en: Adults reach about 45–50 cm with a rounded olive-green to greyish-brown body covered in bright white spots, parallel black-and-white stripes on the belly, and dark-and-light rings at the pectoral fin base.
+Conservation_Awareness_cn: 白点狗头是珊瑚礁生态中憨厚可爱的清道夫，拒食野生河鲀类、保护浅海海草床与珊瑚礁生境是对它最好的守护。
+Conservation_Awareness_en: Stars-and-stripes puffers act as gentle reef cleaners; avoiding wild puffer consumption and protecting seagrass beds and reefs helps conserve them.
