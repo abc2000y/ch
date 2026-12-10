@@ -884,7 +884,7 @@
                 updateStartupProgress(true);
                 await new Promise(resolve => setTimeout(resolve, 280));
                 startupLoaderEl.classList.add('hidden');
-                setTimeout(() => startupLoaderEl.remove(), 380);
+                // Keep the loader in the DOM so it can be reused when a new fish group loads.
                 requestAnimationFrame(animate);
             }
 
@@ -1768,7 +1768,42 @@
                 });
             }
 
-            async function loadFishGroup(groupNo) {
+            function showStageResourceLoader() {
+                // On phones, show a clear loading overlay while the next fish group is prepared.
+                const isPhone = window.matchMedia && (window.matchMedia('(max-width: 768px)').matches || window.matchMedia('(pointer: coarse)').matches);
+                if (!isPhone) return;
+                startupImageTotal = 12;
+                startupImageDone = 0;
+                startupImageFailed = 0;
+                startupPercentShown = 0;
+                startupLoaderEl.classList.remove('hidden');
+                startupStatusEl.textContent = 'Loading fish data… · 正在加载鱼类数据…';
+                startupProgressTextEl.textContent = '0 / 12 fish images · 鱼类图片';
+                startupProgressBarEl.style.width = '0%';
+                startupPercentEl.textContent = '0%';
+            }
+
+            function updateStageResourceLoader(done, total) {
+                const isPhone = window.matchMedia && (window.matchMedia('(max-width: 768px)').matches || window.matchMedia('(pointer: coarse)').matches);
+                if (!isPhone) return;
+                const percent = Math.min(99, Math.round(done / Math.max(1, total) * 100));
+                startupProgressBarEl.style.width = `${percent}%`;
+                startupPercentEl.textContent = `${percent}%`;
+                startupProgressTextEl.textContent = `${done} / ${total} fish images · 鱼类图片`;
+                startupStatusEl.textContent = 'Loading fish data… · 正在加载鱼类数据…';
+            }
+
+            function hideStageResourceLoader() {
+                const isPhone = window.matchMedia && (window.matchMedia('(max-width: 768px)').matches || window.matchMedia('(pointer: coarse)').matches);
+                if (!isPhone) return;
+                startupProgressBarEl.style.width = '100%';
+                startupPercentEl.textContent = '100%';
+                startupProgressTextEl.textContent = 'Ready · 加载完成';
+                startupStatusEl.textContent = 'Ready to sail! · 准备出发！';
+                setTimeout(() => startupLoaderEl.classList.add('hidden'), 220);
+            }
+
+            async function loadFishGroup(groupNo, onProgress) {
                 const group = clamp(groupNo, 1, FISH_GROUP_COUNT);
                 if (group === 1) {
                     // Group 1 is loaded during the game's initial resource preload.
@@ -1782,25 +1817,37 @@
                         };
                         poll();
                     })));
+                    if (typeof onProgress === 'function') onProgress(12, 12);
                     return FISH_GROUP_ONE_SPECIES;
                 }
-                if (fishGroupLoadCache.has(group)) return fishGroupLoadCache.get(group);
+                if (fishGroupLoadCache.has(group)) {
+                    const cached = await fishGroupLoadCache.get(group);
+                    if (typeof onProgress === 'function') onProgress(12, 12);
+                    return cached;
+                }
 
                 const task = (async () => {
                     const candidates = makeFishSpeciesForGroup(group, false);
+                    let completed = 0;
                     const loaded = await Promise.all(candidates.map(async (sp) => {
                         let img = await loadImageFile(sp.imagePath);
                         if (img) {
                             sp.img = img; sp.imgReady = true;
+                            completed += 1;
+                            if (typeof onProgress === 'function') onProgress(completed, candidates.length);
                             return true;
                         }
-                        // Legacy JPG compatibility: only used if the PNG is absent/unreadable.
+                        // Legacy JPG compatibility: only used when the PNG is absent/unreadable.
                         img = await loadImageFile(sp.fallbackImagePath);
                         if (img) {
                             sp.img = img; sp.imgReady = true;
                             sp.imagePath = sp.fallbackImagePath;
+                            completed += 1;
+                            if (typeof onProgress === 'function') onProgress(completed, candidates.length);
                             return true;
                         }
+                        completed += 1;
+                        if (typeof onProgress === 'function') onProgress(completed, candidates.length);
                         return false;
                     }));
                     if (loaded.every(Boolean)) return candidates;
@@ -2462,7 +2509,10 @@
                 const depth = smoothstep(0.18, 0.88, z);
                 const seaHeight = state.height - horizonY;
                 const laneY = horizonY + z * (seaHeight + 65) + (Math.random() - 0.5) * 24;
-                const whaleWidth = lerp(112, 292, depth) * clamp(state.width / 900, 0.72, 1.08);
+                // Keep desktop whale size unchanged, but reduce the largest whale on phones
+                // so the small boat has a more reasonable chance to evade it.
+                const maxWhaleBaseWidth = state.width < 600 ? 240 : 292;
+                const whaleWidth = lerp(112, maxWhaleBaseWidth, depth) * clamp(state.width / 900, 0.72, 1.08);
                 whales.push({
                     cfg, dir, x: dir > 0 ? -180 : state.width + 180,
                     z, laneY, phase: Math.random() * Math.PI * 2,
@@ -2911,8 +2961,10 @@
                 state.gameStarted = false;
                 // Every newly started/restarted stage receives a newly selected fish group.
                 selectedFishGroup = chooseFishGroupForStage();
-                const stageFish = await loadFishGroup(selectedFishGroup);
+                showStageResourceLoader();
+                const stageFish = await loadFishGroup(selectedFishGroup, updateStageResourceLoader);
                 if (loadToken !== fishStageLoadToken) return;
+                hideStageResourceLoader();
                 FISH_SPECIES = stageFish;
                 state.levelIndex = safeStage; state.score = 0; state.caughtCount = 0; state.vesselTier = 0;
                 state.caughtSpeciesMap = {};
@@ -2953,8 +3005,10 @@
                     const loadToken = ++fishStageLoadToken;
                     state.gameStarted = false;
                     selectedFishGroup = chooseFishGroupForStage();
-                    const stageFish = await loadFishGroup(selectedFishGroup);
+                    showStageResourceLoader();
+                    const stageFish = await loadFishGroup(selectedFishGroup, updateStageResourceLoader);
                     if (loadToken !== fishStageLoadToken) return;
+                    hideStageResourceLoader();
                     FISH_SPECIES = stageFish;
                     initUnderwaterFish();
                     state.celestialClock = 0; state.roundEnded = false; state.awaitingAnyKeyForPortButtons = false;
