@@ -1,0 +1,18 @@
+name_cn: 蓝纹神仙鱼（环纹盖刺鱼）
+name_en: Bluering Angelfish (Pomacanthus annularis)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁观赏鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 蓝纹神仙鱼是印度洋—西太平洋沿岸礁区与港湾中颇具观赏特征的大型盖刺鱼，体色典雅，偏好礁壁与底栖生物丰富的环境。
+description_en: Bluering angelfish is a distinctive large angelfish of coastal reefs and harbors across the Indo-West Pacific, favoring reef walls rich in benthic organisms.
+Consumption_Note_cn: 主要作为大型海水观赏鱼，珊瑚礁大型肉食/杂食鱼类存在食物链毒素富集隐患，不适合作为食用鱼开发。
+Consumption_Note_en: Kept primarily as a large marine ornamental fish; larger reef omnivores/carnivores carry potential food-chain toxin risks and are not suited as food fish.
+Habitat_Behavior_cn: 多见于印度洋—西太平洋沿岸富营养化的珊瑚礁、岩礁及港湾水域，偏爱能见度略低、海绵与被囊动物丰富的礁壁环境。
+Habitat_Behavior_en: Commonly seen in nutrient-rich coastal coral reefs, rocky reefs, and harbors of the Indo-West Pacific, preferring somewhat lower-visibility reef walls rich in sponges and tunicates.
+Physical_Characteristics_cn: 成年鱼体呈金棕至古铜底色，体侧绘有多条优雅向上弯曲的亮蓝色弧形条纹，鳃盖上方有一枚标志性的亮蓝色圆环，尾鳍纯白。
+Physical_Characteristics_en: Adults have a golden-brown to bronze body with gracefully curving upward bright-blue stripes, a signature bright-blue ring above the operculum, and a solid white caudal fin.
+Conservation_Awareness_cn: 减少近岸污水排放与泥沙淤积，保护海绵及礁壁底栖生物群落，有助于维持蓝纹神仙鱼的天然食物来源。
+Conservation_Awareness_en: Reducing coastal wastewater discharge and siltation while protecting sponges and reef-wall benthos helps sustain the natural diet of bluering angelfish.

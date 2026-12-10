@@ -1,0 +1,18 @@
+name_cn: 眼斑小丑鱼（公子小丑）
+name_en: Ocellaris Clownfish (Amphiprion ocellaris)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 人工繁育成熟物种
+Conservation_Status_en: IUCN Least Concern (LC) · Well-Established Captive-Bred Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 眼斑小丑鱼是东印度洋至西太平洋珊瑚礁中最具代表性的小型小丑鱼，与海葵共生，也是海水观赏鱼中人工繁育最为成熟的种类之一。
+description_en: Ocellaris clownfish is a classic small anemonefish of the eastern Indian and western Pacific oceans, living with sea anemones and among the best-established captive-bred aquarium fishes.
+Consumption_Note_cn: 体型小巧（约 6 至 9 厘米），体表分泌特殊保护黏液，属经典海水观赏鱼，不供食用。
+Consumption_Note_en: Small (about 6–9 cm) with a specialized protective mucus layer; a classic marine ornamental fish and not for consumption.
+Habitat_Behavior_cn: 栖息于东印度洋至西太平洋浅海珊瑚礁与泻湖，与地毯海葵、公主海葵等建立紧密共生关系，终身很少离开宿主海葵数米范围。
+Habitat_Behavior_en: Inhabits shallow coral reefs and lagoons from the eastern Indian Ocean to the western Pacific, forming close mutualisms with carpet or magnificent anemones and rarely straying far from home.
+Physical_Characteristics_cn: 亮橙色身体上横贯三条白色宽带，白带边缘镶有细腻黑线，尾鳍与背鳍边缘亦带黑边，圆润灵动、亲和力极强。
+Physical_Characteristics_en: Bright orange body crossed by three broad white bars outlined in fine black, with black-edged dorsal and caudal fins and a plump, lively look.
+Conservation_Awareness_cn: 野生小丑鱼与宿主海葵高度绑定，野外采捕海葵会直接摧毁小丑鱼家园；目前该物种人工繁殖技术已非常成熟，请认准人工繁育来源。
+Conservation_Awareness_en: Wild clownfish depend closely on host anemones, which are harmed by collection; since captive breeding is well established, choose captive-bred individuals.

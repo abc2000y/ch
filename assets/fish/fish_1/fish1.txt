@@ -1,0 +1,18 @@
+name_cn: 皇帝神仙鱼
+name_en: Emperor Angelfish (Pomacanthus imperator)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 观赏鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 皇帝神仙鱼是印度洋—太平洋热带珊瑚礁中极具代表性的大型神仙鱼，体色庄重华丽，随成长阶段呈现截然不同的斑纹变化。
+description_en: Emperor angelfish is a prominent large angelfish of Indo-Pacific tropical coral reefs, known for its striking coloration and dramatic ontogenetic pattern shift.
+Consumption_Note_cn: 属珊瑚礁大型观赏鱼，野味重且存在雪卡毒素（Ciguatera）蓄积风险，不建议食用，主要用于海水观赏。
+Consumption_Note_en: A large coral reef ornamental fish with strong gamey flavor and potential ciguatera toxin accumulation; not recommended for eating, kept mainly for marine aquariums.
+Habitat_Behavior_cn: 栖息于印度洋—太平洋热带珊瑚礁区，幼鱼多在潮池与浅礁隐蔽处活动，成鱼常游弋于外礁斜坡与洞穴附近，领地意识较强。
+Habitat_Behavior_en: Inhabits Indo-Pacific tropical coral reefs; juveniles shelter in tide pools and shallow reef crevices, while adults patrol outer reef slopes and caves with notable territoriality.
+Physical_Characteristics_cn: 体呈高侧扁椭圆形，成鱼体侧布满蓝黄相间的斜向细条纹，眼部有深色面罩与亮蓝镶边，色彩庄重醒目。
+Physical_Characteristics_en: Deep, laterally compressed oval body; adults display diagonal blue-and-yellow stripes along the flanks and a dark eye mask edged in bright blue.
+Conservation_Awareness_cn: 珊瑚礁生态系统的健康直接决定神仙鱼的存续，应抵制使用氰化物等破坏性方式捕捞野生观赏鱼，优先选择人工繁育个体。
+Conservation_Awareness_en: Coral reef health directly shapes angelfish survival; avoid destructive collection methods such as cyanide and favor captive-bred individuals when available.

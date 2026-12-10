@@ -1,0 +1,18 @@
+name_cn: 纹倒吊（线纹刺尾鲷）
+name_en: Lined Surgeonfish (Acanthurus lineatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁常见鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Common Coral Reef Fish
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 纹倒吊是浪涌带与外礁坪上极具活力的草食性刺尾鲷，体表条纹鲜明，通过啃食藻类帮助维持珊瑚礁微生态平衡。
+description_en: Lined surgeonfish is an energetic herbivorous surgeonfish of surf zones and outer reef flats with bold stripes, helping maintain reef balance by grazing algae.
+Consumption_Note_cn: 在部分太平洋岛屿原住民社区有少量传统捕食，但因其尾柄毒棘锋利且部分海域存在雪卡毒素风险，通常不作常规食用推荐。
+Consumption_Note_en: Occasionally eaten traditionally in some Pacific island communities, but not generally recommended due to sharp venomous caudal spines and potential ciguatera risk in certain areas.
+Habitat_Behavior_cn: 喜栖息于受海浪拍击的浅水外礁坪与浪涌带，具有极强的领地防御行为，日间持续在礁石表面刮食微藻。
+Habitat_Behavior_en: Prefers wave-swept shallow outer reef flats and surge zones, defending territories vigorously while scraping microalgae from rock surfaces throughout the day.
+Physical_Characteristics_cn: 流线型鱼体上半部布满明黄、天蓝与黑边交织的水平纵纹，腹部呈淡紫白色，胸鳍与尾鳍点缀蓝色条纹，游动时动感十足。
+Physical_Characteristics_en: Streamlined body with bright yellow and sky-blue horizontal stripes edged in black on the upper half, pale lilac-white belly, and blue markings on pectoral and caudal fins.
+Conservation_Awareness_cn: 纹倒吊作为礁坪重要的草食性鱼类，能有效抑制大型海藻过度生长以免窒息珊瑚，保护草食鱼群即是保护珊瑚礁自我修复力。
+Conservation_Awareness_en: As an important reef-flat herbivore, lined surgeonfish helps curb macroalgal overgrowth that can smother corals, supporting reef resilience.

@@ -1,0 +1,18 @@
+name_cn: 火焰神仙鱼（火尾仙）
+name_en: Flame Angelfish (Centropyge loriculus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 小型盖刺鱼观赏鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Dwarf Angelfish Ornamental Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 火焰神仙鱼是太平洋中部与西部珊瑚礁中色彩浓烈的侏儒盖刺鱼，体型小巧敏捷，是海水水族箱中的热门物种。
+description_en: Flame angelfish is a vividly colored dwarf angelfish of central and western Pacific coral reefs, small and nimble and popular in marine aquariums.
+Consumption_Note_cn: 体长仅约 10 至 15 厘米，属高颜值珊瑚礁观赏鱼，无食用价值，不建议食用。
+Consumption_Note_en: Reaching only about 10–15 cm, it is an ornamental coral reef fish with no culinary value and is not recommended for eating.
+Habitat_Behavior_cn: 广泛分布于太平洋中部与西部珊瑚礁外坡及泻湖，性格机警敏捷，常贴近珊瑚丛穿梭觅食藻类、小型甲壳类与碎屑。
+Habitat_Behavior_en: Widespread across outer reef slopes and lagoons of the central and western Pacific; alert and agile, weaving close to corals to feed on algae, small crustaceans, and detritus.
+Physical_Characteristics_cn: 通体呈现炽热的橘红至深红色，体侧点缀数条不规则垂直黑纹，背鳍与臀鳍后缘带有电光蓝色镶边，色彩极其浓郁。
+Physical_Characteristics_en: Fiery orange-red to deep crimson body marked with several irregular vertical black bars and electric-blue edging along the rear dorsal and anal fins.
+Conservation_Awareness_cn: 珊瑚白化与海温异常升高会直接破坏火焰神仙鱼的栖息微环境，低碳生活与海洋保护区建设对其种群稳定至关重要。
+Conservation_Awareness_en: Coral bleaching and elevated sea temperatures degrade the microhabitats of flame angelfish, making low-carbon action and marine protected areas vital for population stability.

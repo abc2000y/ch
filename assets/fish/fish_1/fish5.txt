@@ -1,0 +1,18 @@
+name_cn: 火焰乌贼（派氏后乌贼）
+name_en: Flamboyant Cuttlefish (Metasepia pfefferi)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 热带珊瑚礁微型头足类
+Conservation_Status_en: IUCN Least Concern (LC) · Tropical Reef Micro-Cephalopod
+Edible_cn: 否
+Edible_en: No
+description_cn: 火焰乌贼（学名：Metasepia pfefferi）是一种体型娇小却色彩极其艳丽的底栖头足类，栖息于印度洋—西太平洋的热带浅海珊瑚礁与沙泥底区。它被誉为“海底变色龙”，体表皮肤含有丰富的色素细胞，能在瞬间切换出紫红、亮黄、荧光粉与纯白交织的炫目流光，并擅长利用腹侧腕足和肉鳍在海底“行走”。
+description_en: The Flamboyant Cuttlefish (Metasepia pfefferi) is a small yet vividly colored benthic cephalopod inhabiting tropical coral reefs and sandy bottoms across the Indo-West Pacific. Renowned as an underwater chameleon, its skin contains dense chromatophores capable of flashing electric waves of magenta, bright yellow, neon pink, and pure white in an instant, while using its lower arms and fin flaps to "walk" across the seafloor.
+Consumption_Note_cn: 严重警告：科学研究证实火焰乌贼的肌肉组织中含有与蓝环章鱼河鲀毒素类似的剧毒物质，绝对禁止食用！其鲜艳的体色正是警告天敌的警戒色，仅限海洋生态观察与水族观赏。
+Consumption_Note_en: Warning: Scientific research confirms that the muscle tissue of the Flamboyant Cuttlefish contains a potent toxin comparable to the tetrodotoxin found in blue-ringed octopuses. It is strictly inedible and its vibrant colors serve as aposematic warning signals; it should only be observed or kept for display.
+Habitat_Behavior_cn: 分布于澳大利亚北部、新几内亚、印度尼西亚及菲律宾水深 3 至 86 米的沙泥底质与珊瑚碎石区。白天多贴近海底缓慢爬行，利用短促腕足捕食小型鱼类与虾蟹，遇到威胁或求偶时会立刻停下脚步并高速闪动全身霓虹色彩。
+Habitat_Behavior_en: Distributed across sandy and coral rubble substrates at depths of 3 to 86 meters off northern Australia, New Guinea, Indonesia, and the Philippines. During the day, it crawls slowly along the seabed hunting small fish and crustaceans, flashing high-contrast neon waves across its body when threatened or courting.
+Physical_Characteristics_cn: 成年体长仅 6 至 8 厘米，身体呈宽扁盾状，背部生有数对肉质突起，身体两侧边缘镶有波浪状宽大肉鳍。静止伪装时呈深褐至暗紫色，受刺激时瞬间浮现亮黄底色配洋红、紫黑与纯白波浪斑纹，质感如丝绒霓虹。
+Physical_Characteristics_en: Reaching only 6 to 8 centimeters in length, it has a broad, flattened mantle adorned with several pairs of fleshy papillae and bordered by undulating fin flaps. While camouflaged in dark brown at rest, agitation triggers instant patterns of bright yellow, magenta, deep purple, and crisp white waves with a velvety neon sheen.
+Conservation_Awareness_cn: 火焰乌贼寿命仅约一年半且依赖浅海珊瑚礁与沙泥交界带产卵孵化，保护近岸浅海海草床与珊瑚碎石生境、杜绝破坏性底拖网捕捞，才能让这位“海底色彩魔术师”持续繁衍。
+Conservation_Awareness_en: With a short lifespan of roughly 1.5 years and reliance on shallow reef-sand interfaces for spawning, protecting coastal seagrass beds and coral rubble habitats from destructive bottom trawling is essential to preserving this underwater color magician.

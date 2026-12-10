@@ -1,0 +1,18 @@
+name_cn: 皇冠青蛙（绿麒麟）
+name_en: Mandarinfish (Synchiropus splendidus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁底栖观赏鱼
+Conservation_Status_en: IUCN Least Concern (LC) · Benthic Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 皇冠青蛙是西太平洋泻湖与珊瑚碎石区中色彩极其绚丽的底栖小型鱼类，贴底游动、觅食节奏独特，深受观赏鱼爱好者关注。
+description_en: Mandarinfish is a vividly patterned small benthic fish of western Pacific lagoons and coral rubble, moving close to the bottom with a distinct foraging rhythm.
+Consumption_Note_cn: 体长仅约 6 至 8 厘米，皮肤无鳞且分泌异味黏液以抵御捕食者，绝对不可食用，仅作观赏。
+Consumption_Note_en: Only about 6–8 cm long with scaleless skin that secretes foul-tasting mucus against predators; strictly ornamental and never for eating.
+Habitat_Behavior_cn: 栖息于西太平洋受保护的泻湖与近岸碎珊瑚底质区，行动缓慢贴底爬行，以沙石缝隙中的小型桡足类、端足类等底栖微动物为食。
+Habitat_Behavior_en: Inhabits sheltered lagoons and nearshore coral-rubble bottoms of the western Pacific, moving deliberately near the substrate to eat tiny benthic copepods, amphipods, and micro-invertebrates.
+Physical_Characteristics_cn: 全身覆盖绿、宝蓝、亮橙与明黄交织的迷幻波浪状花纹，双颊与大扇形胸鳍绘满精致细纹，堪称小型海鱼中的色彩巅峰。
+Physical_Characteristics_en: Covered in swirling wavy patterns of green, royal blue, bright orange, and yellow with intricate lines on the cheeks and large fan-like pectoral fins.
+Conservation_Awareness_cn: 绿麒麟对底栖微生态环境要求极高，底拖网作业或随意翻动珊瑚碎石会破坏其觅食场与繁殖栖息地。
+Conservation_Awareness_en: Mandarinfish rely on intact benthic microhabitats; bottom trawling or turning over coral rubble disrupts their feeding grounds and spawning sites.

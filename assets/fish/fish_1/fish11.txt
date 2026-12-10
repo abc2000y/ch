@@ -1,0 +1,18 @@
+name_cn: 紫玉雷达（华丽线塘鳢）
+name_en: Decorated Firefish (Nemateleotris decora)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁观赏鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Ornamental Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 紫玉雷达是印度洋—太平洋较深珊瑚礁斜坡上优雅悬游的小型鱼类，体色由象牙白渐变为紫红，警惕性高。
+description_en: Decorated firefish is a graceful small dartfish hovering over deeper Indo-Pacific coral reef slopes, transitioning from ivory-white to deep purple-red with high vigilance.
+Consumption_Note_cn: 体型纤细小巧（约 7 至 9 厘米），属精致小型海水观赏鱼，无食用价值，不供食用。
+Consumption_Note_en: Slender and small (about 7–9 cm); a delicate marine aquarium fish with no food value and not for consumption.
+Habitat_Behavior_cn: 分布于印度洋—太平洋水深 25 至 70 米的珊瑚礁斜坡与砂砾区，常成对悬浮于洞穴上方迎流捕食浮游动物，受惊瞬间钻入洞中躲避。
+Habitat_Behavior_en: Found on coral reef slopes and gravel bottoms at 25–70 m across the Indo-Pacific, often hovering in pairs above burrows to pick zooplankton into the current and darting inside when alarmed.
+Physical_Characteristics_cn: 身体前段呈干净的象牙白至淡黄色，向后渐变为浓郁的紫红色，头部带亮紫眼影，第一背鳍延长如天线般随水流律动。
+Physical_Characteristics_en: Clean ivory-white to pale-yellow front body grading into rich purple-red behind, bright violet eye shading, and an elongated first dorsal spine swaying like an antenna.
+Conservation_Awareness_cn: 深水珊瑚礁坡同样面临海洋塑料垃圾与锚泊破坏威胁，文明潜水与规范船舶停泊能有效保护这类穴居小鱼的洞穴家园。
+Conservation_Awareness_en: Deeper reef slopes also face threats from marine plastic litter and anchor damage; responsible diving and proper anchoring help protect their burrow homes.

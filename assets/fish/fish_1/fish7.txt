@@ -1,0 +1,18 @@
+name_cn: 丝鳍蝴蝶鱼（人字蝶）
+name_en: Threadfin Butterflyfish (Chaetodon auriga)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 珊瑚礁指示物种
+Conservation_Status_en: IUCN Least Concern (LC) · Coral Reef Indicator Species
+Edible_cn: 否
+Edible_en: No
+description_cn: 丝鳍蝴蝶鱼是印度洋—太平洋浅海珊瑚礁中优雅的蝴蝶鱼类，尾端拖着细长丝状鳍条，常作为珊瑚礁生态状况的观察指标。
+description_en: Threadfin butterflyfish is a graceful butterflyfish of shallow Indo-Pacific coral reefs, trailing a slender filament from its dorsal fin and serving as a helpful reef indicator.
+Consumption_Note_cn: 鱼体极度扁薄且多刺，属典型珊瑚礁观赏鱼，不作食用用途。
+Consumption_Note_en: Very thin and spiny body typical of coral reef ornamental fishes; not intended for food use.
+Habitat_Behavior_cn: 栖息于印度洋—太平洋浅海珊瑚礁、碎石区及泻湖，成鱼常成对巡游，以珊瑚虫、多毛类蠕虫、海葵触手及藻类为食。
+Habitat_Behavior_en: Inhabits shallow Indo-Pacific coral reefs, rubble zones, and lagoons, often swimming in pairs while feeding on coral polyps, polychaete worms, anemone tentacles, and algae.
+Physical_Characteristics_cn: 银白色菱形侧扁体表绘有相互交错的深色斜向细纹，身体后半部及尾鳍转为鲜亮明黄色，背鳍后缘延伸出一条飘逸的丝状鳍条。
+Physical_Characteristics_en: Silver-white diamond-shaped compressed body with intersecting dark diagonal lines, bright yellow rear body and tail fin, and a flowing filament extending from the rear dorsal fin.
+Conservation_Awareness_cn: 蝴蝶鱼的种类与数量是衡量珊瑚礁健康程度的“晴雨表”，保护活体珊瑚礁就能留住这些优雅的“海中蝴蝶”。
+Conservation_Awareness_en: Butterflyfish diversity and abundance act as a barometer of coral reef health; protecting living coral reefs keeps these graceful "butterflies of the sea" thriving.

@@ -1,0 +1,18 @@
+name_cn: 三间雀（蓝魔鬼 / 蓝刻齿雀鲷）
+name_en: Blue Devil Damselfish (Chrysiptera cyanea)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 常见浅礁小型鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Common Coral Reef Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 三间雀是西太平洋浅海珊瑚礁与泻湖中常见的小型雀鲷，体色金属蓝亮眼，适应力强且活动敏捷。
+description_en: Blue devil damselfish is a common small damselfish of western Pacific shallow coral reefs and lagoons, notable for vivid metallic blue coloration and agile behavior.
+Consumption_Note_cn: 体长仅 5 至 7 厘米，肉少骨多，属常见小型海水观赏鱼，不作为食用鱼。
+Consumption_Note_en: Only 5–7 cm long with little flesh and many bones; a common small marine ornamental fish and not used as food.
+Habitat_Behavior_cn: 广泛分布于西太平洋珊瑚礁、泻湖碎石区与海草床边缘，适应力强、活动敏捷，常以小型群体或单尾领地方式在浅礁缝隙间穿梭。
+Habitat_Behavior_en: Widely distributed across western Pacific coral reefs, lagoon rubble zones, and seagrass edges; adaptable and agile, darting among shallow crevices in small groups or defending territories.
+Physical_Characteristics_cn: 通体闪耀着纯粹的金属电光宝蓝色，雄鱼尾鳍常呈亮橙黄色，在阳光或水族灯照射下宛如游动的蓝宝石。
+Physical_Characteristics_en: Shimmering pure metallic electric-blue body, with males often showing a bright orange-yellow tail fin, resembling a moving sapphire under sunlight or aquarium lights.
+Conservation_Awareness_cn: 浅海泻湖与珊瑚碎石带是众多小型礁鱼幼体的育幼场，保护近岸浅水生境能为整片海洋生态保留源源不断的生机。
+Conservation_Awareness_en: Shallow lagoons and coral rubble zones serve as nurseries for many juvenile reef fishes; protecting coastal shallows sustains broader marine biodiversity.

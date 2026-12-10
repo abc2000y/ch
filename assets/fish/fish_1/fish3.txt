@@ -1,0 +1,18 @@
+name_cn: 蓝吊（拟刺尾鲷）
+name_en: Regal Blue Tang (Paracanthurus hepatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 常见珊瑚礁鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Common Coral Reef Fish
+Edible_cn: 否
+Edible_en: No
+description_cn: 蓝吊是印度洋—太平洋珊瑚礁中极具辨识度的刺尾鲷科鱼类，以浓郁宝蓝色体色与独特斑纹闻名，与珊瑚礁生境联系紧密。
+description_en: Regal blue tang is a highly recognizable surgeonfish of Indo-Pacific coral reefs, famed for its rich royal-blue coloration and distinct markings closely tied to reef habitats.
+Consumption_Note_cn: 属小型至中型偏大珊瑚礁草食性观赏鱼，肉量少且有潜在热带鱼毒素风险，不作食用推荐，尾柄处具锋利骨刺需防划伤。
+Consumption_Note_en: A small-to-medium reef herbivorous ornamental fish with little meat and potential ciguatera risk; not recommended for consumption, and handle carefully due to sharp caudal peduncle spines.
+Habitat_Behavior_cn: 分布于印度洋—太平洋珊瑚礁向海面水流较强区域，常成群巡游于礁顶上方以浮游动物与藻类为食，受惊时会迅速躲入分枝状珊瑚中。
+Habitat_Behavior_en: Found on current-swept seaward coral reefs of the Indo-Pacific, schooling over reef tops to feed on zooplankton and algae and darting into branching corals when startled.
+Physical_Characteristics_cn: 通体呈浓郁宝蓝色，体侧有独特的黑色调色板状斑纹，尾鳍呈鲜亮明黄色且上下缘镶黑边，视觉对比极为强烈。
+Physical_Characteristics_en: Deep royal-blue body with a distinctive black palette-like pattern on the flank and a bright yellow caudal fin edged in black above and below for bold contrast.
+Conservation_Awareness_cn: 野生蓝吊高度依赖健康的活珊瑚作为夜间避难所，保护鹿角珊瑚等造礁珊瑚群落是守护其栖息地的关键。
+Conservation_Awareness_en: Wild blue tangs rely heavily on healthy live corals for nocturnal shelter; protecting reef-building corals such as staghorn corals is key to safeguarding their habitat.

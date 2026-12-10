@@ -1,0 +1,18 @@
+name_cn: 狮子鱼（魔鬼蓑鲉）
+name_en: Red Lionfish (Pterois volitans)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 入侵物种警报（大西洋区域）
+Conservation_Status_en: IUCN Least Concern (LC) · Invasive Species Alert (Atlantic Region)
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 狮子鱼原产于印度洋—太平洋热带珊瑚礁与岩礁区，拥有华丽飘逸的鳍棘结构，同时在非原产的大西洋与加勒比海区域已成为具生态威胁的入侵物种。
+description_en: Native to Indo-Pacific tropical coral and rocky reefs with ornate venomous fin rays, the red lionfish is an invasive species of ecological concern in the Atlantic and Caribbean.
+Consumption_Note_cn: 剪除带有毒腺的背鳍、腹鳍与臀鳍硬棘后，其白色鱼肉鲜嫩清甜、可安全食用（在加勒比等入侵海域常鼓励捕食以控制种群）。
+Consumption_Note_en: After trimming venomous dorsal, pelvic, and anal spines, its white flesh is tender, sweet, and safe to eat; targeted harvesting is often encouraged in invaded areas like the Caribbean to help control populations.
+Habitat_Behavior_cn: 原产于印度洋—太平洋热带珊瑚礁与岩礁区，多在黄昏和夜间出没，白天常倒悬或隐匿于礁石缝隙、沉船阴影中伏击小鱼小虾。
+Habitat_Behavior_en: Native to Indo-Pacific tropical coral and rocky reefs; mostly active around dusk and night, resting inverted or wedged under ledges and wrecks by day to ambush small fish and shrimp.
+Physical_Characteristics_cn: 体表布满红白或棕白相间的垂直条纹，胸鳍与背鳍鳍条极大延长如羽扇般展开，游姿缓慢优雅但鳍棘具剧毒。
+Physical_Characteristics_en: Marked with alternating red-and-white or brown-and-white vertical stripes and greatly elongated fan-like pectoral and dorsal rays; moves gracefully but carries venomous spines.
+Conservation_Awareness_cn: 切勿将人工饲养的狮子鱼随意放生至非原产海域，其在西大西洋与加勒比海因缺乏天敌已严重威胁当地本土珊瑚礁鱼群。
+Conservation_Awareness_en: Never release aquarium lionfish into non-native waters; lacking natural predators in the western Atlantic and Caribbean, they heavily pressure native reef fish communities.
