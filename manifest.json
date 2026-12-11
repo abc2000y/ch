@@ -1,0 +1,26 @@
+
+{
+  "id": "/ch/",
+  "name": "远海垂钓",
+  "short_name": "远海垂钓",
+  "description": "Ride the Waves - 远海垂钓",
+  "lang": "zh-CN",
+  "start_url": "/ch/",
+  "scope": "/ch/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#061b32",
+  "theme_color": "#061b32",
+  "icons": [
+    {
+      "src": "/ch/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/ch/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
