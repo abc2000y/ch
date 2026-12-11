@@ -2,6 +2,13 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+
+<link rel="manifest" href="/ch/manifest.json">
+<meta name="theme-color" content="#061b32">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="远海垂钓">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <title>Ride the Waves · Four-Stage Deep Sea Fishing</title>
     <style>
@@ -50,18 +57,8 @@
             letter-spacing: .4px;
         }
 
-        .portrait-tip { display: none; }
-        @media screen and (orientation: portrait) and (max-width: 768px) {
-            .portrait-tip {
-                position: fixed; inset: 0; z-index: 5000;
-                background: rgba(5, 10, 20, 0.92);
-                color: #ffffff; display: flex; flex-direction: column;
-                justify-content: center; align-items: center; gap: 14px;
-                font-size: 16px; letter-spacing: 1px; text-align: center; padding: 20px;
-            }
-            .rotate-icon { font-size: 42px; animation: rotatePhone 1.8s infinite ease-in-out; }
-            @keyframes rotatePhone { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-90deg); } }
-        }
+        /* Portrait is supported: the old rotate-phone overlay is intentionally disabled. */
+        .portrait-tip { display: none !important; }
 
         /* 1. Cover Screen */
         .cover-screen {
@@ -206,6 +203,59 @@
                 max-height: calc(100dvh - 64px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
                 padding: 10px 12px;
             }
+        }
+
+        /* Mobile portrait layout: keep the game playable without forcing rotation. */
+        @media screen and (orientation: portrait) and (max-width: 768px) {
+            .cover-controls {
+                width: 100%; max-width: 100vw; margin-top: 20vh;
+                padding: 0 10px; gap: 9px;
+            }
+            .stage-menu-bar {
+                width: min(96vw, 440px); gap: 5px; padding: 6px;
+            }
+            .stage-menu-btn {
+                flex: 1 1 calc(50% - 6px); min-width: 0;
+                padding: 7px 5px; font-size: 10px; white-space: normal;
+            }
+            .btn-glass { min-height: 42px; padding: 9px 26px; font-size: 14px; }
+            .game-version {
+                width: calc(100vw - 20px); white-space: normal;
+                text-align: center; line-height: 1.35; font-size: 9px;
+            }
+            .top-hint { max-width: 43vw; top: calc(7px + env(safe-area-inset-top)); left: calc(7px + env(safe-area-inset-left)); }
+            .badge { max-width: 100%; padding: 4px 7px; font-size: 10px; }
+            .hint-sub { font-size: 9px; }
+            .top-right-score { max-width: 55vw; top: calc(7px + env(safe-area-inset-top)); right: calc(7px + env(safe-area-inset-right)); }
+            .score-card { gap: 4px; padding: 4px 7px; font-size: 10px; }
+            .score-num { font-size: 12px; }
+            .score-sub { font-size: 9px; }
+            .action-bar { left: calc(7px + env(safe-area-inset-left)); bottom: calc(7px + env(safe-area-inset-bottom)); gap: 5px; }
+            .ctrl-action-btn { min-height: 34px; padding: 6px 9px; font-size: 10px; }
+            .help-modal {
+                top: calc(8px + env(safe-area-inset-top));
+                right: calc(8px + env(safe-area-inset-right));
+                width: min(360px, calc(100vw - 16px));
+                max-width: none;
+                max-height: calc(100dvh - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+                padding: 12px;
+            }
+            .round-overlay {
+                padding: calc(10px + env(safe-area-inset-top)) 10px calc(10px + env(safe-area-inset-bottom));
+                overflow-y: auto;
+            }
+            .round-card { width: min(400px, 100%); max-height: 100%; overflow-y: auto; padding: 14px; }
+            .round-title { font-size: 18px; }
+            .caught-side-panel { width: 66px; top: calc(8px + env(safe-area-inset-top)); bottom: calc(8px + env(safe-area-inset-bottom)); padding: 4px 2px; gap: 5px; }
+            .caught-side-panel.left { left: calc(3px + env(safe-area-inset-left)); }
+            .caught-side-panel.right { right: calc(3px + env(safe-area-inset-right)); }
+            .caught-side-title { font-size: 9px; padding: 3px 5px; }
+            .fish-thumb-card { width: 58px; padding: 4px 2px; }
+            .fish-thumb-card img { width: 48px; height: 32px; }
+            .fish-thumb-name { font-size: 8.5px; }
+            .fish-thumb-count { min-width: 16px; height: 16px; font-size: 9px; }
+            .fish-detail-backdrop { padding: 8px; }
+            .fish-detail-modal { max-height: calc(100dvh - 16px); padding: 13px 12px; }
         }
 
         /* 3. Help Modal */
@@ -798,7 +848,7 @@
         </div>
     </div>
 
-    <script src="game_config.js" onerror="var s=document.createElement('script');s.src='game_config_4.js';document.head.appendChild(s);"></script>
+    <script src="game_config.js"></script>
     <script>
         (() => {
             const EXT_CFG = window.GAME_CONFIG || {};
@@ -3379,7 +3429,10 @@
                 canvas.width = Math.floor(state.width * state.dpr); canvas.height = Math.floor(state.height * state.dpr);
                 ctx.setTransform(state.dpr, 0, 0, state.dpr, 0, 0);
             }
-            window.addEventListener('resize', resizeCanvas); resizeCanvas();
+            window.addEventListener('resize', resizeCanvas, { passive: true });
+            window.addEventListener('orientationchange', () => { requestAnimationFrame(resizeCanvas); }, { passive: true });
+            if (window.visualViewport) window.visualViewport.addEventListener('resize', resizeCanvas, { passive: true });
+            resizeCanvas();
 
             function spawnSplash(x, y, count, spreadX, upVel, scale = 1) {
                 const preset = WAVE_PRESETS[state.waveMode] || WAVE_PRESETS.calm;
@@ -3784,5 +3837,18 @@
             finishStartupLoading();
         })();
     </script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/ch/service-worker.js", {
+      scope: "/ch/"
+    }).catch(error => {
+      console.error("Service Worker 注册失败：", error);
+    });
+  });
+}
+</script>
+
 </body>
 </html>
