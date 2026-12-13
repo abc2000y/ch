@@ -1,0 +1,18 @@
+name_cn: 澳洲塔斯马尼亚皇帝蟹
+name_en: Tasmanian Giant Crab (Pseudocarcinus gigas)
+Protected_cn: 否（受严格商业配额与规格管制）
+Protected_en: No (Strictly Regulated by Commercial Quotas & Size Limits)
+Conservation_Status_cn: 未评估 (NE) · 澳大利亚南部深海顶级高单价蟹类
+Conservation_Status_en: Not Evaluated (NE) · Southern Australian Deep-Sea Trophy Crab
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 澳洲塔斯马尼亚皇帝蟹（学名：Pseudocarcinus gigas）是世界上体重最大的螃蟹之一，原产于澳大利亚南部冷温带深海大陆架边缘。其雄性个体拥有一只极为硕大饱满的巨螯，由于深海捕捞配额稀缺且活体越洋运输门槛极高，单只超大规格活蟹售价常超过万元人民币。
+description_en: The Tasmanian Giant Crab (Pseudocarcinus gigas) is one of the world's heaviest crab species, endemic to the cold deep-water continental shelf off southern Australia. Males boast a massive, meat-dense master claw, and due to tight catch quotas and complex live airfreight logistics, trophy specimens regularly exceed $1,500 USD per crab.
+Consumption_Note_cn: 高端活鲜餐饮顶级单品，蟹螯与步足肉质洁白细腻、鲜甜饱满，适合清蒸、姜葱炒或避风塘烹饪。商业捕捞执行严格的最小背甲宽度限制与抱卵雌蟹放生规定。
+Consumption_Note_en: A premier live-seafood delicacy prized for dense, sweet white meat in its giant claw and legs, best steamed or stir-fried. Commercial harvests enforce strict minimum carapace width rules and mandatory release of berried females.
+Habitat_Behavior_cn: 仅分布于澳大利亚南部（维多利亚州、塔斯马尼亚州及南澳大利亚州）水深 20 至 820 米的泥沙质及岩礁大陆架边缘，最适栖息深度为 140 至 370 米的冷水域。行动缓慢，生命周期极长，以海星、腹足类、小型蟹类及海底腐殖质为食。
+Habitat_Behavior_en: Endemic to southern Australia's continental shelf edge at depths of 20 to 820 meters, concentrating in cold waters between 140 and 370 meters. Slow-moving and long-lived, it feeds on sea stars, gastropods, smaller crabs, and benthic detritus.
+Physical_Characteristics_cn: 成年背甲宽度可达 46 厘米，体重普遍为 5 至 13 公斤。头胸甲呈饱满的卵圆形，背面呈橘红色至深红色，腹面呈乳白色；雄蟹右侧主螯异常巨大，长度甚至超过背甲宽度，雌蟹两螯则大小相近。
+Physical_Characteristics_en: Capable of reaching a carapace width of 46 centimeters and weights of 5 to 13 kilograms, it features an oval, orange-red dorsal carapace with a creamy-white underside. Males develop a disproportionately colossal right claw exceeding carapace width, while females possess symmetrical claws.
+Conservation_Awareness_cn: 深海冷水巨蟹生长极其缓慢、性成熟周期长，一旦过度捕捞极难恢复。澳大利亚渔业局通过年度总允许捕捞量（TAC）和电子监控确保种群可持续性，消费者应选择正规配额进口渠道的产品。
+Conservation_Awareness_en: Deep-water cold-adapted giant crabs grow slowly and mature late, making them vulnerable to overharvesting. Australian fisheries maintain sustainability through strict Total Allowable Catch (TAC) limits and electronic monitoring; consumers should source exclusively through licensed quota channels.
