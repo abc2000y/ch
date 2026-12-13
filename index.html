@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
 
-<link rel="manifest" href="/ch/manifest.json">
+<script>if(location.protocol!=="file:"){var l=document.createElement("link");l.rel="manifest";l.href="/ch/manifest.json";document.head.appendChild(l);}</script>
 <meta name="theme-color" content="#061b32">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="远海垂钓">
@@ -296,7 +296,7 @@
         .round-overlay.port-mode:not(.buttons-revealed) .round-card { display: none; }
 
         .round-card {
-            position: relative; z-index: 5; width: 400px; max-width: 100%; padding: 18px 20px; border-radius: 18px;
+            position: relative; z-index: 5; width: 420px; max-width: 100%; padding: 18px 20px; border-radius: 18px;
             background: linear-gradient(160deg, rgba(16, 28, 48, 0.95), rgba(9, 16, 30, 0.97));
             border: 1px solid rgba(251, 191, 36, 0.5); box-shadow: 0 22px 50px rgba(0, 0, 0, 0.72);
             text-align: center; color: #f8fafc;
@@ -309,6 +309,13 @@
         .round-badge.win { background: rgba(16, 185, 129, 0.25); color: #6ee7b7; }
         .round-title { font-size: 20px; font-weight: 800; margin-bottom: 6px; }
         .round-desc { font-size: 12px; color: rgba(226, 232, 240, 0.9); line-height: 1.45; margin-bottom: 12px; }
+        .poison-fish-details { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:8px 0 13px; max-height:38vh; overflow-y:auto; text-align:left; }
+        .poison-fish-card { min-width:0; padding:8px; border:1px solid rgba(244,114,182,.38); border-radius:10px; background:rgba(190,24,93,.12); }
+        .poison-fish-card img { display:block; width:100%; height:72px; object-fit:contain; margin:0 auto 5px; }
+        .poison-fish-name { color:#fda4af; font-size:12px; font-weight:800; margin-bottom:3px; }
+        .poison-fish-tox { color:#fcd34d; font-size:11px; font-weight:700; margin-bottom:4px; white-space:pre-wrap; overflow-wrap:anywhere; }
+        .poison-fish-info { color:rgba(255,255,255,.88); font-size:10.5px; line-height:1.42; white-space:pre-wrap; overflow-wrap:anywhere; }
+        @media (max-width:420px) { .poison-fish-details { gap:5px; } .poison-fish-card { padding:6px; } .poison-fish-card img { height:58px; } }
         .round-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 14px; }
         .stat-box { padding: 8px; border-radius: 12px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.14); }
         .stat-label { font-size: 11px; color: rgba(255, 255, 255, 0.72); margin-bottom: 3px; }
@@ -639,6 +646,7 @@
                 <span id="scorePrefix" class="score-sub">🎣 Score</span>
                 <span id="scoreDisplay" class="score-num">0 / 99</span>
                 <span id="fishCountDisplay" class="score-sub">Caught 0</span>
+                <span id="poisonCountDisplay" class="score-sub" style="color:#f0abfc;">☠ 0/2</span>
             </div>
             <button id="helpBtn" type="button">❓ Help</button>
         </div>
@@ -737,6 +745,7 @@
             <div id="roundBadge" class="round-badge">Stage Summary</div>
             <div id="roundTitle" class="round-title">Voyage Complete</div>
             <p id="roundDesc" class="round-desc">Safe voyage completed!</p>
+            <div id="poisonFishDetails" class="poison-fish-details" hidden></div>
             <div class="round-stats">
                 <div class="stat-box">
                     <div id="finalScoreLabel" class="stat-label">Total Score</div>
@@ -869,7 +878,6 @@
                         finish(false);
                     };
                     img.src = src;
-                    // Cached images may already be complete before the load event is delivered.
                     if (img.complete) {
                         Promise.resolve().then(() => {
                             if (img.naturalWidth > 0) loaded();
@@ -887,7 +895,6 @@
 
             async function finishStartupLoading() {
                 let processed = 0;
-                // Error fallbacks can add more tasks, so keep draining until the queue is stable.
                 while (processed < startupImageTasks.length) {
                     const batch = startupImageTasks.slice(processed);
                     processed = startupImageTasks.length;
@@ -896,7 +903,6 @@
                 updateStartupProgress(true);
                 await new Promise(resolve => setTimeout(resolve, 280));
                 startupLoaderEl.classList.add('hidden');
-                // Keep the loader in the DOM so it can be reused when a new fish group loads.
                 requestAnimationFrame(animate);
             }
 
@@ -1201,8 +1207,6 @@
             const OBS_CFG = EXT_CFG.obstacles || {};
             const OBSTACLE_FILES = OBS_CFG.files || ['rock1.png', 'rock2.png', 'rock3.png', 'rock4.png'];
             const OBSTACLE_DIR = OBS_CFG.dir || 'assets/obstacles/';
-            // Fish resources are grouped by stage: assets/fish/fish_1 ... fish_10.
-            // Each group contains fish1.png ... fish12.png and matching TXT files.
             const FISH_DIR = 'assets/fish/';
             const FISH_GROUP_COUNT = 10;
             const FISH_PER_GROUP = 12;
@@ -1642,18 +1646,33 @@
 
             async function getFishMetaOnDemand(species, lang = state.uiLang) {
                 const safeLang = lang === 'zh' ? 'zh' : 'en';
-                const fishId = species?.id || 'fish1';
-                const cacheKey = species?.metaKey || `${species?.resourceGroup || 1}_${fishId}`;
+                const rawId = species?.id || 'fish1';
+                const numMatch = String(rawId).match(/(\d+)$/);
+                const slotNo = numMatch ? Number(numMatch[1]) : 1;
+                const fishId = `fish${slotNo}`;
+                const isPoisonSpecial = species?.specialType === 'poison' || /^poiso\d+$/i.test(String(rawId));
+                const cacheKey = isPoisonSpecial ? `poiso_${slotNo}` : (species?.metaKey || `${species?.resourceGroup || 1}_${fishId}`);
                 if (fishMetaCache[safeLang][cacheKey]) return fishMetaCache[safeLang][cacheKey];
 
                 let meta = buildFallbackFishMeta(species, fishId, safeLang);
+                if (isPoisonSpecial) {
+                    meta.imgSrc = species?.imgSrc || `assets/poiso/fish${slotNo}.png`;
+                    meta.fallbackImgSrc = species?.imgSrc || `assets/poiso/fish${slotNo}.png`;
+                    meta.isProtected = true;
+                    meta.edible = false;
+                }
                 const groupNo = species?.resourceGroup || 1;
-                const slotNo = Number(String(fishId).replace('fish', '')) || 1;
                 const globalNo = (groupNo - 1) * FISH_PER_GROUP + slotNo;
-                const txtCandidates = [
-                    species?.txtPath || `${FISH_DIR}fish_${groupNo}/${fishId}.txt`,
-                    `${FISH_DIR}fish${globalNo}.txt`
-                ];
+                const txtCandidates = isPoisonSpecial
+                    ? [
+                        `assets/poiso/fish${slotNo}.txt`,
+                        `${FISH_DIR}fish_${groupNo}/fish${slotNo}.txt`,
+                        `${FISH_DIR}fish${globalNo}.txt`
+                    ]
+                    : [
+                        species?.txtPath || `${FISH_DIR}fish_${groupNo}/${fishId}.txt`,
+                        `${FISH_DIR}fish${globalNo}.txt`
+                    ];
                 for (const txtPath of [...new Set(txtCandidates)]) {
                     try {
                         const resp = await fetch(txtPath, { cache: 'no-cache' });
@@ -1690,6 +1709,36 @@
             const harpoonAsset = {};
             loadCustomImage(harpoonAsset, HARPOON_IMG_SRC);
 
+            // 1. All 12 valuable fish and all 12 poisonous fish are available; they appear less frequently than ordinary fish.
+            const SPECIAL_FISH = { values: [], poiso: [] };
+            for (let i = 1; i <= 12; i++) {
+                const valueFish = {
+                    id: `value${i}`,
+                    fishIndex: i,
+                    specialType: 'value',
+                    lenRatio: 1.16,
+                    thickRatio: 0.42,
+                    body: '#facc15',
+                    bonusPoints: 50,
+                    jumpScore: 50
+                };
+                loadCustomImage(valueFish, `assets/values/fish${i}.png`);
+                SPECIAL_FISH.values.push(valueFish);
+
+                const poisonFish = {
+                    id: `poiso${i}`,
+                    fishIndex: i,
+                    specialType: 'poison',
+                    lenRatio: 1.16,
+                    thickRatio: 0.42,
+                    body: '#d946ef',
+                    bonusPoints: 0,
+                    jumpScore: 0
+                };
+                loadCustomImage(poisonFish, `assets/poiso/fish${i}.png`);
+                SPECIAL_FISH.poiso.push(poisonFish);
+            }
+
             const OBSTACLE_SPECIES = OBSTACLE_FILES.map((file, idx) => {
                 const fb = FALLBACK_OBS_STYLES[idx % FALLBACK_OBS_STYLES.length];
                 const cleanName = file.replace(/\.[^.]+$/, '');
@@ -1698,9 +1747,96 @@
                 return item;
             });
 
-            // Random whale hazards and user-made transparent spout image.
-            // Whale images: assets/whale/whale_1.png ... whale_10.png (400x150).
-            // Spout image: assets/whale/whale_splash.png (100x100), displayed at native 100x100 size.
+            // 2. Jellyfish ("水毒"): random sizes (small to medium-large); mainly moves upward or along ~45-degree diagonals,
+            // with higher presence/respawn rate and full re-initialization on restart/reset.
+            const JELLYFISH_MIN_SIZE = 54;
+            const JELLYFISH_MAX_SIZE = 128;
+            const JELLYFISH_MIN_COUNT = 2;
+            const JELLYFISH_COUNT = 3;
+            const JELLYFISH_SPECIES = Array.from({ length: 12 }, (_, idx) => {
+                const item = { id: `jellyfish${idx + 1}` };
+                loadCustomImage(item, `assets/Jellyfish/fish${idx + 1}.png`);
+                return item;
+            });
+            const jellyfish = [];
+            function resetJellyfish(item, scatterInitial = false) {
+                item.species = JELLYFISH_SPECIES[Math.floor(Math.random() * JELLYFISH_SPECIES.length)];
+                // Mostly start in lower/mid sea so upward or 45-deg upward-diagonal motion has plenty of travel room
+                const modeRoll = Math.random();
+                if (modeRoll < 0.42) {
+                    // Predominantly upward (with slight natural sway)
+                    item.xNorm = scatterInitial ? (0.14 + Math.random() * 0.72) : (0.16 + Math.random() * 0.68);
+                    item.yNorm = scatterInitial ? (0.28 + Math.random() * 0.58) : (0.64 + Math.random() * 0.24);
+                    const speedMag = 0.062 + Math.random() * 0.045;
+                    const jitterAngle = (Math.random() - 0.5) * 0.24; // around -90 deg (straight up)
+                    const angle = -Math.PI * 0.5 + jitterAngle;
+                    item.vxNorm = Math.cos(angle) * speedMag * 0.72;
+                    item.vyNorm = Math.sin(angle) * speedMag;
+                } else if (modeRoll < 0.72) {
+                    // Up-right ~45 degrees (-45 deg in canvas coords)
+                    const fromBottomEdge = Math.random() < 0.55;
+                    if (fromBottomEdge) {
+                        item.xNorm = scatterInitial ? (0.12 + Math.random() * 0.62) : (0.10 + Math.random() * 0.48);
+                        item.yNorm = scatterInitial ? (0.30 + Math.random() * 0.56) : (0.66 + Math.random() * 0.22);
+                    } else {
+                        item.xNorm = scatterInitial ? (0.12 + Math.random() * 0.62) : (0.09 + Math.random() * 0.14);
+                        item.yNorm = scatterInitial ? (0.28 + Math.random() * 0.58) : (0.42 + Math.random() * 0.44);
+                    }
+                    const speedMag = 0.068 + Math.random() * 0.048;
+                    const angle45 = -Math.PI * 0.25 + (Math.random() - 0.5) * 0.18;
+                    item.vxNorm = Math.cos(angle45) * speedMag;
+                    item.vyNorm = Math.sin(angle45) * speedMag;
+                } else {
+                    // Up-left ~45 degrees (-135 deg in canvas coords)
+                    const fromBottomEdge = Math.random() < 0.55;
+                    if (fromBottomEdge) {
+                        item.xNorm = scatterInitial ? (0.26 + Math.random() * 0.62) : (0.42 + Math.random() * 0.48);
+                        item.yNorm = scatterInitial ? (0.30 + Math.random() * 0.56) : (0.66 + Math.random() * 0.22);
+                    } else {
+                        item.xNorm = scatterInitial ? (0.26 + Math.random() * 0.62) : (0.77 + Math.random() * 0.14);
+                        item.yNorm = scatterInitial ? (0.28 + Math.random() * 0.58) : (0.42 + Math.random() * 0.44);
+                    }
+                    const speedMag = 0.068 + Math.random() * 0.048;
+                    const angle135 = -Math.PI * 0.75 + (Math.random() - 0.5) * 0.18;
+                    item.vxNorm = Math.cos(angle135) * speedMag;
+                    item.vyNorm = Math.sin(angle135) * speedMag;
+                }
+
+                item.phase = Math.random() * Math.PI * 2;
+                item.pulseCycles = 0;
+                item.targetPulseCycles = 2 + Math.floor(Math.random() * 3); // 2~4拱
+                item.state = 'pulse'; // 'pulse' -> 'drift' -> 'fade'
+                item.driftTimer = 0;
+                item.driftDuration = 1.15 + Math.random() * 1.1;
+                item.fadeTimer = 0;
+                item.fadeDuration = 1.05 + Math.random() * 0.65;
+                item.driftVx = item.vxNorm * 0.62;
+                item.driftVy = item.vyNorm * 0.62;
+                const sizeBias = Math.pow(Math.random(), 1.2);
+                item.baseSize = JELLYFISH_MIN_SIZE + sizeBias * (JELLYFISH_MAX_SIZE - JELLYFISH_MIN_SIZE);
+                item.maxAlpha = 0.80 + Math.random() * 0.18;
+                item.alpha = item.maxAlpha;
+                item.respawnDelay = 0;
+            }
+   //         function initJellyfishPool() {
+ //               jellyfish.length = 0;
+  //              for (let i = 0; i < JELLYFISH_COUNT; i++) {
+   //                 const j = {};
+//                    resetJellyfish(j, true);
+//                    jellyfish.push(j);
+ //               }
+//            }
+            function initJellyfishPool() {
+                jellyfish.length = 0;
+                const count = JELLYFISH_MIN_COUNT + Math.floor(Math.random() * (JELLYFISH_COUNT - JELLYFISH_MIN_COUNT + 1)); // 2 或 3
+                state.jellyfishActiveCount = count;
+                for (let i = 0; i < count; i++) {
+                    const j = {};
+                    resetJellyfish(j, true);
+                    jellyfish.push(j);
+                }
+            }
+
             const WHALE_DIR = 'assets/whale/';
             const whaleSplashAsset = {};
             loadCustomImage(whaleSplashAsset, `${WHALE_DIR}whale_splash.png`);
@@ -1753,7 +1889,6 @@
                         trackStartupImage(img, pngPath,
                             () => { item.img = img; item.imgReady = true; item.imagePath = pngPath; },
                             () => {
-                                // JPG is only attempted when the corresponding PNG is unavailable.
                                 const jpg = new Image();
                                 trackStartupImage(jpg, jpgPath,
                                     () => { item.img = jpg; item.imgReady = true; item.imagePath = jpgPath; item.fallbackImagePath = jpgPath; },
@@ -1781,7 +1916,6 @@
             }
 
             function showStageResourceLoader() {
-                // On phones, show a clear loading overlay while the next fish group is prepared.
                 const isPhone = window.matchMedia && (window.matchMedia('(max-width: 768px)').matches || window.matchMedia('(pointer: coarse)').matches);
                 if (!isPhone) return;
                 startupImageTotal = 12;
@@ -1818,7 +1952,6 @@
             async function loadFishGroup(groupNo, onProgress) {
                 const group = clamp(groupNo, 1, FISH_GROUP_COUNT);
                 if (group === 1) {
-                    // Group 1 is loaded during the game's initial resource preload.
                     await Promise.all(FISH_GROUP_ONE_SPECIES.map(sp => new Promise(resolve => {
                         if (sp.imgReady) return resolve(true);
                         const check = () => resolve(!!sp.imgReady);
@@ -1849,7 +1982,6 @@
                             if (typeof onProgress === 'function') onProgress(completed, candidates.length);
                             return true;
                         }
-                        // Legacy JPG compatibility: only used when the PNG is absent/unreadable.
                         img = await loadImageFile(sp.fallbackImagePath);
                         if (img) {
                             sp.img = img; sp.imgReady = true;
@@ -1868,11 +2000,6 @@
                 })();
                 fishGroupLoadCache.set(group, task);
                 return task;
-            }
-
-            async function loadFishGroupForStage(stageIndex) {
-                const groupNo = clamp((Number(stageIndex) || 0) + 1, 1, FISH_GROUP_COUNT);
-                return loadFishGroup(groupNo);
             }
 
             const THEMES = {
@@ -1946,12 +2073,13 @@
                 rowPhase: 0, boatForwardImpulse: 0,
                 boatXNorm: 0.5, boatYNorm: BOAT_DEFAULT_Y_NORM, draggingBoat: false,
                 celestialClock: 0, daysPerRound: EXT_CFG.defaultDaysPerRound || 3, gameStarted: false,
-                selectedStartStage: 0, levelIndex: 0, score: 0, caughtCount: 0,
+                selectedStartStage: 0, levelIndex: 0, score: 0, caughtCount: 0, poisonCaught: 0, poisonCaughtFish: [],
                 caughtSpeciesMap: {},
                 roundEnded: false, awaitingAnyKeyForPortButtons: false, endReason: 'crash',
                 vesselTier: 0, approachingPort: false,
                 activeGear: 'harpoon'
             };
+            initJellyfishPool();
 
             function t() { return I18N[state.uiLang] || I18N.en; }
             function getLocalizedStageMeta(idx) {
@@ -2209,11 +2337,15 @@
 
             const splashes = [], lensDrops = [], underwaterFish = [], jumpingFish = [], activeNets = [], activeHarpoons = [], floatingPopups = [], inkClouds = [], obstacles = [], whales = [];
             let nextJumpTimer = 1.0, nextObstacleTimer = 2.2, nextWhaleTimer = 14 + Math.random() * 10;
+            // Lower-frequency timers for valuable & poisonous fish (full set of 12 each).
+            let nextValueFishTimer = 14 + Math.random() * 10, nextPoisonFishTimer = 18 + Math.random() * 12;
 
             function getCurrentLevelConfig() { return LEVELS[clamp(state.levelIndex, 0, LEVELS.length - 1)]; }
 
             const waveBtns = document.querySelectorAll('.wave-btn');
             const gearDisplayEl = document.getElementById('gearDisplay');
+            const poisonCountDisplayEl = document.getElementById('poisonCountDisplay');
+            function syncPoisonCountHud() { if (poisonCountDisplayEl) poisonCountDisplayEl.textContent = `☠ ${state.poisonCaught}/2`; }
 
             function syncDynamicStageGearAndWave() {
                 const nextWave = resolveWaveModeForCurrentMoment();
@@ -2277,7 +2409,7 @@
             const scoreDisplayEl = document.getElementById('scoreDisplay'), fishCountDisplayEl = document.getElementById('fishCountDisplay');
             const roundOverlayEl = document.getElementById('roundOverlay');
             const roundBadgeEl = document.getElementById('roundBadge'), roundTitleEl = document.getElementById('roundTitle');
-            const roundDescEl = document.getElementById('roundDesc'), finalScoreValEl = document.getElementById('finalScoreVal');
+            const roundDescEl = document.getElementById('roundDesc'), poisonFishDetailsEl = document.getElementById('poisonFishDetails'), finalScoreValEl = document.getElementById('finalScoreVal');
             const finalFishValEl = document.getElementById('finalFishVal'), restartRoundBtn = document.getElementById('restartRoundBtn');
             const topRestartBtn = document.getElementById('topRestartBtn'), topExitBtn = document.getElementById('topExitBtn');
             const modalExitBtn = document.getElementById('modalExitBtn');
@@ -2303,6 +2435,108 @@
                 });
             }
 
+            // 3. Parse poisonous fish info & poisoning cause from fish?.txt (supporting either 2 different poisonous fish or the same one twice).
+            function parsePoisonFishInfo(raw, fallback) {
+                const out = { ...fallback };
+                const fields = {};
+                for (const line of String(raw || '').split(/\r?\n/)) {
+                    const m = line.match(/^\s*([^:=：]+)\s*[:=：]\s*(.*?)\s*$/);
+                    if (m) fields[m[1].trim().toLowerCase().replace(/[\s_-]+/g, '')] = m[2].trim();
+                }
+                const pick = (...keys) => {
+                    for (const k of keys) {
+                        const nk = String(k).toLowerCase().replace(/[\s_-]+/g, '');
+                        if (fields[nk]) return fields[nk];
+                    }
+                    return '';
+                };
+                const zh = state.uiLang === 'zh';
+                out.name = pick(zh ? 'namecn' : 'nameen', '中文名', '英文名', '名称', 'name') || out.name;
+                const cause = pick(
+                    '中毒原因', '致毒原因', 'poisoncause', 'causeofpoisoning', '原因',
+                    'toxicity', 'toxic', '毒性', '毒素', '毒性说明', '毒液', '毒素类型'
+                );
+                if (cause) out.toxicity = cause;
+
+                const desc = pick(
+                    zh ? 'descriptioncn' : 'descriptionen',
+                    'description', '详细内容', '说明', '症状', 'symptoms',
+                    zh ? 'consumptionnotecn' : 'consumptionnoteen', 'consumptionnote', '食用说明', '中毒症状'
+                );
+                if (desc) out.detail = desc;
+
+                const extraParts = [];
+                const symp = pick('symptoms', '中毒症状', '症状');
+                if (symp && !out.detail.includes(symp)) extraParts.push((zh ? '症状：' : 'Symptoms: ') + symp);
+                const aid = pick('firstaid', '急救', '注意事项', 'precautions', zh ? 'conservationawarenesscn' : 'conservationawarenessen', 'conservation');
+                if (aid && !out.detail.includes(aid)) extraParts.push(aid);
+                if (extraParts.length) out.detail = `${out.detail}\n${extraParts.join('\n')}`.trim();
+                return out;
+            }
+
+            async function loadPoisonFishInfo(species) {
+                const number = String(species?.id || '').match(/(\d+)$/)?.[1] || '1';
+                const groupNo = species?.resourceGroup || selectedFishGroup || 1;
+                const zh = state.uiLang === 'zh';
+                const fallback = {
+                    name: zh ? `有毒鱼 #${number}` : `Poisonous Fish #${number}`,
+                    toxicity: zh ? '含有海洋生物毒素（详见物种说明）' : 'Contains marine biotoxin (see species details)',
+                    detail: zh
+                        ? '请勿食用或徒手触碰。不同有毒鱼类的毒素成分、致毒途径与中毒症状各异，误食或刺伤后应立即就医。'
+                        : 'Do not eat or touch with bare hands. Toxins, routes of exposure, and symptoms vary by species; seek medical care immediately.'
+                };
+                const candidates = [
+                    `assets/poiso/fish${number}.txt`,
+                    `${FISH_DIR}fish_${groupNo}/fish${number}.txt`,
+                    `${FISH_DIR}fish${number}.txt`
+                ];
+                for (const path of [...new Set(candidates)]) {
+                    try {
+                        const response = await fetch(path, { cache: 'no-cache' });
+                        if (response.ok) {
+                            const txt = await response.text();
+                            if (txt && txt.trim()) {
+                                return parsePoisonFishInfo(txt, fallback);
+                            }
+                        }
+                    } catch (_) {}
+                }
+                return fallback;
+            }
+
+            function renderPoisonFishDetails() {
+                if (!poisonFishDetailsEl) return;
+                poisonFishDetailsEl.replaceChildren();
+                const records = (state.poisonCaughtFish || []).slice(-2);
+                poisonFishDetailsEl.hidden = state.endReason !== 'poison_crash' || records.length === 0;
+                if (poisonFishDetailsEl.hidden) return;
+                const zh = state.uiLang === 'zh';
+                records.forEach((record, idx) => {
+                    const card = document.createElement('div');
+                    card.className = 'poison-fish-card';
+                    card.style.cursor = 'pointer';
+                    card.title = zh ? '点击查看详细档案' : 'Click to view full details';
+                    const img = document.createElement('img');
+                    img.alt = record.info?.name || (zh ? '有毒鱼' : 'Poisonous fish');
+                    img.src = record.species?.img?.src || record.species?.imgSrc || '';
+                    const name = document.createElement('div');
+                    name.className = 'poison-fish-name';
+                    name.textContent = `${zh ? `第${idx + 1}次：` : `#${idx + 1}: `}${record.info?.name || (zh ? '有毒鱼' : 'Poisonous Fish')} ›`;
+                    const tox = document.createElement('div');
+                    tox.className = 'poison-fish-tox';
+                    tox.textContent = `${zh ? '中毒原因：' : 'Poisoning Cause: '}${record.info?.toxicity || ''}`;
+                    const detail = document.createElement('div');
+                    detail.className = 'poison-fish-info';
+                    detail.textContent = record.info?.detail || '';
+                    card.append(img, name, tox, detail);
+                    card.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        openFishDetailModal(record.species);
+                    });
+                    poisonFishDetailsEl.append(card);
+                });
+            }
+
             function refreshRoundSummaryText() {
                 if (!state.roundEnded) return;
                 const loc = t();
@@ -2311,7 +2545,20 @@
                 finalScoreValEl.textContent = loc.ptsSuffix(state.score);
                 finalFishValEl.textContent = `${state.caughtCount}`;
 
+                if (state.endReason === 'poison_crash') {
+                    renderPoisonFishDetails();
+                    const zh = state.uiLang === 'zh';
+                    roundBadgeEl.textContent = zh ? '☠ 累计捕到有毒鱼 2 次 · 游戏结束' : '☠ Poisonous Fish ×2 · Game Over';
+                    roundBadgeEl.className = 'round-badge crash';
+                    roundTitleEl.textContent = zh ? '二次捕到有毒鱼，航行结束！' : 'Caught Poisonous Fish Twice — Voyage Ended!';
+                    roundDescEl.textContent = zh
+                        ? '你已累计捕到 2 条有毒鱼（同种或不同种均计入）。以下为相关有毒鱼的中毒原因与档案信息：'
+                        : 'You caught poisonous fish twice (same or different species). Poisoning causes and species details:';
+                    restartRoundBtn.textContent = zh ? '游戏结束 · 重新开始（第 1 关）' : 'Game Over · Restart (Stage 1)';
+                    return;
+                }
                 if (state.endReason === 'crash' || state.endReason === 'whale_crash') {
+                    if (poisonFishDetailsEl) poisonFishDetailsEl.hidden = true;
                     roundBadgeEl.textContent = loc.crashBadge;
                     roundBadgeEl.className = 'round-badge crash';
                     const hitWhale = state.endReason === 'whale_crash';
@@ -2324,6 +2571,7 @@
                 }
 
                 if (state.endReason === 'score_short') {
+                    if (poisonFishDetailsEl) poisonFishDetailsEl.hidden = true;
                     const targetScore = getStageTargetScore(state.levelIndex);
                     roundBadgeEl.textContent = loc.shortScoreBadge(stgMeta.name);
                     roundBadgeEl.className = 'round-badge crash';
@@ -2452,7 +2700,6 @@
             }
 
             function isCollidingWithBoat(obsX, obsY, obsW, obsH, boatX, boatY, boatScale) {
-                // Restore the original, tighter rock/boat overlap area.
                 const obsCenterY = obsY - obsH * 0.22;
                 const obsRx = Math.max(12, obsW * 0.28);
                 const obsRy = Math.max(10, obsH * 0.25);
@@ -2516,14 +2763,10 @@
                 if (whales.length >= 1) return;
                 const cfg = WHALE_SPECIES[Math.floor(Math.random() * WHALE_SPECIES.length)];
                 const dir = Math.random() < 0.5 ? 1 : -1;
-                // Depth controls both vertical lane and apparent size: distant whales
-                // stay near the horizon and small; foreground whales sit lower and grow.
                 const z = 0.18 + Math.random() * 0.70;
                 const depth = smoothstep(0.18, 0.88, z);
                 const seaHeight = state.height - horizonY;
                 const laneY = horizonY + z * (seaHeight + 65) + (Math.random() - 0.5) * 24;
-                // Keep desktop whale size unchanged, but reduce the largest whale on phones
-                // so the small boat has a more reasonable chance to evade it.
                 const maxWhaleBaseWidth = state.width < 600 ? 240 : 292;
                 const whaleWidth = lerp(112, maxWhaleBaseWidth, depth) * clamp(state.width / 900, 0.72, 1.08);
                 whales.push({
@@ -2539,8 +2782,6 @@
             }
 
             function drawWhaleSpout(whale, x, y, scale, dt) {
-                // Use the supplied transparent PNG instead of drawing white lines/dots.
-                // The source image is 100x100; render at native 100x100 size.
                 whale.spoutClock += dt;
                 if (whale.spoutClock >= whale.spoutEvery) {
                     whale.spoutClock = 0;
@@ -2555,7 +2796,6 @@
                         ctx.save();
                         ctx.globalAlpha = 0.92 * Math.max(0, Math.min(fadeIn, fadeOut));
                         const splashSize = 100 * scale;
-                        // Anchor the bottom of the spray just above the whale's blowhole.
                         ctx.drawImage(whaleSplashAsset.img, x - splashSize * 0.5, y - splashSize + 8 * scale, splashSize, splashSize);
                         ctx.restore();
                     }
@@ -2633,8 +2873,6 @@
                     }
                     return FISH_SPECIES[Math.floor(Math.random() * FISH_SPECIES.length)];
                 }
-                // Jumping fish are selected evenly across size tiers and gear.
-                // Keep the special edible-fish preference in stage 4.
                 if (isStage4) {
                     const ediblePool = [];
                     for (const sp of FISH_SPECIES) {
@@ -2644,6 +2882,16 @@
                     return ediblePool[Math.floor(Math.random() * ediblePool.length)];
                 }
                 return FISH_SPECIES[Math.floor(Math.random() * FISH_SPECIES.length)];
+            }
+
+            function pickRandomValuableFish() {
+                const idx = Math.floor(Math.random() * SPECIAL_FISH.values.length);
+                return SPECIAL_FISH.values[idx];
+            }
+
+            function pickRandomPoisonFish() {
+                const idx = Math.floor(Math.random() * SPECIAL_FISH.poiso.length);
+                return SPECIAL_FISH.poiso[idx];
             }
 
             function createFishInstance(species, z, xNorm) {
@@ -2670,8 +2918,8 @@
             }
             initUnderwaterFish();
 
-            const JUMP_FISH_SCALE = 1.90; // Keep airborne fish visually smaller than the boat.
-            function spawnJumpingFish(preset, fixedSpecies = null) {
+            const JUMP_FISH_SCALE = 1.90;
+            function spawnJumpingFish(preset, fixedSpecies = null, specialType = null) {
                 if (!FISH_SPECIES.length || jumpingFish.length >= 6) return;
                 const sp = fixedSpecies || pickRandomFishSpecies(true);
                 const startZ = 0.20 + Math.random() * 0.22;
@@ -2680,6 +2928,7 @@
                 const randomSizeJitter = 0.90 + Math.random() * 0.25;
                 jumpingFish.push({
                     species: sp,
+                    specialType: specialType || sp.specialType || null,
                     t: 0,
                     duration: (1.05 + Math.random() * 0.35) / Math.max(0.75, preset.speed * 0.9),
                     startZ,
@@ -2688,7 +2937,7 @@
                     endXNorm: clamp(startXNorm + (Math.random() - 0.5) * 0.24, 0.25, 0.75),
                     arcHeight: (65 + Math.random() * 55) * preset.amp,
                     tailPhase: Math.random() * Math.PI * 2,
-                    baseSize: (13 + Math.random() * 4) * JUMP_FISH_SCALE * randomSizeJitter,
+                    baseSize: (13 + Math.random() * 4) * JUMP_FISH_SCALE * randomSizeJitter * (specialType ? 1.38 : 1),
                     entrySplashed: false,
                     exitSplashed: false
                 });
@@ -2709,6 +2958,100 @@
                 ctx.restore();
             }
 
+            // Jellyfish ("水毒"): mostly upward or ~45-degree diagonal pulsing arches, drifting, then fading out & respawning quickly.
+            function updateAndDrawJellyfish(horizonY, dt) {
+                const seaH = Math.max(1, state.height - horizonY);
+                for (const j of jellyfish) {
+                    const img = j.species?.img;
+                    if (!img || !j.species.imgReady) continue;
+
+                    if (j.respawnDelay > 0) {
+                        j.respawnDelay = Math.max(0, j.respawnDelay - dt);
+                        continue;
+                    }
+
+                    let archLift = 0;
+                    let scaleW = 1;
+                    let scaleH = 1;
+                    let tilt = 0;
+
+                    if (j.state === 'pulse') {
+                        const prevPhase = j.phase;
+                        j.phase += dt * 4.8;
+                        if (Math.floor(prevPhase / (Math.PI * 2)) < Math.floor(j.phase / (Math.PI * 2))) {
+                            j.pulseCycles += 1;
+                            if (j.pulseCycles >= j.targetPulseCycles) {
+                                j.state = 'drift';
+                                j.driftTimer = 0;
+                            }
+                        }
+                        const wave = Math.sin(j.phase);
+                        const arch = Math.max(0, wave);
+                        scaleW = 1 - arch * 0.14;
+                        scaleH = 1 + arch * 0.16;
+                        archLift = -arch * 11;
+                        j.xNorm += j.vxNorm * (0.52 + arch * 1.18) * dt;
+                        j.yNorm += j.vyNorm * (0.52 + arch * 1.18) * dt;
+                        tilt = Math.cos(j.phase) * 0.08 + clamp(j.vxNorm * 2.2, -0.45, 0.45);
+                        j.alpha = j.maxAlpha;
+                    } else if (j.state === 'drift') {
+                        j.driftTimer += dt;
+                        j.phase += dt * 1.5;
+                        const gentle = Math.sin(j.phase) * 0.035;
+                        scaleW = 1 + gentle;
+                        scaleH = 1 - gentle * 0.7;
+                        j.xNorm += (j.driftVx + Math.sin(j.phase * 0.7) * 0.006) * dt;
+                        j.yNorm += (j.driftVy - 0.008) * dt;
+                        tilt = Math.sin(j.phase * 0.6) * 0.04 + clamp(j.driftVx * 2.0, -0.4, 0.4);
+                        j.alpha = j.maxAlpha;
+                        if (j.driftTimer >= j.driftDuration) {
+                            j.state = 'fade';
+                            j.fadeTimer = 0;
+                        }
+                    } else {
+                        j.fadeTimer += dt;
+                        const p = clamp(j.fadeTimer / Math.max(0.01, j.fadeDuration), 0, 1);
+                        scaleW = 1 - p * 0.12;
+                        scaleH = 1 - p * 0.12;
+                        j.xNorm += j.driftVx * 0.48 * dt;
+                        j.yNorm += j.driftVy * 0.55 * dt;
+                        j.alpha = j.maxAlpha * (1 - p);
+                        if (p >= 1) {
+                            resetJellyfish(j, false);
+                            j.respawnDelay = Math.random() * 0.35;
+                            continue;
+                        }
+                    }
+
+                    // If it reaches top horizon or side edges, recycle quickly so upward / 45-deg stream stays lively
+                    if (j.yNorm < 0.09 || j.xNorm < 0.07 || j.xNorm > 0.93) {
+                        resetJellyfish(j, false);
+                        j.respawnDelay = Math.random() * 0.25;
+                        continue;
+                    }
+                    j.yNorm = clamp(j.yNorm, 0.09, 0.90);
+
+                    const x = j.xNorm * state.width;
+                    const y = horizonY + j.yNorm * seaH + archLift;
+                    const depthScale = clamp((0.55 + j.yNorm * 0.55) * (Math.min(state.width, state.height) / 760), 0.45, 1.05);
+                    const drawW = j.baseSize * depthScale * scaleW;
+                    const drawH = j.baseSize * depthScale * scaleH;
+
+                    const movingLeft = (j.state === 'pulse' ? j.vxNorm : j.driftVx) < -0.002;
+                    ctx.save();
+                    ctx.globalAlpha = clamp(j.alpha, 0, 1);
+                    ctx.translate(x, y);
+                    if (movingLeft) {
+                        ctx.scale(-1, 1);
+                        ctx.rotate(-tilt);
+                    } else {
+                        ctx.rotate(tilt);
+                    }
+                    ctx.drawImage(img, -drawW * 0.5, -drawH * 0.5, drawW, drawH);
+                    ctx.restore();
+                }
+            }
+
             function updateAndDrawUnderwaterFish(theme, preset, horizonY, dt) {
                 const w = state.width, h = state.height, seaHeight = h - horizonY;
                 for (let fish of underwaterFish) {
@@ -2720,7 +3063,7 @@
                         const nextSp = pickRandomFishSpecies();
                         const replacement = createFishInstance(nextSp, 0.1, randomFrontLaneX());
                         Object.assign(fish, replacement);
-                        if (state.gameStarted && !state.roundEnded && Math.random() < 0.135) { // Equal 13.5% chance for every fish size.
+                        if (state.gameStarted && !state.roundEnded && Math.random() < 0.135) {
                             spawnJumpingFish(preset, nextSp);
                         }
                     }
@@ -2736,7 +3079,34 @@
 
             function updateAndDrawJumpingFish(theme, preset, horizonY, dt) {
                 nextJumpTimer -= dt;
-                if (nextJumpTimer <= 0) { spawnJumpingFish(preset); nextJumpTimer = (state.waveMode === 'calm' ? 1.8 : state.waveMode === 'stormy' ? 0.95 : 1.3) * (0.65 + Math.random() * 0.55); }
+                if (nextJumpTimer <= 0) {
+                    nextJumpTimer = (state.waveMode === 'calm' ? 1.8 : state.waveMode === 'stormy' ? 0.95 : 1.3) * (0.65 + Math.random() * 0.55);
+                    // Lower-frequency chance to pick from all 12 valuable or poisonous fish instead of an ordinary fish.
+                    const roll = Math.random();
+                    if (state.gameStarted && !state.roundEnded && roll < 0.055 && jumpingFish.length < 6) {
+                        spawnJumpingFish(preset, pickRandomValuableFish(), 'value');
+                    } else if (state.gameStarted && !state.roundEnded && roll < 0.11 && jumpingFish.length < 6) {
+                        spawnJumpingFish(preset, pickRandomPoisonFish(), 'poison');
+                    } else {
+                        spawnJumpingFish(preset);
+                    }
+                }
+                if (state.gameStarted && !state.roundEnded) {
+                    nextValueFishTimer -= dt;
+                    if (nextValueFishTimer <= 0) {
+                        nextValueFishTimer = 15 + Math.random() * 12;
+                        if (jumpingFish.length < 6 && Math.random() < 0.65) {
+                            spawnJumpingFish(preset, pickRandomValuableFish(), 'value');
+                        }
+                    }
+                    nextPoisonFishTimer -= dt;
+                    if (nextPoisonFishTimer <= 0) {
+                        nextPoisonFishTimer = 17 + Math.random() * 13;
+                        if (jumpingFish.length < 6 && Math.random() < 0.65) {
+                            spawnJumpingFish(preset, pickRandomPoisonFish(), 'poison');
+                        }
+                    }
+                }
                 const w = state.width, h = state.height, seaHeight = h - horizonY;
                 for (let i = jumpingFish.length - 1; i >= 0; i--) {
                     const jf = jumpingFish[i]; jf.t += dt / jf.duration; jf.tailPhase += dt * 18;
@@ -2744,16 +3114,18 @@
                     const progress = jf.t, z = lerp(jf.startZ, jf.endZ, Math.pow(progress, 1.15)), xNorm = lerp(jf.startXNorm, jf.endXNorm, progress);
                     const surfaceY = horizonY + z * (seaHeight + 65) - getWaveElevation(xNorm, z, state.time, preset), surfaceX = xNorm * (w + 80) - 40;
                     const arcSin = Math.sin(progress * Math.PI), y = surfaceY - arcSin * jf.arcHeight * (0.65 + z * 0.75);
-                    const rawScale = (0.45 + Math.pow(z, 1.5) * 1.85) * (1 + arcSin * 0.16);
-                    // Cap the rendered body width so even the largest jumping fish stays
-                    // comfortably smaller than the boat on both phones and desktop.
-                    const maxFishDrawWidth = clamp(w * 0.18, 64, 115);
-                    const naturalDrawWidth = jf.baseSize * jf.species.lenRatio * rawScale * 1.45;
+                    const rawScale = (0.45 + Math.pow(z, 1.5) * 1.85) * (1 + arcSin * 0.16) * (jf.specialType ? 1.24 : 1);
+                    const maxFishDrawWidth = jf.specialType ? clamp(w * 0.24, 92, 156) : clamp(w * 0.18, 64, 115);
                     const scale = Math.min(rawScale, maxFishDrawWidth / Math.max(1, jf.baseSize * jf.species.lenRatio * 1.45));
                     if (!jf.exitSplashed && progress > 0.12) { jf.exitSplashed = true; spawnSplash(surfaceX, surfaceY, 20, 36, 1.15, clamp(scale * 1.05, 0.7, 1.8)); }
                     if (!jf.entrySplashed && progress > 0.86) { jf.entrySplashed = true; spawnSplash(surfaceX, surfaceY, 26, 46, 1.25, clamp(scale * 1.1, 0.7, 1.9)); }
                     jf._screenX = surfaceX; jf._screenY = y; jf._hitRadius = Math.max(24, Math.min(maxFishDrawWidth * 0.48, jf.baseSize * jf.species.lenRatio * scale * 0.75));
-                    drawFishShape(jf, surfaceX, y, scale, 0, jf.endXNorm >= jf.startXNorm ? 0 : Math.PI, arcSin < 0.12 ? clamp(arcSin / 0.12, 0.2, 1) : 1);
+                    // Both valuable fish and poisonous fish blink noticeably when appearing.
+                    const blinkAlpha = jf.specialType
+                        ? 0.22 + 0.78 * (0.5 + 0.5 * Math.sin(state.time * (jf.specialType === 'value' ? 12 : 15)))
+                        : 1;
+                    drawFishShape(jf, surfaceX, y, scale, 0, jf.endXNorm >= jf.startXNorm ? 0 : Math.PI,
+                        (arcSin < 0.12 ? clamp(arcSin / 0.12, 0.2, 1) : 1) * blinkAlpha);
                 }
             }
 
@@ -2950,7 +3322,7 @@
                 syncStageHud();
                 refreshVesselHud();
                 if (state.roundEnded) {
-                    if (state.endReason === 'crash' || state.endReason === 'score_short') renderCaughtSidePanels();
+                    if (state.endReason === 'crash' || state.endReason === 'score_short' || state.endReason === 'poison_crash') renderCaughtSidePanels();
                     refreshRoundSummaryText();
                 }
                 if (fishDetailBackdropEl.classList.contains('show') && activeDetailSpecies) {
@@ -2975,7 +3347,6 @@
             let fishStageLoadToken = 0;
             let selectedFishGroup = 0;
             function chooseFishGroupForStage() {
-                // Pick a fresh group for every stage; avoid an immediate repeat when possible.
                 const choices = Array.from({ length: FISH_GROUP_COUNT }, (_, i) => i + 1)
                     .filter(groupNo => groupNo !== selectedFishGroup);
                 return choices[Math.floor(Math.random() * choices.length)] || 1;
@@ -2986,20 +3357,20 @@
                 const loadToken = ++fishStageLoadToken;
                 const safeStage = clamp(startStageIdx, 0, maxUnlockedStage);
                 state.gameStarted = false;
-                // Every newly started/restarted stage receives a newly selected fish group.
                 selectedFishGroup = chooseFishGroupForStage();
                 showStageResourceLoader();
                 const stageFish = await loadFishGroup(selectedFishGroup, updateStageResourceLoader);
                 if (loadToken !== fishStageLoadToken) return;
                 hideStageResourceLoader();
                 FISH_SPECIES = stageFish;
-                state.levelIndex = safeStage; state.score = 0; state.caughtCount = 0; state.vesselTier = 0;
+                state.levelIndex = safeStage; state.score = 0; state.caughtCount = 0; state.poisonCaught = 0; state.poisonCaughtFish = []; state.vesselTier = 0;
+                nextValueFishTimer = 14 + Math.random() * 10; nextPoisonFishTimer = 18 + Math.random() * 12;
                 state.caughtSpeciesMap = {};
                 state.celestialClock = 0; state.roundEnded = false; state.awaitingAnyKeyForPortButtons = false;
                 state.endReason = 'crash'; state.boatXNorm = 0.5; state.boatYNorm = BOAT_DEFAULT_Y_NORM;
                 state.draggingBoat = false; state.isBoosting = false; state.gameStarted = true; state.approachingPort = false;
                 activeNets.length = 0; activeHarpoons.length = 0; floatingPopups.length = 0; jumpingFish.length = 0;
-                inkClouds.length = 0; obstacles.length = 0; whales.length = 0; nextObstacleTimer = 2.0; nextWhaleTimer = 14 + Math.random() * 10;
+                inkClouds.length = 0; obstacles.length = 0; whales.length = 0; initJellyfishPool(); nextObstacleTimer = 2.0; nextWhaleTimer = 14 + Math.random() * 10;
                 syncDynamicStageGearAndWave();
                 initUnderwaterFish();
                 if (state.levelIndex === 3) {
@@ -3008,9 +3379,10 @@
                     }
                 }
                 dayDisplayEl.textContent = t().dayFormat(1, state.daysPerRound);
-                syncScoreHud(); fishCountDisplayEl.textContent = t().caughtFormat(0);
+                syncScoreHud(); fishCountDisplayEl.textContent = t().caughtFormat(0); syncPoisonCountHud();
                 refreshVesselHud();
                 roundOverlayEl.classList.remove('show', 'port-mode', 'port-fade-in', 'buttons-revealed');
+                if (poisonFishDetailsEl) poisonFishDetailsEl.hidden = true;
                 coverScreenEl.classList.add('hidden'); syncBodyPhaseClass();
                 playBGM('waves');
             }
@@ -3028,7 +3400,6 @@
                         refreshVesselHud();
                     }
                     state.levelIndex = Math.min(LEVELS.length - 1, state.levelIndex + 1);
-                    // Load the next stage's fish group before creating any fish instances.
                     const loadToken = ++fishStageLoadToken;
                     state.gameStarted = false;
                     selectedFishGroup = chooseFishGroupForStage();
@@ -3039,10 +3410,11 @@
                     FISH_SPECIES = stageFish;
                     initUnderwaterFish();
                     state.celestialClock = 0; state.roundEnded = false; state.awaitingAnyKeyForPortButtons = false;
+                    nextValueFishTimer = 14 + Math.random() * 10; nextPoisonFishTimer = 18 + Math.random() * 12;
                     state.endReason = 'crash'; state.boatYNorm = BOAT_DEFAULT_Y_NORM; state.draggingBoat = false;
                     state.isBoosting = false; state.approachingPort = false;
                     activeNets.length = 0; activeHarpoons.length = 0; floatingPopups.length = 0;
-                    obstacles.length = 0; whales.length = 0; nextWhaleTimer = 14 + Math.random() * 10; jumpingFish.length = 0; nextObstacleTimer = 1.8;
+                    obstacles.length = 0; whales.length = 0; initJellyfishPool(); nextWhaleTimer = 14 + Math.random() * 10; jumpingFish.length = 0; nextObstacleTimer = 1.8;
                     syncDynamicStageGearAndWave();
                     state.gameStarted = true;
                     if (state.levelIndex === 3) {
@@ -3050,7 +3422,7 @@
                             if (i % 2 === 0) underwaterFish[i].species = pickRandomFishSpecies(false);
                         }
                     }
-                    syncScoreHud();
+                    syncScoreHud(); syncPoisonCountHud();
                     dayDisplayEl.textContent = t().dayFormat(1, state.daysPerRound);
                     roundOverlayEl.classList.remove('show', 'port-mode', 'port-fade-in', 'buttons-revealed');
                     syncBodyPhaseClass();
@@ -3097,8 +3469,6 @@
             }
 
             function spawnInkCloud(x, y) {
-                // A more visible squid/cuttlefish ink burst: a dense central plume
-                // with expanding dark droplets, rather than tiny faint specks.
                 for (let i = 0; i < 24; i++) {
                     const ang = Math.random() * Math.PI * 2;
                     const spd = 18 + Math.random() * 78;
@@ -3130,6 +3500,65 @@
                 playNetSound();
                 const loc = t();
                 const sp = fish.species;
+                if (fish.specialType === 'value') {
+                    state.score += 50; state.caughtCount += 1;
+                    syncScoreHud(); fishCountDisplayEl.textContent = loc.caughtFormat(state.caughtCount);
+                    const cx = fish._screenX, cy = fish._screenY;
+                    spawnSplash(cx, cy, 24, 48, 1.25, 1.25);
+                    floatingPopups.push({ x: cx, y: cy - 22, vy: -62, scoreText: '+50 ⭐', isPenalty: false, isBig: true, life: 0, maxLife: 1.5 });
+                    return;
+                }
+                if (fish.specialType === 'poison') {
+                    state.poisonCaught = (state.poisonCaught || 0) + 1;
+                    state.caughtCount += 1;
+                    const number = String(sp?.id || '').match(/(\d+)$/)?.[1] || '1';
+                    const zh = state.uiLang === 'zh';
+                    const poisonRecord = {
+                        species: sp,
+                        info: {
+                            name: zh ? `有毒鱼 #${number}` : `Poisonous Fish #${number}`,
+                            toxicity: zh ? '含有海洋生物毒素（正在读取资料…）' : 'Contains marine biotoxin (loading info…)',
+                            detail: zh
+                                ? '请勿食用或徒手触碰。不同有毒鱼类的毒素成分、致毒途径与中毒症状各异，误食或刺伤后应立即就医。'
+                                : 'Do not eat or handle with bare hands. Toxins and symptoms vary by species; seek medical care immediately.'
+                        }
+                    };
+                    state.poisonCaughtFish.push(poisonRecord);
+                    syncPoisonCountHud();
+                    fishCountDisplayEl.textContent = loc.caughtFormat(state.caughtCount);
+                    const cx = fish._screenX, cy = fish._screenY;
+                    spawnSplash(cx, cy, 22, 44, 1.15, 1.15);
+                    const poisonWarning = zh ? `⚠ 有毒鱼 ${state.poisonCaught}/2` : `⚠ Poison ${state.poisonCaught}/2`;
+                    floatingPopups.push({ x: cx, y: cy - 22, vy: -58, scoreText: poisonWarning, isPenalty: true, isBig: false, life: 0, maxLife: 1.8 });
+
+                    loadPoisonFishInfo(sp).then(info => {
+                        poisonRecord.info = info;
+                        if (state.endReason === 'poison_crash') {
+                            renderPoisonFishDetails();
+                        }
+                    });
+
+                    if (state.poisonCaught >= 2 && !state.roundEnded) {
+                        state.roundEnded = true;
+                        state.awaitingAnyKeyForPortButtons = false;
+                        state.draggingBoat = false;
+                        state.isBoosting = false;
+                        state.endReason = 'poison_crash';
+                        syncBodyPhaseClass();
+                        setPortBackgroundForStage(state.levelIndex, false);
+                        playBGM('port');
+                        refreshRoundSummaryText();
+                        roundOverlayEl.classList.remove('port-fade-in');
+                        roundOverlayEl.classList.add('show', 'port-mode', 'buttons-revealed');
+                        requestAnimationFrame(() => requestAnimationFrame(() => roundOverlayEl.classList.add('port-fade-in')));
+                        renderCaughtSidePanels();
+                        loadPoisonFishInfo(sp).then(info => {
+                            poisonRecord.info = info;
+                            renderPoisonFishDetails();
+                        });
+                    }
+                    return;
+                }
                 const jumpPts = sp.jumpScore || Math.max(NET_CFG.minJumpScore || 5, (sp.bonusPoints || 1) * (NET_CFG.jumpBonusMult || 2));
                 const basePts = sp.bonusPoints || 1;
                 const normalPts = isBig ? jumpPts : basePts;
@@ -3261,19 +3690,18 @@
             }
 
             function updateAndDrawNetsAndPopups(dt) {
-                for (let i = inkClouds.length - 1; i >= 0; i--) {
-                    const ink = inkClouds[i]; ink.life += dt;
-                    if (ink.life >= ink.maxLife) { inkClouds.splice(i, 1); continue; }
-                    const p = ink.life / ink.maxLife; ink.x += ink.vx * dt * (1 - p * 0.6); ink.y += ink.vy * dt * (1 - p * 0.6);
-                    ctx.save();
-                    ctx.globalAlpha = (1 - p) * 0.82;
+                if (inkClouds.length > 0) {
                     ctx.fillStyle = 'rgba(12, 9, 24, 0.94)';
-                    ctx.shadowColor = 'rgba(18, 10, 35, 0.55)';
-                    ctx.shadowBlur = 5;
-                    ctx.beginPath();
-                    ctx.arc(ink.x, ink.y, ink.r * 0.5 * (0.85 + p * 1.15), 0, Math.PI * 2);
-                    ctx.fill();
-                    ctx.restore();
+                    for (let i = inkClouds.length - 1; i >= 0; i--) {
+                        const ink = inkClouds[i]; ink.life += dt;
+                        if (ink.life >= ink.maxLife) { inkClouds.splice(i, 1); continue; }
+                        const p = ink.life / ink.maxLife; ink.x += ink.vx * dt * (1 - p * 0.6); ink.y += ink.vy * dt * (1 - p * 0.6);
+                        ctx.globalAlpha = clamp((1 - p) * 0.82, 0, 1);
+                        ctx.beginPath();
+                        ctx.arc(ink.x, ink.y, ink.r * 0.5 * (0.85 + p * 1.15), 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+                    ctx.globalAlpha = 1;
                 }
                 for (let i = activeHarpoons.length - 1; i >= 0; i--) {
                     const hp = activeHarpoons[i]; hp.life += dt;
@@ -3352,6 +3780,7 @@
             function updateBoatPosFromPointer(clientX, clientY) { state.boatXNorm = clamp(clientX / Math.max(1, state.width), 0.16, 0.84); state.boatYNorm = clamp(clientY / Math.max(1, state.height), BOAT_MIN_Y_NORM, BOAT_MAX_Y_NORM); }
 
             function canCurrentGearCatchFish(fish) {
+                if (fish?.specialType) return true;
                 if (state.activeGear === 'harpoon') {
                     return fish?.species?.sizeTier === 'large';
                 }
@@ -3582,9 +4011,11 @@
                     const crestPoints = [];
 
                     ctx.beginPath();
+                    const invSeg = 1 / segments;
+                    const spanW = w + 80;
                     for (let s = 0; s <= segments; s++) {
-                        const xNorm = s / segments;
-                        const x = xNorm * (w + 80) - 40;
+                        const xNorm = s * invSeg;
+                        const x = xNorm * spanW - 40;
                         const elev = getWaveElevation(xNorm, z, state.time, preset);
                         const y = baseY - elev;
                         if (s === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
@@ -3635,197 +4066,159 @@
                 if (curVessel.imgReady && curVessel.img) {
                     ctx.drawImage(curVessel.img, -(curVessel.drawWidth || 100) * 0.5, -(curVessel.drawHeight || 150) * 0.55 - pitch * 6, curVessel.drawWidth || 100, curVessel.drawHeight || 150);
                 } else {
-                    ctx.fillStyle = theme.boatMid; ctx.beginPath(); ctx.ellipse(0, 12, 72, 24, 0, 0, Math.PI * 2); ctx.fill();
-                    ctx.fillStyle = theme.silhouette; ctx.beginPath(); ctx.arc(0, -34 - Math.sin(rowPhase) * 6, 12, 0, Math.PI * 2); ctx.fill();
+                    ctx.fillStyle = theme.boatDark; ctx.beginPath(); ctx.moveTo(-24, -44); ctx.quadraticCurveTo(36, 0, -24, 44); ctx.quadraticCurveTo(-10, 0, -24, -44); ctx.fill();
                 }
+ //               const oarSwing = Math.sin(rowPhase) * 0.42;
+ //               for (let side of [-1, 1]) {
+ //                   ctx.save(); ctx.translate(side * 24, 2); ctx.rotate(side * (0.35 + oarSwing * side));
+//                    ctx.strokeStyle = theme.boatRim; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(side * 34, 6); ctx.stroke();
+//                    ctx.fillStyle = theme.boatLight; ctx.beginPath(); ctx.ellipse(side * 37, 7, 7, 3.2, side * 0.2, 0, Math.PI * 2); ctx.fill();
+//                    ctx.restore();
+//                }
                 ctx.restore();
             }
 
-            function drawParticles(theme, dt) {
+            function updateAndDrawSplashes(theme, dt) {
+                if (splashes.length === 0) return;
                 ctx.fillStyle = theme.foamColor;
                 for (let i = splashes.length - 1; i >= 0; i--) {
-                    const p = splashes[i]; p.life += dt;
-                    if (p.life >= p.maxLife) { splashes.splice(i, 1); continue; }
-                    p.vy += 680 * dt; p.x += p.vx * dt; p.y += p.vy * dt;
-                    ctx.globalAlpha = (1 - p.life / p.maxLife) * 0.9;
-                    ctx.beginPath(); ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2); ctx.fill();
+                    const p = splashes[i]; p.life += dt; if (p.life >= p.maxLife) { splashes.splice(i, 1); continue; }
+                    p.vy += 420 * p.vz * dt; p.x += p.vx * dt; p.y += p.vy * dt;
+                    const ratio = 1 - p.life / p.maxLife;
+                    ctx.globalAlpha = clamp(ratio * 0.85, 0, 1);
+                    ctx.beginPath(); ctx.ellipse(p.x, p.y, p.size * (1 + Math.abs(p.vy) * 0.0018), p.size * 0.75, Math.atan2(p.vy, p.vx), 0, Math.PI * 2); ctx.fill();
                 }
                 ctx.globalAlpha = 1;
-                for (let drop of lensDrops) {
-                    if (drop.alpha <= 0.01) continue;
-                    drop.y += drop.vy * dt; drop.alpha -= 0.06 * dt;
-                    ctx.fillStyle = `rgba(255,255,255,${drop.alpha * 0.35})`;
-                    ctx.beginPath(); ctx.arc(drop.x * state.width, drop.y * state.height, drop.r, 0, Math.PI * 2); ctx.fill();
+            }
+            function updateAndDrawLensDrops(theme, dt) {
+                ctx.fillStyle = theme.foamColor;
+                const decay = Math.pow(0.28, dt);
+                for (let d of lensDrops) {
+                    if (d.alpha <= 0.01) continue;
+                    d.y += d.vy * dt; d.alpha *= decay;
+                    const px = d.x * state.width, py = d.y * state.height;
+                    ctx.globalAlpha = clamp(d.alpha, 0, 1);
+                    ctx.beginPath(); ctx.arc(px, py, d.r, 0, Math.PI * 2); ctx.fill();
                 }
+                ctx.globalAlpha = 1;
             }
 
-            let lastTime = performance.now(), prevLift = 1, prevSwellSign = 1;
-            const heldKeys = {};
+            function handleCanvasPointerDown(e) {
+                if (!state.gameStarted || state.roundEnded) return;
+                if (helpModalEl.classList.contains('show')) helpModalEl.classList.remove('show');
+                if (e.button !== undefined && e.button !== 0 && e.pointerType === 'mouse') return;
+                if (tryCatchFishAt(e.clientX, e.clientY)) return;
+                // 只有按在船上才允许拖动；点空白水面不做任何事
+                if (!isPointerOnBoat(e.clientX, e.clientY)) return;
+                state.draggingBoat = true;
+                updateBoatPosFromPointer(e.clientX, e.clientY);
+                try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
+            }
+            function handleCanvasPointerMove(e) {
+                if (!state.draggingBoat || !state.gameStarted || state.roundEnded) return;
+                updateBoatPosFromPointer(e.clientX, e.clientY);
+            }
+            function handleCanvasPointerUp(e) {
+                if (!state.draggingBoat) return;
+                state.draggingBoat = false;
+                try {
+                    if (e && e.pointerId !== undefined && canvas.hasPointerCapture(e.pointerId)) {
+                        canvas.releasePointerCapture(e.pointerId);
+                    }
+                } catch (_) {}
+            }
+            canvas.addEventListener('pointerdown', handleCanvasPointerDown);
+            canvas.addEventListener('pointermove', handleCanvasPointerMove);
+            canvas.addEventListener('pointerup', handleCanvasPointerUp);
+            canvas.addEventListener('pointercancel', handleCanvasPointerUp);
 
+            const pressedKeys = new Set();
+            window.addEventListener('keydown', (e) => {
+                if (state.awaitingAnyKeyForPortButtons) { revealPortButtons(); return; }
+                const k = e.key.toLowerCase();
+                if (['arrowup','arrowdown','arrowleft','arrowright','w','a','s','d',' '].includes(k)) {
+                    if (state.gameStarted && !state.roundEnded) e.preventDefault();
+                    pressedKeys.add(k);
+                }
+                if (k === ' ' && state.gameStarted && !state.roundEnded) state.isBoosting = true;
+            });
+            window.addEventListener('keyup', (e) => { const k = e.key.toLowerCase(); pressedKeys.delete(k); if (k === ' ') state.isBoosting = false; });
+
+            const speedSlider = document.getElementById('speedSlider'), speedValueLabel = document.getElementById('speedValueLabel'), boostBtn = document.getElementById('boostBtn');
+            speedSlider.addEventListener('input', () => { state.baseRowSpeed = parseFloat(speedSlider.value); speedValueLabel.textContent = `${state.baseRowSpeed.toFixed(1)}x`; });
+            function setBoost(active) { state.isBoosting = active; boostBtn.classList.toggle('boosting', active); if (active) state.boatForwardImpulse = Math.max(state.boatForwardImpulse, 0.45); }
+            boostBtn.addEventListener('pointerdown', (e) => { e.stopPropagation(); setBoost(true); });
+            window.addEventListener('pointerup', () => setBoost(false));
+            boostBtn.addEventListener('click', (e) => e.stopPropagation());
+
+            document.querySelectorAll('.mood-btn').forEach(btn => btn.addEventListener('click', (e) => {
+                e.stopPropagation(); state.mood = btn.dataset.mood;
+                document.querySelectorAll('.mood-btn').forEach(b => b.classList.toggle('active', b === btn));
+            }));
+            waveBtns.forEach(btn => btn.addEventListener('click', (e) => {
+                e.stopPropagation(); state.waveMode = btn.dataset.wave;
+                waveBtns.forEach(b => b.classList.toggle('active', b === btn));
+                syncStageHud();
+            }));
+
+            let lastTime = performance.now(), lastHudSecond = -1;
             function animate(now) {
-                const dt = Math.min((now - lastTime) / 1000, 0.05); lastTime = now;
+                const rawDt = (now - lastTime) / 1000; lastTime = now; const dt = Math.min(rawDt, 0.05);
                 if (state.gameStarted && !state.roundEnded) {
-                    state.time += dt; state.celestialClock += dt;
-                    const kmx = (heldKeys['ArrowRight'] || heldKeys['KeyD'] ? 1 : 0) - (heldKeys['ArrowLeft'] || heldKeys['KeyA'] ? 1 : 0);
-                    const kmy = (heldKeys['ArrowDown'] || heldKeys['KeyS'] ? 1 : 0) - (heldKeys['ArrowUp'] || heldKeys['KeyW'] ? 1 : 0);
-                    if (kmx !== 0) state.boatXNorm = clamp(state.boatXNorm + kmx * dt * 0.55, 0.16, 0.84);
-                    if (kmy !== 0) state.boatYNorm = clamp(state.boatYNorm + kmy * dt * 0.45, BOAT_MIN_Y_NORM, BOAT_MAX_Y_NORM);
+                    const keyMoveSpeed = 0.52;
+                    let movedByKey = false;
+                    if (pressedKeys.has('arrowleft') || pressedKeys.has('a')) { state.boatXNorm = clamp(state.boatXNorm - keyMoveSpeed * dt, 0.16, 0.84); movedByKey = true; }
+                    if (pressedKeys.has('arrowright') || pressedKeys.has('d')) { state.boatXNorm = clamp(state.boatXNorm + keyMoveSpeed * dt, 0.16, 0.84); movedByKey = true; }
+                    if (pressedKeys.has('arrowup') || pressedKeys.has('w')) { state.boatYNorm = clamp(state.boatYNorm - keyMoveSpeed * dt, BOAT_MIN_Y_NORM, BOAT_MAX_Y_NORM); movedByKey = true; }
+                    if (pressedKeys.has('arrowdown') || pressedKeys.has('s')) { state.boatYNorm = clamp(state.boatYNorm + keyMoveSpeed * dt, BOAT_MIN_Y_NORM, BOAT_MAX_Y_NORM); movedByKey = true; }
+                    if (movedByKey) state.boatForwardImpulse = Math.max(state.boatForwardImpulse, 0.25);
 
+                    syncDynamicStageGearAndWave();
+                    state.celestialClock += dt * (state.isBoosting ? 1.45 : 1.0);
                     const totalRoundSeconds = state.daysPerRound * DAY_CYCLE_SECONDS;
-                    const remainingSeconds = totalRoundSeconds - state.celestialClock;
-                    state.approachingPort = remainingSeconds > 0 && remainingSeconds <= 3.5;
-
-                    const completedDays = Math.floor(state.celestialClock / DAY_CYCLE_SECONDS);
-                    if (completedDays >= state.daysPerRound) {
-                        state.celestialClock = state.daysPerRound * DAY_CYCLE_SECONDS;
-                        state.approachingPort = false;
-                        dayDisplayEl.textContent = t().dayFormat(state.daysPerRound, state.daysPerRound);
-                        triggerStageClearWithPort();
-                    } else {
-                        syncDynamicStageGearAndWave();
-                        dayDisplayEl.textContent = t().dayFormat(completedDays + 1, state.daysPerRound);
+                    const completedDays = Math.min(state.daysPerRound, Math.floor(state.celestialClock / DAY_CYCLE_SECONDS) + 1);
+                    const secInt = Math.floor(state.celestialClock);
+                    if (secInt !== lastHudSecond) {
+                        lastHudSecond = secInt;
+                        dayDisplayEl.textContent = t().dayFormat(completedDays, state.daysPerRound);
                     }
-                } else if (!state.gameStarted) state.time += dt * 0.65;
-
-                const preset = WAVE_PRESETS[state.waveMode] || WAVE_PRESETS.calm, horizonY = state.height * 0.34;
-                const celestial = computeCelestial(horizonY), theme = getBlendedTheme(celestial);
-                const vesselMult = VESSEL_TIERS[state.vesselTier]?.speedMult || 1.0;
-                state.currentRowSpeed = lerp(state.currentRowSpeed, state.baseRowSpeed * vesselMult * (state.isBoosting ? 1.75 : 1.0), dt * 5);
-                state.rowPhase += dt * 3.1 * state.currentRowSpeed;
-
-                const lift = Math.cos(state.rowPhase), { boatX, boatY, boatScale, boatZ } = getBoatScreenPos();
-                if (prevLift >= 0 && lift < 0) {
-                    state.boatForwardImpulse = 1.0;
-                    spawnSplash(boatX - 68 * boatScale, boatY + 12 * boatScale, 11, 20, 0.82, boatScale * 0.92);
-                    spawnSplash(boatX + 68 * boatScale, boatY + 12 * boatScale, 11, 20, 0.82, boatScale * 0.92);
+                    state.approachingPort = (totalRoundSeconds - state.celestialClock) <= 4.5 && completedDays >= state.daysPerRound;
+                    if (state.celestialClock >= totalRoundSeconds) { triggerStageClearWithPort(); }
                 }
-                prevLift = lift; state.boatForwardImpulse = Math.max(0, state.boatForwardImpulse - dt * 1.9);
 
-                const swellAtBoat = getWaveElevation(state.boatXNorm, boatZ, state.time, preset);
-                const waveSlope = (getWaveElevation(state.boatXNorm, boatZ + 0.05, state.time, preset) - swellAtBoat) * 0.035;
-                if (prevSwellSign < 0 && Math.sign(swellAtBoat) >= 0 && preset.amp >= 0.8) {
-                    if (Math.random() < (preset.boatSplashChance ?? 0.45)) {
-                        spawnSplash(boatX, boatY + 38 * boatScale, 12, 42, 0.92, Math.min(boatScale, 1.1));
-                    }
-                    if (Math.random() < 0.25) triggerLensSplash();
-                }
-                prevSwellSign = Math.sign(swellAtBoat);
+                const preset = WAVE_PRESETS[state.waveMode], targetSpeed = state.baseRowSpeed * (state.isBoosting ? 1.55 : 1.0);
+                state.currentRowSpeed = lerp(state.currentRowSpeed, targetSpeed, 1 - Math.exp(-6 * dt));
+                state.boatForwardImpulse = Math.max(0, state.boatForwardImpulse - dt * 1.6);
+                state.rowPhase += dt * 5.2 * state.currentRowSpeed; state.time += dt * (0.72 + 0.28 * state.currentRowSpeed);
 
-                ctx.save();
+                const horizonY = state.height * 0.34, celestial = computeCelestial(horizonY), theme = getBlendedTheme(celestial);
                 drawSky(theme, horizonY, celestial);
-                ctx.save(); ctx.beginPath(); ctx.rect(0, horizonY, state.width, state.height - horizonY); ctx.clip();
                 drawOcean(theme, preset, horizonY, celestial);
+                updateAndDrawJellyfish(horizonY, dt);
                 updateAndDrawUnderwaterFish(theme, preset, horizonY, dt);
-                if (state.gameStarted) updateAndDrawObstacles(preset, horizonY, dt);
-                ctx.restore();
-
-                if (state.gameStarted && !state.roundEnded) updateAndDrawWhales(preset, horizonY, dt);
+                updateAndDrawWhales(preset, horizonY, dt);
+                updateAndDrawObstacles(preset, horizonY, dt);
                 updateAndDrawJumpingFish(theme, preset, horizonY, dt);
 
-                drawBoatAndRower(theme, boatX, boatY, boatScale, clamp(waveSlope - state.boatForwardImpulse * 0.22, -0.55, 0.55), Math.sin(state.time * 2.3) * 0.065 * preset.amp + (state.draggingBoat ? 0.05 : 0), state.rowPhase);
+                const { boatX, boatY, boatScale } = getBoatScreenPos(), curVessel = VESSEL_TIERS[state.vesselTier] || VESSEL_TIERS[0];
+                const pitch = Math.sin(state.time * 2.1) * 0.08 * preset.amp + state.boatForwardImpulse * 0.14, roll = Math.cos(state.time * 1.7) * 0.09 * preset.amp;
+                drawBoatAndRower(theme, boatX, boatY, boatScale, pitch, roll, state.rowPhase);
                 drawDockSignInFrontOfBoat(boatX, boatY, boatScale);
-                drawParticles(theme, dt);
-                updateAndDrawNetsAndPopups(dt);
-                ctx.restore();
+
+                if (Math.random() < preset.boatSplashChance * (0.5 + 0.5 * state.currentRowSpeed) * dt * 14) {
+                    const side = Math.random() < 0.5 ? -1 : 1, oarX = boatX + side * 26 * boatScale, oarY = boatY + (6 + Math.sin(state.rowPhase) * 8) * boatScale;
+                    spawnSplash(oarX, oarY, state.isBoosting ? 3 : 2, 10, 0.72, (state.isBoosting ? 0.85 : 0.62) * boatScale);
+                    if (state.waveMode === 'stormy' && Math.random() < 0.04) triggerLensSplash();
+                }
+
+                updateAndDrawSplashes(theme, dt); updateAndDrawNetsAndPopups(dt); updateAndDrawLensDrops(theme, dt);
                 requestAnimationFrame(animate);
             }
 
-            const moodBtns = document.querySelectorAll('.mood-btn'), MOOD_PHASE = { daylight: 0.18, sunset: 0.42, moonlight: 0.72 };
-            moodBtns.forEach(btn => {
-                btn.addEventListener('click', (e) => {
-                    e.stopPropagation(); state.mood = btn.dataset.mood;
-                    moodBtns.forEach(b => b.classList.remove('active')); btn.classList.add('active');
-                    if (!state.roundEnded) state.celestialClock = (Math.min(state.daysPerRound - 1, Math.floor(state.celestialClock / DAY_CYCLE_SECONDS)) + (MOOD_PHASE[state.mood] ?? 0.42)) * DAY_CYCLE_SECONDS;
-                });
-            });
-
-            waveBtns.forEach(btn => {
-                btn.addEventListener('click', (e) => {
-                    e.stopPropagation(); state.waveMode = btn.dataset.wave;
-                    waveBtns.forEach(b => b.classList.remove('active')); btn.classList.add('active');
-                    syncStageHud();
-                });
-            });
-
-            const speedSlider = document.getElementById('speedSlider'), speedValueLabel = document.getElementById('speedValueLabel');
-            speedSlider.addEventListener('input', (e) => {
-                state.baseRowSpeed = parseFloat(e.target.value);
-                speedValueLabel.textContent = `${state.baseRowSpeed.toFixed(1)}x`;
-            });
-
-            const boostBtn = document.getElementById('boostBtn');
-            const setBoost = (active) => { state.isBoosting = active; boostBtn.classList.toggle('boosting', active); };
-            boostBtn.addEventListener('pointerdown', (e) => { e.stopPropagation(); setBoost(true); });
-            boostBtn.addEventListener('pointerup', (e) => { e.stopPropagation(); setBoost(false); });
-            boostBtn.addEventListener('pointerleave', () => setBoost(false));
-
-            window.addEventListener('pointerup', () => { setBoost(false); state.draggingBoat = false; });
-            window.addEventListener('pointermove', (e) => {
-                if (!state.draggingBoat || !state.gameStarted || state.roundEnded) return;
-                updateBoatPosFromPointer(e.clientX, e.clientY);
-            });
-
-            let lastPointerDownTime = 0;
-            canvas.addEventListener('dblclick', (e) => {
-                e.preventDefault();
-            });
-
-            canvas.addEventListener('pointerdown', (e) => {
-                const now = performance.now();
-                if (now - lastPointerDownTime < 300 && e.pointerType === 'touch') {
-                    e.preventDefault();
-                }
-                lastPointerDownTime = now;
-
-                if (!state.gameStarted || state.roundEnded) return;
-                if (isPointerOnBoat(e.clientX, e.clientY)) {
-                    state.draggingBoat = true;
-                    updateBoatPosFromPointer(e.clientX, e.clientY);
-                    return;
-                }
-                if (!tryCatchFishAt(e.clientX, e.clientY)) {
-                    if (e.pointerType === 'touch') enterFullscreenSafe();
-                }
-            });
-
-            window.addEventListener('keydown', (e) => {
-                if (fishDetailBackdropEl.classList.contains('show')) {
-                    if (e.code === 'Escape') {
-                        e.preventDefault();
-                        fishDetailBackdropEl.classList.remove('show');
-                        activeDetailSpecies = null;
-                    }
-                    return;
-                }
-                if (state.awaitingAnyKeyForPortButtons) { e.preventDefault(); revealPortButtons(); return; }
-                heldKeys[e.code] = true;
-                if (e.code === 'KeyR' && state.gameStarted && !state.roundEnded) { e.preventDefault(); startGameAtStage(state.levelIndex); }
-                else if (e.code === 'Escape' && state.gameStarted && !state.roundEnded) { e.preventDefault(); returnToCover(); }
-            });
-            window.addEventListener('keyup', (e) => { heldKeys[e.code] = false; });
-
             setUILanguage(state.uiLang);
-            // Preload the currently selected cover artwork too; if missing, warm the shared fallback.
-            const selectedCoverSrc = coverBgImgEl.currentSrc || coverBgImgEl.src;
-            trackStartupImage(new Image(), selectedCoverSrc, null, () => {
-                trackStartupImage(new Image(), 'assets/cover_no_button.png');
-            });
             playBGM('cover');
             finishStartupLoading();
         })();
     </script>
-
-<script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("/ch/service-worker.js", {
-      scope: "/ch/"
-    }).catch(error => {
-      console.error("Service Worker 注册失败：", error);
-    });
-  });
-}
-</script>
-
 </body>
 </html>
