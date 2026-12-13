@@ -1,0 +1,18 @@
+name_cn: 野生锦绣龙虾（澳洲花龙）
+name_en: Ornate Spiny Lobster (Panulirus ornatus)
+Protected_cn: 是（中国国家二级保护野生动物，仅限野外种群）
+Protected_en: Yes (China Class II Protected Wildlife for Wild Populations)
+Conservation_Status_cn: IUCN 无危 (LC) · 印太珊瑚礁高价值大型甲壳类
+Conservation_Status_en: IUCN Least Concern (LC) · High-Value Indo-Pacific Reef Crustacean
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 野生锦绣龙虾（学名：Panulirus ornatus），俗称“花龙”或“七彩龙虾”，是龙虾科中体型最硕大、色彩最为绚丽的物种之一。因难以实现低成本全周期大型化养殖，大规格野生鲜活个体在高端宴席市场单只售价常达数千元人民币。
+description_en: The Ornate Spiny Lobster (Panulirus ornatus) is one of the largest and most brilliantly patterned spiny lobsters. Because full-cycle commercial grow-out to trophy sizes remains challenging, large wild-caught live specimens command premium prices in fine dining markets.
+Consumption_Note_cn: 肉质紧实鲜甜，适合刺身、清蒸或焗烤。在中国境内，野生锦绣龙虾属于国家二级重点保护野生动物，严禁非法捕捞与交易；合法餐饮消费仅限持证进口来源或合规人工繁育/暂养个体。
+Consumption_Note_en: Celebrated for sweet, firm flesh ideal for sashimi or steaming. Within China, wild populations are Class II protected and strictly off-limits to illegal harvest; legal consumption relies on licensed imports or certified aquaculture stocks.
+Habitat_Behavior_cn: 广泛分布于印度-西太平洋热带及亚热带海域（包括澳洲北部、东南亚及南海），栖息于水深 1 至 50 米的珊瑚礁洞穴、岩礁缝隙及浑浊河口附近。夜间出洞觅食双壳贝类、海胆与小型甲壳类，具有季节性长距离集群迁徙习性。
+Habitat_Behavior_en: Distributed across tropical Indo-West Pacific reefs and turbid coastal waters (northern Australia, Southeast Asia, South China Sea) at depths of 1 to 50 meters. Nocturnally foraging on bivalves, urchins, and crustaceans, it undertakes seasonal mass migrations.
+Physical_Characteristics_cn: 成年体长通常为 30 至 50 厘米，大型个体体重可达 3 至 5 公斤。没有大螯，但拥有一对粗壮且布满棘刺的长触角；头胸甲呈蓝绿色并点缀橙黄与黑色斑纹，腹部各节带有醒目的深色横带与白斑，步足呈黑白相间条纹。
+Physical_Characteristics_en: Adults typically measure 30 to 50 centimeters long, with trophy individuals weighing 3 to 5 kilograms. Lacking large claws, it sports thick spiny antennae, a blue-green carapace patterned with orange and black markings, banded abdominal segments, and striking black-and-white striped legs.
+Conservation_Awareness_cn: 野生大规格种虾对珊瑚礁种群繁衍至关重要。抵制非法采捕的本地野生个体、支持合法进口配额及苗种人工繁育技术研发，能够有效缓解野生珊瑚礁龙虾的捕捞压力。
+Conservation_Awareness_en: Large wild broodstock are vital for reef recruitment. Rejecting illegally poached local wild lobsters and supporting regulated import quotas and hatchery propagation help relieve fishing pressure on coral reef ecosystems.

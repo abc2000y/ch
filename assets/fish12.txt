@@ -1,0 +1,18 @@
+name_cn: 野生大黄鱼
+name_en: Wild Large Yellow Croaker (Larimichthys crocea)
+Protected_cn: 是（中国多地列为水产种质资源重点保护物种，实行严格禁渔期与网具管制）
+Protected_en: Yes (Protected under National Aquatic Germplasm Conservation & Strict Fishing Moratoriums in China)
+Conservation_Status_cn: IUCN 极危 (CR) · 东海传统“四大海产”之首与天价稀有海鱼
+Conservation_Status_en: IUCN Critically Endangered (CR) · Premier Traditional East China Sea Fish of Extreme Value
+Edible_cn: 谨慎食用（野生种群极度濒危严禁非法捕捞；市场合法供应主要为深海网箱生态养殖品）
+Edible_en: Caution (Wild Stocks Critically Endangered; Legal Supply Relies on Deep-Sea Eco-Aquaculture)
+description_cn: 野生大黄鱼（学名：Larimichthys crocea）位居中国传统“四大海产”（大黄鱼、小黄鱼、带鱼、乌贼）之首，因全身金黄璀璨、肉质呈蒜瓣状且鲜美无比而享誉千年。20 世纪 70 至 80 年代因过度捕捞，野生大黄鱼资源一度濒临枯竭，现已被世界自然保护联盟（IUCN）列为极危（CR）物种；如今偶然捕获的 2 公斤以上纯野生大黄鱼在拍卖与高端餐饮市场单尾售价常高达数万元人民币，其鱼鳔制成的“黄鱼胶”亦具极高滋补与收藏价值。
+description_en: The Wild Large Yellow Croaker (Larimichthys crocea) stands atop China's traditional "Four Major Marine Products," celebrated for centuries for its dazzling golden scales and delicate, garlic-clove-textured flesh. Devastated by overfishing in the 1970s and 1980s, wild populations are now listed as Critically Endangered (CR) by the IUCN; rare wild specimens exceeding 2 kilograms command tens of thousands of yuan per fish, while their dried swim bladders ("yellow croaker maw") are also highly prized.
+Consumption_Note_cn: 我国在东海、黄海、南海每年夏季实施严格的伏季休渔制度，并在舟山岱衢洋、宁德官井洋等核心产卵场设立国家级水产种质资源保护区。消费者日常品尝大黄鱼应优先选择生态深水网箱养殖产品，自觉抵制违法违规捕捞与交易野生大黄鱼幼鱼及产卵亲鱼。
+Consumption_Note_en: China enforces strict annual summer fishing moratoriums across the East, Yellow, and South China Seas alongside national aquatic germplasm reserves in key spawning grounds such as Daiquyang and Guanjingyang. Consumers should choose responsibly farmed deep-water net-cage yellow croaker and avoid illegally harvested wild juveniles or spawning adults.
+Habitat_Behavior_cn: 主要分布于西北太平洋中国黄海南部、东海及南海北部近海（最北至朝鲜半岛西南部，最南至雷州半岛以东），栖息于水深 60 米以内的泥沙质底质中下层水域。具有显著的季节性洄游习性，春夏季成群游向河口及岛礁浅水区产卵；鱼鳔发达，繁殖期能发出响亮的“咯咯”咕咕声。
+Habitat_Behavior_en: Distributed across the southern Yellow Sea, East China Sea, and northern South China Sea in mid-to-lower water layers over sandy and muddy bottoms within 60 meters depth. Exhibiting distinct seasonal migrations, schools move toward estuaries and island shallows in spring and summer to spawn, using specialized muscles against their swim bladders to produce loud croaking sounds.
+Physical_Characteristics_cn: 体长通常 30 至 50 厘米，大型野生个体可达 70 厘米以上、体重逾 3 至 4 公斤。体延长侧扁，尾柄细长，头部较大，下颌稍突出；全身鳞片呈耀眼的金黄色（尤以腹部及下颌为甚），新鲜出水时在阳光下熠熠生辉，离水后色泽会逐渐变淡。
+Physical_Characteristics_en: Typically measuring 30 to 50 centimeters long—with rare wild giants exceeding 70 centimeters and 3 to 4 kilograms—its elongated, laterally compressed body tapers to a slender caudal peduncle with a prominent head and slightly projecting lower jaw. Freshly caught fish gleam with brilliant golden-yellow scales, especially along the belly and lower jaw, which gradually fade after removal from water.
+Conservation_Awareness_cn: 野生大黄鱼的衰落是全球海洋渔业过度捕捞的典型警示案例。近年来，我国沿海持续开展野生大黄鱼原种繁育、大规模增殖放流与产卵场生态修复工程，保护河口产卵生境、遵守休渔期与网目尺寸规定，是让“东海金鳞”重现生机的唯一途径。
+Conservation_Awareness_en: The collapse of the Wild Large Yellow Croaker serves as a sobering global warning against overfishing. Ongoing hatchery conservation of wild broodstock, large-scale stock-enhancement releases, and spawning-ground restoration along China's coast—paired with strict compliance with fishing bans and mesh-size regulations—are vital to reviving this iconic golden fish.

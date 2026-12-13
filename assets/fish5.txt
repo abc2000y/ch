@@ -1,0 +1,18 @@
+name_cn: 堪察加红帝王蟹（阿拉斯加帝王蟹）
+name_en: Red King Crab (Paralithodes camtschaticus)
+Protected_cn: 否（受严格渔业配额与性别规格管制）
+Protected_en: No (Strictly Managed by Catch Quotas & Sex/Size Rules)
+Conservation_Status_cn: 未评估 (NE) · 北太平洋寒带深海高价值歪尾目甲壳类
+Conservation_Status_en: Not Evaluated (NE) · North Pacific Cold-Water Commercial Crustacean
+Edible_cn: 是
+Edible_en: Yes
+description_cn: 堪察加红帝王蟹（学名：Paralithodes camtschaticus）并非生物学意义上的真蟹，而是属于歪尾下目石蟹科的大型甲壳动物。原产于白令海及北太平洋冷水海域，因修长粗壮的蟹腿出肉率极高、口感甘甜鲜美，是全球高端海鲜市场最具代表性的高单价海产之一。
+description_en: The Red King Crab (Paralithodes camtschaticus) is not a true brachyuran crab, but a giant anomuran lithodid crustacean native to the Bering Sea and cold North Pacific waters. Celebrated for its long, meat-packed legs and sweet flavor, it stands as a cornerstone of global luxury seafood markets.
+Consumption_Note_cn: 顶级海鲜食材，大型活体单只售价可达数千元人民币。食用前需彻底蒸煮熟透；在阿拉斯加及俄罗斯远东原产地受严格捕捞配额保护，而在巴伦支海（挪威、俄罗斯北部）则因早期人工引种扩散成为生态治理对象。
+Consumption_Note_en: A luxury culinary staple fetching hundreds of dollars per live crab. Must be thoroughly cooked before consumption; while strictly quota-managed in its native Bering Sea, introduced populations in the Barents Sea are actively harvested to control ecological spread.
+Habitat_Behavior_cn: 原产于白令海、阿留申群岛、堪察加半岛及鄂霍次克海，栖息于水温 0°C 至 10°C、水深可达 300 米的泥沙底质海域。具有显著的季节性垂直迁徙习性，冬季向深海移动，春季返回浅水区蜕壳与繁殖，幼蟹常抱团形成密集的“蟹球”以防御天敌。
+Habitat_Behavior_en: Native to the Bering Sea, Aleutian Islands, Kamchatka, and Sea of Okhotsk, inhabiting silty-sand bottoms down to 300 meters at 0°C to 10°C. It migrates seasonally between deep winter waters and shallow spring molting/spawning grounds, with juveniles forming dense defensive "pods."
+Physical_Characteristics_cn: 腿展可达 1.8 米，体重通常为 3 至 6 公斤，大型雄蟹可超 10 公斤。外骨骼呈暗紫红色至棕红色，布满尖锐的钙质棘刺；表面仅见三对步足和一对大小不对称的螯足（第五对步足退化并隐藏于鳃腔内用于清洁鳃部）。
+Physical_Characteristics_en: Spanning up to 1.8 meters across the legs and weighing 3 to 6 kilograms (exceeding 10 kg in trophy males), its dark burgundy-red shell is covered in sharp spines. Only three pairs of walking legs and one asymmetric pair of claws are visible, as the fifth leg pair is reduced and tucked inside the gill chamber.
+Conservation_Awareness_cn: 白令海海水升温已导致部分野生帝王蟹种群波动并引发捕捞季临时关闭。尊重产区捕捞配额、坚持“捕大留小、留雌捕雄”的可持续渔业规范，是维持这一珍贵寒带海洋资源长期稳定供应的基础。
+Conservation_Awareness_en: Warming waters in the Bering Sea have triggered population fluctuations and temporary fishery closures. Adhering to regional catch quotas and "male-only, minimum-size" harvest rules is vital to sustaining this cold-water resource.

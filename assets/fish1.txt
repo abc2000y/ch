@@ -1,0 +1,18 @@
+name_cn: 大白鲨（噬人鲨）
+name_en: Great White Shark (Carcharodon carcharias)
+Protected_cn: 是
+Protected_en: Yes
+Conservation_Status_cn: IUCN 易危 (VU) · CITES 附录 II 及中国国家二级重点保护野生动物
+Conservation_Status_en: IUCN Vulnerable (VU) · CITES Appendix II & China Class II Protected Wildlife
+Edible_cn: 否
+Edible_en: No
+description_cn: 大白鲨（学名：Carcharodon carcharias）是海洋中最具代表性的大型掠食性软骨鱼类，处于海洋食物链的顶端。它们拥有灵敏的电感受器（劳伦氏壶腹）和强大的瞬间爆发力，在维持海洋大型哺乳动物与鱼类种群健康平衡方面发挥着不可替代的生态作用。
+description_en: The Great White Shark (Carcharodon carcharias) is the ocean's most iconic apex predatory cartilaginous fish. Equipped with acute electroreceptors (ampullae of Lorenzini) and explosive swimming power, it plays an irreplaceable ecological role in regulating marine mammal and fish populations.
+Consumption_Note_cn: 严禁商业捕捞、贸易与食用（包括鱼翅）。受全球多国法律及国际公约严格保护，且作为顶级掠食者，其体内生物富集的甲基汞与重金属含量极高，食用存在严重健康与法律风险。
+Consumption_Note_en: Commercial fishing, trade, and consumption (including shark fins) are strictly prohibited under international treaties and national laws. As an apex predator, its tissues bioaccumulate hazardous levels of methylmercury and heavy metals.
+Habitat_Behavior_cn: 广泛分布于全球温带及亚热带沿岸与近海海域，常在海豹、海狮聚集的岛屿周边巡游。具备局部恒温生理机制（异温性），使其肌肉温度高于周围海水，从而在冷水中依然保持高速伏击与长距离跨洋迁徙能力。
+Habitat_Behavior_en: Widely distributed across temperate and subtropical coastal and pelagic waters, frequently patrolling pinniped colonies. Regional endothermy keeps its swimming muscles warmer than surrounding waters, enabling high-speed ambush attacks and transoceanic migrations in cold seas.
+Physical_Characteristics_cn: 成年体长通常为 4 至 6 米，体重可达 1 至 2 吨。躯干呈流线型纺锤状，背部呈深灰或青灰色，腹部雪白形成反荫蔽保护色；口腔内生有数排边缘呈锯齿状的三角形锐利牙齿，可终身不断更替。
+Physical_Characteristics_en: Adults typically measure 4 to 6 meters in length and weigh 1 to 2 metric tons. Featuring a torpedo-shaped body with countershaded dark gray dorsal and white ventral skin, its jaws hold multiple rows of serrated triangular teeth that continuously replace themselves.
+Conservation_Awareness_cn: 历史上因鱼翅贸易、误捕及误解性的报复性捕杀导致全球种群数量大幅下滑。保护大白鲨、杜绝消费任何鲨鱼制品以及推广海龟与鲨鱼友好型渔具，是守护海洋顶级生态平衡的关键。
+Conservation_Awareness_en: Historical demand for shark fins, fishery bycatch, and retaliatory culling have severely depleted global populations. Rejecting all shark products and adopting bycatch-mitigation fishing gear are essential to safeguarding ocean apex balance.
