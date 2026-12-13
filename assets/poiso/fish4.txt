@@ -1,0 +1,18 @@
+name_cn: 地理芋螺（杀手鸡心螺）
+name_en: Geography Cone (Conus geographus)
+Protected_cn: 否（部分地区禁止非法采集珊瑚礁贝类）
+Protected_en: No (Shell Collecting Restricted in Protected Reef Zones)
+Conservation_Status_cn: IUCN 无危 (LC) · 拥有“鱼叉毒针”的剧毒掠食性海螺
+Conservation_Status_en: IUCN Least Concern (LC) · Harpoon-Firing Venomous Marine Gastropod
+Edible_cn: 否（含致命芋螺毒素，绝对禁食）
+Edible_en: No (Contains Lethal Conotoxins; Strictly Inedible)
+description_cn: 地理芋螺（学名：Conus geographus）是芋螺科中毒性最致命的物种，外号“香烟螺”（意为被蜇后只够抽完一支烟的时间）。它能从吻管射出中空的钙质鱼叉状齿舌，将含数百种神经肽的复合芋螺毒素注入猎物或拾贝者体内，迅速阻断神经信号传导并导致呼吸衰竭。
+description_en: The Geography Cone (Conus geographus) is the deadliest member of the cone snail family, nicknamed the "cigarette snail" for the speed of its venom. It fires a hollow, harpoon-like radular tooth from its proboscis, injecting a complex cocktail of hundreds of neurotoxic conopeptides that rapidly block nerve transmission and cause fatal respiratory failure.
+Consumption_Note_cn: 绝对禁食，且在海边严禁捡拾任何活体或带软体组织的圆锥形海螺。芋螺的鱼叉毒针可轻易刺穿普通棉质或薄胶手套，拾取贝壳时存在极高致命风险。
+Consumption_Note_en: Strictly inedible, and beachgoers must never pick up live conical shells. Its venomous harpoon can easily penetrate thin gloves or wetsuits, making shell collecting a major hazard.
+Habitat_Behavior_cn: 栖息于印度洋与西太平洋热带珊瑚礁沙底、潟湖及礁石缝隙中，昼伏夜出。捕猎时先向水中释放含胰岛素成分的“毒雾”使鱼群陷入低血糖昏迷，再张开大口吞入并发射毒针。
+Habitat_Behavior_en: Inhabits sandy coral reef flats, lagoons, and crevices across the tropical Indo-Pacific, emerging at night to hunt. It releases a cloud of insulin-like venom into the water to induce hypoglycemic shock in nearby fish before engulfing them and firing its venomous harpoon.
+Physical_Characteristics_cn: 贝壳呈长圆锥形，壳长可达 10 至 15 厘米，壳面光滑，底色呈乳白或淡粉色，分布着类似世界地图轮廓的红褐色或深褐色网状花纹，极为精美。
+Physical_Characteristics_en: Its elongated conical shell reaches 10 to 15 centimeters in length, featuring a smooth cream or pale-pink surface intricately patterned with reddish-brown map-like reticulations.
+Conservation_Awareness_cn: 【安全防范提示】潜水员、游客与贝壳爱好者在海边切勿随意捡拾活体芋螺，也不要将海螺放入口袋或贴身网袋中。若不幸被蜇伤，目前尚无特效抗毒血清，必须立刻采用加压固定法延缓毒素扩散并紧急送往具备呼吸机支持的医院。
+Conservation_Awareness_en: [Safety Precaution] Never handle live cone snails or place collected shells in pockets or mesh bags against your body. Because no specific antivenom exists, immediate pressure immobilization and rapid transport to a hospital with mechanical ventilation are critical following a sting.

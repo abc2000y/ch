@@ -1,0 +1,18 @@
+name_cn: 火珊瑚（千孔珊瑚）
+name_en: Fire Coral (Millepora spp.)
+Protected_cn: 是（列入《濒危野生动植物种国际贸易公约》CITES 附录 II，中国水螅珊瑚目列为国家二级保护动物）
+Protected_en: Yes (Listed under CITES Appendix II and National Class II Wildlife Protection in China)
+Conservation_Status_cn: IUCN 无危至濒危（视具体物种而定）· 具强烈灼痛刺细胞的伪珊瑚水螅群落
+Conservation_Status_en: IUCN LC to EN (Species-Dependent) · Stinging Hydrozoan Colony Resembling Stony Coral
+Edible_cn: 否（受国际公约与法律严格保护，严禁采挖与触碰）
+Edible_en: No (Strictly Protected by International Treaties and Law; Do Not Touch or Harvest)
+description_cn: 火珊瑚（学名：Millepora 属）外观酷似分枝状或板状的造礁石珊瑚，生物学上却属于水螅纲（与水母近亲）。其石灰质骨骼表面遍布微小的刺胞虫孔，一旦皮肤擦碰，数以万计的刺细胞会立即释放神经与溶血毒素，引发火烧般的剧烈灼痛、红肿水疱与数周不退的皮疹。
+description_en: Fire Corals (genus Millepora) closely resemble branching or plate-like stony corals but are actually colonial hydrozoans related to jellyfish. Their calcareous skeletons are dotted with microscopic pores housing stinging dactylozooids; brushing against them triggers an immediate, intense burning rash, welts, and blisters lasting days to weeks.
+Consumption_Note_cn: 属于受《濒危野生动植物种国际贸易公约》（CITES）附录 II 及我国国家二级保护水生野生动物管制的物种，严禁采摘、售卖或制成标本，潜水员亦严禁触碰。
+Consumption_Note_en: Protected under CITES Appendix II and national marine conservation laws; harvesting, trading, or touching fire coral is strictly prohibited.
+Habitat_Behavior_cn: 广泛分布于全球热带与亚热带浅海阳光充足的珊瑚礁向海坡、礁顶及沉船表面，生长速度较快，常占据水流活跃的浅水区。
+Habitat_Behavior_en: Widely distributed across sunlit shallow reef slopes, reef crests, and shipwrecks in tropical and subtropical oceans worldwide, thriving in areas with brisk water movement.
+Physical_Characteristics_cn: 群体形态多变，可呈鹿角分枝状、叶片状或结壳状，表面光滑无明显珊瑚杯，整体呈黄褐色、芥末黄或橙褐色，分枝顶端通常呈醒目的乳白色。
+Physical_Characteristics_en: Forming branching, blade-like, or encrusting calcareous colonies with smooth surfaces lacking typical coral cups, they display mustard-yellow, golden-brown, or tan coloration with distinctive pale-white growing tips.
+Conservation_Awareness_cn: 【安全防范提示】浮潜或水肺潜水时务必保持良好中性浮力并穿戴长袖防晒水母衣，切勿将“黄褐色带白尖”的礁石当作普通岩石抓握稳住身体。若不慎擦伤，切勿用淡水冲洗或用力抓挠，可用海水轻冲后涂抹醋酸或外用抗组胺/氢化可的松药膏缓解灼痛。
+Conservation_Awareness_en: [Safety Precaution] Wear full-body rash guards or wetsuits and maintain neutral buoyancy while snorkeling or diving—never grab golden-brown, white-tipped formations to steady yourself. If stung, avoid fresh water and scratching; rinse with seawater, apply vinegar or topical hydrocortisone/antihistamine cream, and consult a doctor if severe.

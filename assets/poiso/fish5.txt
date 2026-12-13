@@ -1,0 +1,19 @@
+name_cn: 贝尔彻海蛇
+name_en: Belcher's Sea Snake (Hydrophis belcheri)
+Protected_cn: 是（中国《国家重点保护野生动物名录》海蛇科均列为国家二级保护动物）
+Protected_en: Yes (Protected under National Class II Wildlife Laws in China & Marine Reserves)
+Conservation_Status_cn: IUCN 数据缺乏 (DD) · 单位毒液毒性极强的真海蛇
+Conservation_Status_en: IUCN Data Deficient (DD) · Potently Venomous True Sea Snake
+Edible_cn: 否（受法律保护且具致命神经毒素，严禁捕食）
+Edible_en: No (Legally Protected and Lethally Venomous; Strictly Prohibited)
+description_cn: 贝尔彻海蛇（学名：Hydrophis belcheri）常被列为世界上单位毒液毒性最强的海蛇之一，其毒液含有强效神经毒素与肌毒素，仅数毫克即可致人死命。所幸它性格相对温顺、毒牙较短且多数防卫性咬伤为“干咬”（不释放毒液），但一旦中毒仍极具致命风险。
+description_en: Belcher's Sea Snake (Hydrophis belcheri) ranks among the most potently venomous sea snakes in the world, possessing powerful neurotoxins and myotoxins capable of killing a human with just a few milligrams of venom. Although relatively docile with short fangs—and delivering "dry bites" in many defensive encounters—any envenomation remains life-threatening.
+Consumption_Note_cn: 我国将所有海蛇科物种列为国家二级保护野生动物，严禁非法捕捞、交易与食用；渔民清理拖网或流刺网时须使用长柄工具移除误捕海蛇，严禁徒手抓取。
+Consumption_Note_en: Protected by wildlife conservation laws in regions such as China; illegal capture, trade, and consumption are strictly prohibited. Fishers must use long-handled tools rather than bare hands to release snakes tangled in nets.
+Habitat_Behavior_cn: 主要分布于印度洋、泰国湾、印尼、菲律宾、新几内亚及澳大利亚北部热带近岸珊瑚礁与浑浊河口水域。终生水栖，鼻孔具瓣膜可闭合，依靠扁平如桨的尾巴高效游泳，常潜入礁缝捕食鳗鱼和小型底栖鱼类。
+Habitat_Behavior_en: Distributed across tropical coastal reefs and turbid estuaries of the Indian Ocean, Gulf of Thailand, Indonesia, Philippines, New Guinea, and northern Australia. Fully aquatic with valved nostrils and a paddle-shaped tail, it hunts eels and small benthic fish in reef crevices.
+Physical_Characteristics_cn: 体长约 0.5 至 1 米，体型细长，头部较小，尾部侧扁呈桨状。体背呈黄褐色或橄榄绿色，具 50 至 60 条深褐色环状横纹，腹部呈淡黄色。
+Physical_Characteristics_en: Slender-bodied and growing 0.5 to 1 meter long with a small head and laterally compressed paddle tail, its body is yellowish-brown or olive-green banded with 50 to 60 dark-brown crossbars and a pale-yellow belly.
+Conservation_Awareness_cn: 【安全防范提示】在热带近海潜水或夜间涉水遇到海蛇时，保持冷静缓慢游离即可，切勿主动追逐、挑逗或试图抓取其尾巴（海蛇咬伤多发生于渔民解网或潜水员徒手抓蛇时）。如被咬伤，立即用加压绷带固定肢体并急送医院注射专用海蛇抗毒血清。
+Conservation_Awareness_en: [Safety Precaution] Remain calm and swim away slowly if you encounter a sea snake; never chase, provoke, or grab its tail, as most bites occur during net-clearing or handling. In the event of a bite, apply a pressure immobilization bandage and seek immediate medical care for sea snake antivenom.
+

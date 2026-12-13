@@ -1,0 +1,18 @@
+name_cn: 僧帽水母（葡萄牙战舰）
+name_en: Portuguese Man o' War (Physalia physalis)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: 未评估 (NE) · 远洋随风漂流剧毒管水母群落
+Conservation_Status_en: Not Evaluated (NE) · Wind-Driven Venomous Pelagic Siphonophore Colony
+Edible_cn: 否
+Edible_en: No
+description_cn: 僧帽水母（学名：Physalia physalis）外观酷似蓝色透明气球，实际上是由四个独立水螅体与水母体高度分工组成的管水母共生群落。其水下拖曳的触须平均长达 10 米（最长可达 30 米以上），上面密布数百万个剧毒刺细胞，蜇伤后可引发剧烈鞭痕状疼痛、休克甚至溺水身亡。
+description_en: The Portuguese Man o' War (Physalia physalis) resembles a translucent blue balloon but is actually a colonial siphonophore composed of four specialized, interdependent polyps and medusoids. Its trailing underwater tentacles average 10 meters (and can exceed 30 meters), packed with millions of stinging nematocysts that inflict agonizing whip-like welts, shock, and potential drowning.
+Consumption_Note_cn: 绝对不可食用或触碰。即便被海浪冲上沙滩看似干瘪死亡的僧帽水母，其触须上的刺细胞在数天内仍保持活性，湿润后依然能造成严重蜇伤。
+Consumption_Note_en: Strictly inedible and hazardous to touch. Even stranded, seemingly dead specimens washed up on beaches retain active nematocysts for days and can deliver severe stings if handled or stepped on.
+Habitat_Behavior_cn: 广泛漂浮于大西洋、印度洋及太平洋的热带与亚热带远洋表层，依靠充气的顶囊充当“风帆”随海风与洋流成群迁移，常在强向岸风过后大量搁浅于海滩。
+Habitat_Behavior_en: Floats on the surface of tropical and subtropical waters across the Atlantic, Indian, and Pacific Oceans, using its gas-filled float as a sail to drift in large armadas with winds and currents, frequently washing ashore after strong onshore winds.
+Physical_Characteristics_cn: 浮囊长约 10 至 30 厘米，呈半透明蓝紫色或粉紫色，顶部有脊状帆冠；浮囊下方悬挂着深蓝色纤细触须，具备高度伸缩性，负责麻痹并卷捕小型鱼类。
+Physical_Characteristics_en: Its gas-filled pneumatophore measures 10 to 30 centimeters long in translucent violet-blue or pink with a crested sail; beneath it hang long, contractile dark-blue tentacles capable of paralyzing and reeling in small fish.
+Conservation_Awareness_cn: 【安全防范提示】海滩出现“水母预警”或发现沙滩上有蓝色透明气泡时严禁下水或赤脚奔跑。若被触须缠绕，切勿用淡水冲洗或用手搓揉（淡水会刺激未爆发的刺细胞继续释放毒液），应用海水冲掉残余触须并用镊子或卡片刮除，随后立即就医。
+Conservation_Awareness_en: [Safety Precaution] Never swim or walk barefoot on beaches displaying jellyfish warnings or washed-up blue floats. If stung, never rinse with fresh water or rub the skin (which triggers remaining nematocysts to fire); flush gently with seawater, remove tentacles with tweezers or a card edge, and seek medical attention.

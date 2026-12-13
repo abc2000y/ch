@@ -1,0 +1,18 @@
+name_cn: 刺冠海胆（魔鬼海胆）
+name_en: Long-spined Sea Urchin (Diadema setosum)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: 未评估 (NE) · 拥有脆弱易断微毒长刺的珊瑚礁棘皮动物
+Conservation_Status_en: Not Evaluated (NE) · Reef Echinoderm with Brittle, Mildly Venomous Long Spines
+Edible_cn: 否（具微毒且生殖腺极小，无食用价值）
+Edible_en: No (Mildly Venomous with Minimal Gonads; Not Used as Food)
+description_cn: 刺冠海胆（学名：Diadema setosum）浑身长满长达 20 至 30 厘米的漆黑细长空心毒刺，表面带有微观倒刺与紫黑色毒液。潜水员或涉水者一旦不慎触碰，毒刺会轻易刺入皮肤并折断在皮肉深处，引发即刻的灼痛、红肿、局部麻木及长期肉芽肿感染。
+description_en: The Long-spined Sea Urchin (Diadema setosum) bristles with hollow, jet-black spines up to 20 to 30 centimeters long coated in microscopic barbs and dark-purple venom. Brushing against them drives brittle tips deep into the skin where they snap off, causing immediate burning pain, swelling, numbness, and persistent granulomas.
+Consumption_Note_cn: 不可食用，亦不可徒手捞取。其毒刺质地极脆，穿戴普通布质潜水手套同样会被轻易刺穿，海边游泳及浮潜时需与礁石保持安全距离。
+Consumption_Note_en: Inedible and hazardous to touch. Its fragile spines easily penetrate standard fabric dive gloves, so swimmers and snorkelers must keep well clear of reef surfaces.
+Habitat_Behavior_cn: 广泛分布于印度洋及西太平洋热带与亚热带浅海珊瑚礁、防波堤石缝及港湾岩礁区，常数十只聚集成群栖息在礁石凹陷处，夜间爬出啃食藻类。
+Habitat_Behavior_en: Widely distributed across tropical and subtropical Indo-Pacific coral reefs, breakwaters, and rocky harbors, often clustering in dense groups within reef crevices by day and emerging at night to graze on algae.
+Physical_Characteristics_cn: 球形硬壳直径约 7 至 9 厘米，但黑色细长棘刺可向外延伸至 30 厘米；体背肛乳突周围有一圈醒目的亮橙色圆环，并伴有 5 个亮蓝色或白色虹彩斑点，极具辨识度。
+Physical_Characteristics_en: Its spherical test measures 7 to 9 centimeters across, surrounded by slender black spines extending up to 30 centimeters. A distinctive bright-orange ring encircles the anal cone on its upper surface, flanked by five iridescent blue or white spots.
+Conservation_Awareness_cn: 【安全防范提示】浮潜或冲浪上下岸经过礁石区时切勿赤脚踩踏石缝，也不要在浪涌区用手抓握长满藻类的礁岩。若被海胆刺扎伤，可先用热水浸泡止痛并用镊子拔除露出表皮的断刺，深埋断刺切勿强行用针挑挖（易碎成更小粉末），应交由医生处理。
+Conservation_Awareness_en: [Safety Precaution] Never walk barefoot over rocky reef flats or grab algae-covered rocks in surge zones. If punctured by spines, soak the area in hot water, carefully remove protruding tips with tweezers, and avoid digging deeply into brittle embedded fragments—seek medical care for safe extraction.

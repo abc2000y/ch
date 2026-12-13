@@ -1,0 +1,18 @@
+name_cn: 玫瑰毒鲉（石头鱼）
+name_en: Reef Stonefish (Synanceia verrucosa)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 印太浅海完美伪装剧毒底栖鱼类
+Conservation_Status_en: IUCN Least Concern (LC) · Master-Camouflaged Venomous Indo-Pacific Fish
+Edible_cn: 谨慎食用（去除毒腺与背鳍刺后可食，但处理风险极高）
+Edible_en: Caution (Edible Only After Expert Removal of Venom Glands and Spines)
+description_cn: 玫瑰毒鲉（学名：Synanceia verrucosa），俗称“石头鱼”，是世界上毒性最强的鱼类之一。其背鳍拥有 13 根极其锋利的硬棘，基部连接着一对饱满的毒囊；一旦被踩踏，毒棘会像注射器般刺穿鞋底并将致命的神经与心脏毒素注入人体。
+description_en: The Reef Stonefish (Synanceia verrucosa) is among the most venomous fish on Earth. Its dorsal fin carries 13 razor-sharp spines connected to paired venom glands at their bases; when stepped on, the spines act like hypodermic needles, piercing footwear to inject potent neurotoxins and cardiotoxins.
+Consumption_Note_cn: 虽然去毒后肉质鲜美，但普通人切勿自行捕捞或宰杀处理，即便死亡多时的石头鱼，其背鳍毒刺依然能造成严重中毒。野生水域涉水者需时刻警惕脚下。
+Consumption_Note_en: While its flesh is edible once properly cleaned, amateurs must never handle or dress wild specimens, as dorsal spines remain capable of envenomation long after the fish dies. Waders in shallow reef flats must remain vigilant underfoot.
+Habitat_Behavior_cn: 栖息于印度洋及西太平洋热带浅海珊瑚礁、碎石滩、泥沙底及红树林水域，常将身体半埋于沙泥中静止不动，依靠伏击吞食路过的小鱼和甲壳类为生，极难被肉眼察觉。
+Habitat_Behavior_en: Inhabits shallow tropical coral reefs, rubble flats, sandy bottoms, and mangroves across the Indo-Pacific. Partially buried in sediment and remaining motionless for hours, it ambushes passing fish and crustaceans while remaining virtually invisible to the human eye.
+Physical_Characteristics_cn: 体长通常 30 至 40 厘米，头部宽大扁平，眼睛与大嘴均朝向正上方。皮肤无鳞且布满凹凸不平的瘤状突起与藻类附着物，体色呈灰褐、暗红或斑驳的岩石色，与礁石环境高度融合。
+Physical_Characteristics_en: Growing 30 to 40 centimeters long, it features a broad, flattened head with upward-facing eyes and mouth. Its scaleless skin is covered in wart-like tubercles and algae patches in mottled gray, brown, and reddish tones that mimic encrusted reef rock.
+Conservation_Awareness_cn: 【安全防范提示】在珊瑚礁浅滩涉水时尽量采用“拖步走”（沙地滑行步态）而非重脚踩踏，并穿戴硬底潜水靴。若被刺伤，在等待专业抗毒血清期间，可立即将伤处浸泡在 45°C 左右的热水中（注意避免烫伤）以缓解剧痛并使部分蛋白毒素失活。
+Conservation_Awareness_en: [Safety Precaution] Shuffle your feet rather than stepping heavily when wading over sandy reef flats, and wear hard-soled dive boots. If stung, immerse the affected limb in hot water (around 45°C / 113°F, avoiding scalds) to denature heat-labile venom proteins and ease severe pain while awaiting antivenom.

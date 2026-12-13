@@ -1,0 +1,18 @@
+name_cn: 豹纹东方鲀（河豚）
+name_en: Panther Pufferfish (Takifugu pardalis)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 无危 (LC) · 内脏与血液含剧毒河豚毒素的常见鲀类
+Conservation_Status_en: IUCN Least Concern (LC) · Common Pufferfish Harboring Lethal Tetrodotoxin
+Edible_cn: 严禁自行食用（仅限持证专业餐饮机构按国家规范加工特定养殖品种）
+Edible_en: Strictly Prohibited for Home Preparation (Only Certified Specialists May Process Approved Species)
+description_cn: 豹纹东方鲀（学名：Takifugu pardalis）及同属多种河豚是海钓中最常误钓的剧毒鱼类。其卵巢、肝脏、血液、眼球及皮肤中富含极高浓度的河豚毒素（TTX），中毒后 10 至 45 分钟内即出现口唇舌尖麻木、四肢无力，继而迅速引发呼吸中枢麻痹死亡，且无特效解毒药。
+description_en: The Panther Pufferfish (Takifugu pardalis) and related puffers are frequently caught by coastal anglers yet contain lethal concentrations of tetrodotoxin (TTX) in their ovaries, liver, blood, eyes, and skin. Ingestion causes numbness of the lips and tongue within 10 to 45 minutes, rapidly progressing to paralysis and respiratory arrest with no known antidote.
+Consumption_Note_cn: 绝对严禁沿海居民或钓友自行剖杀、晾晒或烹饪野生河豚！河豚毒素在 100°C 沸水中煮沸数小时依然不会分解，民间所谓“洗净血水就能吃”的做法极易酿成群体中毒悲剧。
+Consumption_Note_en: Coastal residents and anglers must never clean, dry, or cook wild pufferfish at home. Tetrodotoxin withstands hours of boiling at 100°C, and amateur preparation frequently leads to fatal poisoning.
+Habitat_Behavior_cn: 广泛分布于中国渤海、黄海、东海及日本、朝鲜半岛近海礁石与沙泥底质水域。遇天敌威胁时会快速吞水或吞气使腹部膨胀成带刺的圆球，牙齿坚硬如鸟喙，能咬断普通鱼线。
+Habitat_Behavior_en: Widely distributed across the Bohai, Yellow, and East China Seas as well as Korean and Japanese coastal waters. When threatened, it gulps water or air to inflate into a spiky sphere and possesses a fused, beak-like dentition capable of snapping fishing lines.
+Physical_Characteristics_cn: 体长约 25 至 35 厘米，无腹鳍，体表无鳞但布满细小皮刺。背部呈黄褐色或暗褐色，密布大小不一的黑褐色圆斑，腹面乳白色，胸鳍后方常具醒目黑斑。
+Physical_Characteristics_en: Growing 25 to 35 centimeters long without pelvic fins, its scaleless skin is covered in tiny prickles. Its yellowish-brown back is densely spotted with dark-brown leopard markings above a creamy-white belly, often featuring a prominent dark blotch behind the pectoral fin.
+Conservation_Awareness_cn: 【安全防范提示】海钓钓获河豚时，切勿将手指伸入其嘴中取钩（防止被锋利牙板咬断手指），应使用控鱼器与长嘴钳摘钩后直接放生，切勿随手丢弃在沙滩上以免被儿童或宠物捡食误伤。
+Conservation_Awareness_en: [Safety Precaution] When unhooking an accidentally caught pufferfish, never put fingers near its powerful beak-like jaws; use fish grips and long-nose pliers to release it back into the sea rather than leaving it on the beach where children or pets might touch it.

@@ -1,0 +1,18 @@
+name_cn: 火焰花枝（绣花脊熟若蟹 / 剧毒海蟹）
+name_en: Mosaic Reef Crab (Lophozozymus pictor)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: 未评估 (NE) · 体内蓄积致命河豚毒素与麻痹性贝毒的剧毒蟹类
+Conservation_Status_en: Not Evaluated (NE) · Lethal Reef Crab Accumulating Tetrodotoxin and Saxitoxin
+Edible_cn: 绝对禁食（地球上毒性最强的螃蟹之一，烹饪无法解毒）
+Edible_en: Strictly Inedible (One of the Most Toxic Crabs on Earth; Heat-Stable Toxins)
+description_cn: 绣花脊熟若蟹（学名：Lophozozymus pictor），俗称“马赛克礁蟹”，被公认为世界上毒性最强的螃蟹之一。其肌肉与内脏中同时蓄积了高浓度的河豚毒素（TTX）与麻痹性贝毒（PST），一只成年蟹体内的毒素足以毒死数十名成年人，且高温蒸煮完全无法破坏其毒性。
+description_en: The Mosaic Reef Crab (Lophozozymus pictor) is widely recognized as one of the deadliest crabs on Earth. Its flesh and viscera accumulate lethal levels of both tetrodotoxin (TTX) and paralytic shellfish toxins (saxitoxin)—a single adult crab carries enough heat-stable poison to kill dozens of humans, and boiling or steaming does not reduce its toxicity.
+Consumption_Note_cn: 绝对严禁食用！沿海赶海或礁石区捕蟹时，凡遇到甲壳呈鲜艳红白马赛克花纹、钳尖呈黑褐色的扇蟹科螃蟹，必须立即放归大海，切勿混入食用海鲜篮中。
+Consumption_Note_en: Strictly prohibited from consumption! Any xanthid reef crab displaying bright red-and-white mosaic patterns and black-tipped claws must be immediately returned to the sea and never mixed with edible seafood.
+Habitat_Behavior_cn: 栖息于新加坡、马来西亚、印尼、菲律宾、中国台湾、南海及澳大利亚北部热带浅海珊瑚礁与潮间带岩礁缝隙中，昼伏夜出，以藻类及底栖无脊椎动物为食。
+Habitat_Behavior_en: Inhabits shallow tropical coral reefs and intertidal rock crevices across Singapore, Malaysia, Indonesia, the Philippines, southern China, and northern Australia, emerging at night to feed on algae and benthic invertebrates.
+Physical_Characteristics_cn: 甲壳宽约 8 至 10 厘米，呈横椭圆形且表面光滑。全身底色呈鲜艳的橙红色或绯红色，布满对称的纯白色网状与马赛克斑纹，双螯粗壮且指节末端呈深黑褐色（俗称“黑指蟹”警示特征）。
+Physical_Characteristics_en: Its smooth, oval carapace measures 8 to 10 centimeters wide in vibrant orange-red or scarlet overlaid with symmetrical white mosaic markings, complemented by stout claws tipped in dark brown or black—a classic visual warning among toxic xanthid crabs.
+Conservation_Awareness_cn: 【安全防范提示】牢记海边辨识口诀：“色彩越艳丽、螯尖呈黑褐色的礁蟹越不能吃”。一旦误食出现口唇发麻、头晕呕吐或四肢无力，须立即催吐并急送医院进行呼吸支持与洗胃救治。
+Conservation_Awareness_en: [Safety Precaution] Follow the golden rule of coastal foraging: never eat brightly patterned reef crabs or those with dark-tipped claws. If ingested, seek immediate emergency hospital care for gastric decontamination and respiratory support at the first sign of lip tingling or dizziness.

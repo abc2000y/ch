@@ -1,0 +1,18 @@
+name_cn: 魔鬼蓑鲉（狮子鱼）
+name_en: Red Lionfish (Pterois volitans)
+Protected_cn: 否（在大西洋及加勒比海属于破坏性入侵物种）
+Protected_en: No (Destructive Invasive Species in the Atlantic and Caribbean)
+Conservation_Status_cn: IUCN 无危 (LC) · 华丽却具强痛刺毒的珊瑚礁捕食者
+Conservation_Status_en: IUCN Least Concern (LC) · Ornate Yet Painfully Venomous Reef Predator
+Edible_cn: 谨慎食用（剪除全部毒鳍棘后肉质白嫩可食，常作为入侵种治理食材）
+Edible_en: Caution (Flesh Is Safe and Delicious Once All Venomous Spines Are Trimmed)
+description_cn: 魔鬼蓑鲉（学名：Pterois volitans），俗称“狮子鱼”，外形宛如华丽的海洋蝴蝶，但其背鳍、腹鳍与臀鳍上的 18 根细长棘刺均带有毒腺。被刺伤后会引发数小时难以忍受的剧痛、局部肿胀、头晕呕吐，严重过敏者甚至可能出现呼吸困难与休克。
+description_en: The Red Lionfish (Pterois volitans) resembles an ornate marine butterfly, yet 18 needle-like spines across its dorsal, pelvic, and anal fins carry venom glands. Stings trigger hours of excruciating throbbing pain, severe swelling, nausea, and—in sensitive individuals—respiratory distress or shock.
+Consumption_Note_cn: 鱼肉本身无毒且味道鲜美，在加勒比海等入侵海域被鼓励捕捞食用以保护本地珊瑚礁；但宰杀处理前必须用重型厨房剪彻底剪除所有背、腹、臀鳍硬棘，切勿徒手触碰鱼鳍。
+Consumption_Note_en: Its flesh is non-toxic and prized in regions where it is an invasive pest, but all venomous dorsal, pelvic, and anal spines must be carefully sheared off with heavy-duty scissors before handling or filleting.
+Habitat_Behavior_cn: 原产于印度洋与西太平洋珊瑚礁海域，因水族贸易逸散已在大西洋西岸及加勒比海泛滥成灾。白天常倒悬于礁洞或沉船阴影下休息，黄昏与夜间展开如羽扇般的胸鳍将小鱼逼入死角吞食。
+Habitat_Behavior_en: Native to Indo-Pacific coral reefs, it has become an aggressive invasive predator across the western Atlantic and Caribbean via aquarium releases. Resting upside-down under reef ledges by day, it spreads its fan-like pectoral fins at dusk to corner and gulp small reef fish.
+Physical_Characteristics_cn: 体长可达 30 至 45 厘米，头顶及眼上方具肉质触须，全身布满红棕、深褐与纯白相间的斑马纹，胸鳍与背鳍鳍条极长且呈羽毛状散开，极具视觉警示效果。
+Physical_Characteristics_en: Reaching 30 to 45 centimeters in length with fleshy supraorbital tentacles above the eyes, its body is striped in alternating reddish-brown, maroon, and white bands, complemented by dramatically elongated, plume-like pectoral and dorsal rays.
+Conservation_Awareness_cn: 【安全防范提示】夜间潜水或在水下摄影时，务必控制好中性浮力，避免手部撑碰礁石洞壁或低头靠近栖息中的狮子鱼。被刺伤后应立即退出水面，将伤处浸入耐受范围内的热水中（约 45°C）30 至 90 分钟以分解蛋白毒素，并及时消毒防感染。
+Conservation_Awareness_en: [Safety Precaution] Maintain careful buoyancy control during night dives or underwater photography to avoid brushing against reef overhangs where lionfish rest. If stung, exit the water immediately, soak the wound in hot water (around 45°C / 113°F) for 30 to 90 minutes to break down heat-labile toxins, and seek medical evaluation.

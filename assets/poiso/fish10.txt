@@ -1,0 +1,18 @@
+name_cn: 斑马纹多臂蓑鲉 / 线纹鳗鲶（海鲇）
+name_en: Striped Eel Catfish (Plotosus lineatus)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: 未评估 (NE) · 群聚游动且背胸鳍具剧毒硬刺的近海鲶鱼
+Conservation_Status_en: Not Evaluated (NE) · Schooling Coastal Catfish with Venomous Fin Spines
+Edible_cn: 谨慎食用（去头及毒刺后可食，但海钓摘钩极易刺伤致险）
+Edible_en: Caution (Edible After Removing Head and Spines, but Hazardous to Unhook)
+description_cn: 线纹鳗鲶（学名：Plotosus lineatus），俗称“海鲇”或“沙毛”，是海钓与近岸捕捞中最易造成刺伤中毒的危险鱼类。其背鳍第一棘与两侧胸鳍第一棘均带有倒锯齿及强效毒腺，被刺伤后疼痛剧烈如火烧，可引发局部组织坏死、肌肉痉挛、发烧甚至呼吸衰竭。
+description_en: The Striped Eel Catfish (Plotosus lineatus) is one of the most frequent causes of venomous puncture injuries among coastal anglers and net fishers. Its first dorsal spine and paired pectoral spines are serrated and venom-coated, inflicting agonizing burning pain, tissue necrosis, muscle spasms, fever, and potential respiratory distress.
+Consumption_Note_cn: 海钓或拖网捕获时切勿徒手抓握鱼身！线纹鳗鲶离水后仍会剧烈扭动甩头，极易用两侧胸鳍毒刺反手扎伤抓鱼者的手掌，处理前须先剪断三根毒棘。
+Consumption_Note_en: Never grip this fish with bare hands when unhooking or sorting nets; it thrashes violently out of water and easily drives its pectoral spines into handlers' palms unless the three venomous spines are clipped first.
+Habitat_Behavior_cn: 广泛分布于印度洋及西太平洋热带与温带近岸珊瑚礁、河口、海草床及码头防波堤附近。幼鱼常数百条紧密聚集成“鱼球”同步翻滚游动以威慑天敌，成鱼则多在沙泥底质觅食。
+Habitat_Behavior_en: Found throughout Indo-Pacific coastal reefs, estuaries, seagrass beds, and harbor breakwaters. Juveniles form dense, undulating "bait balls" of hundreds of individuals to deter predators, while adults forage along sandy and muddy bottoms.
+Physical_Characteristics_cn: 体长通常 20 至 32 厘米，前部粗圆、后部侧扁尖细如鳗鱼，口周具 4 对短须。体色呈深褐色或黑色，体侧从吻端至尾部贯穿两条醒目的乳白色或金黄色纵纹。
+Physical_Characteristics_en: Reaching 20 to 32 centimeters in length with a stout front body tapering into an eel-like tail and four pairs of mouth barbels, its dark-brown or black body is marked by two vivid cream or yellow longitudinal stripes from snout to tail.
+Conservation_Awareness_cn: 【安全防范提示】海边码头夜钓或潜水遇到密集翻滚的“黑白条纹小鱼球”时切勿伸手触碰或围捕；一旦被鳍刺扎伤，应立即将伤手浸入 45°C 左右热水中 30 分钟以上以破坏毒素蛋白，并立即前往医院处理伤口。
+Conservation_Awareness_en: [Safety Precaution] Never reach into dense, rolling balls of striped juvenile catfish while diving or pier-fishing. If stung, immediately immerse the affected hand in hot water (around 45°C / 113°F) for at least 30 minutes to inactivate venom proteins and seek medical attention.

@@ -1,0 +1,18 @@
+name_cn: 蓝环章鱼
+name_en: Blue-ringed Octopus (Hapalochlaena spp.)
+Protected_cn: 否（部分地区受海洋公园与生态法规保护）
+Protected_en: No (Protected within Regional Marine Parks and Coastal Reserves)
+Conservation_Status_cn: IUCN 无危 (LC) · 太平洋与印度洋浅海剧毒小型头足类
+Conservation_Status_en: IUCN Least Concern (LC) · Lethal Shallow-Water Indo-Pacific Cephalopod
+Edible_cn: 否（含致命河豚毒素，绝对禁食）
+Edible_en: No (Contains Lethal Tetrodotoxin; Strictly Inedible)
+description_cn: 蓝环章鱼（学名：Hapalochlaena 属）体型仅高尔夫球大小，却是海洋中毒性最强的生物之一。其唾液腺含有强效河豚毒素（TTX），毒性约为氰化钾的千倍以上，且目前尚无特效抗毒血清，一次咬伤释放的毒液即可在数十分钟内导致成年人呼吸肌麻痹而窒息身亡。
+description_en: The Blue-ringed Octopus (genus Hapalochlaena) is roughly the size of a golf ball yet ranks among the deadliest creatures in the ocean. Its salivary glands harbor potent tetrodotoxin (TTX)—over 1,000 times more toxic than cyanide—with no known antivenom; a single bite can cause fatal respiratory paralysis within minutes.
+Consumption_Note_cn: 绝对禁食且严禁徒手触碰。河豚毒素耐高温，常规烹饪完全无法破坏其毒性，误食或被咬伤均极易致命；退潮赶海时切勿拾取空贝壳或用手翻动潮池石块。
+Consumption_Note_en: Strictly inedible and lethal to handle. Tetrodotoxin is heat-stable and unaffected by cooking; both ingestion and bites can be fatal. Never pick up empty shells or reach under rocks in tide pools with bare hands.
+Habitat_Behavior_cn: 广泛分布于日本至澳大利亚、东南亚及西太平洋热带与温带浅海珊瑚礁、潮间带岩缝、海草床及废弃瓶罐贝壳内。性格平时羞怯隐蔽，受到惊扰或踩踏威胁时，体表会瞬间亮起醒目的荧光蓝色圆环作为终极警告。
+Habitat_Behavior_en: Widely distributed from Japan to Australia and across the Indo-Pacific in shallow coral reefs, intertidal rock crevices, seagrass beds, and discarded shells or cans. Normally shy and camouflaged, it flashes vivid iridescent blue rings across its skin as an unmistakable warning when threatened or stepped on.
+Physical_Characteristics_cn: 成年全长（含腕足）仅 12 至 20 厘米，体重约 25 至 100 克。静止时呈黄褐色或灰白色以融入沙石背景，受激怒时皮肤色素细胞收缩，显露出 50 至 60 个带有深色边缘的亮蓝色圆环或条纹。
+Physical_Characteristics_en: Measuring just 12 to 20 centimeters in total length and weighing 25 to 100 grams, it blends into sandy substrates with yellowish-brown skin at rest. When agitated, chromatophores retract to reveal 50 to 60 bright iridescent blue rings or lines outlined in dark pigment.
+Conservation_Awareness_cn: 【安全防范提示】海边赶海、浮潜或涉水时务必穿戴厚底涉水鞋与防割手套；一旦看到体表闪现蓝环的微型章鱼，应立即后退远离。若不幸被咬，切勿等待症状出现，需立刻用加压包扎固定伤肢、保持呼吸道畅通并立即送医进行人工呼吸支持。
+Conservation_Awareness_en: [Safety Precaution] Wear thick-soled water shoes and protective gloves when tide-pooling or wading, and retreat immediately if a small octopus flashes blue rings. In case of a bite, apply a pressure immobilization bandage immediately, monitor breathing for assisted ventilation, and seek emergency medical care without delay.

@@ -1,0 +1,19 @@
+name_cn: 白斑星鲨 / 刺鳐（黄貂鱼）
+name_en: Blue-spotted Ribbontail Ray (Taeniura lymma)
+Protected_cn: 否
+Protected_en: No
+Conservation_Status_cn: IUCN 近危 (NT) · 尾部具锯齿毒棘的浅海底栖鳐类
+Conservation_Status_en: IUCN Near Threatened (NT) · Shallow-Water Stingray with Serrated Venomous Spine
+Edible_cn: 谨慎食用（需由专业人员切除尾部毒刺后方可加工）
+Edible_en: Caution (Requires Professional Removal of Venomous Tail Spine Before Processing)
+description_cn: 蓝斑条尾魟（学名：Taeniura lymma）及各类近海刺鳐是海滩涉水者最常遭遇的伤人海洋生物。它们平时潜伏在浅海沙底，一旦被无意踩踏，强健的尾巴会瞬间向上甩出，尾柄上的锯齿状毒棘不仅能造成深层撕裂伤，还会注入引起剧痛、组织坏死与低血压的毒液。
+description_en: The Blue-spotted Ribbontail Ray (Taeniura lymma) and related coastal stingrays are among the most common causes of marine injuries to beach waders. Half-buried in shallow sand, a stepped-on ray whips its muscular tail upward, driving a serrated, venom-coated spine deep into the foot or ankle to cause severe lacerations, intense pain, and tissue necrosis.
+Consumption_Note_cn: 捕获或处理鳐鱼时必须第一时间远离其尾部摆动半径，先用长柄工具固定并用钳具剪除尾部毒棘；若刺棘断留在伤口内切勿自行硬拔，以免锯齿倒钩造成二次大出血。
+Consumption_Note_en: Keep clear of the tail's strike radius when handling rays and sever the spine safely with tools; if a barbed spine breaks off inside a wound, never yank it out forcibly, as backward-pointing serrations can cause severe secondary tearing.
+Habitat_Behavior_cn: 栖息于印度洋与西太平洋热带珊瑚礁沙质潟湖、海草床及退潮浅滩，常随涨潮游至极浅的近岸水域觅食软体动物、蠕虫与小虾，受惊时更倾向于伏地不动而非迅速逃离。
+Habitat_Behavior_en: Inhabits sandy coral lagoons, seagrass beds, and shallow intertidal flats across the Indo-Pacific, moving into very shallow nearshore water at high tide to feed on mollusks, worms, and shrimp, often relying on camouflage rather than fleeing when approached.
+Physical_Characteristics_cn: 体盘呈椭圆形，宽约 30 至 35 厘米，全长（含尾）可达 70 厘米。体背呈黄褐色或橄榄绿，点缀着鲜艳的电光蓝色圆斑，尾部两侧各有一条蓝色纵纹，尾中部生有 1 至 2 根锯齿状毒棘。
+Physical_Characteristics_en: Its oval disc measures 30 to 35 centimeters wide with a total length up to 70 centimeters. The olive-green or yellowish-brown back is adorned with vivid electric-blue spots, paired with blue lateral stripes along the tail and one or two serrated venomous spines.
+Conservation_Awareness_cn: 【安全防范提示】在浅海沙滩涉水时务必采用“黄貂鱼滑步”（Stingray Shuffle——双脚贴着沙底向前滑行），通过沙面震动提前惊走伏沙的刺鳐；若被刺伤，立即浸入 45°C 左右热水中缓解剧痛并急送医院清创打破伤风针。
+Conservation_Awareness_en: [Safety Precaution] Always perform the "stingray shuffle"—sliding your feet along the sandy bottom rather than stepping down—when wading in shallow surf to alert buried rays to swim away. If stung, soak the wound in hot water (around 45°C / 113°F) and seek urgent medical care for wound cleaning and tetanus prophylaxis.
+
