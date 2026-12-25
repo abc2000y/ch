@@ -1081,7 +1081,7 @@
                     <button id="guestLoginBtn" type="button" class="auth-secondary-btn">Guest Login</button>
                 </div>
 
-                <div id="localAccountStatus" class="auth-status-msg" aria-live="polite">请登录或注册；游客点击 Guest Login 可试玩 (不排名)。</div>
+                <div id="localAccountStatus" class="auth-status-msg" aria-live="polite"></div>
             </section>
 
             <!-- 独立注册页面：注册信息不放在登录首页 -->
@@ -1107,7 +1107,7 @@
                 <div class="auth-sub-btn-row">
                     <button id="registerBackBtn" type="button" class="auth-secondary-btn">返回登录</button>
                 </div>
-                <div id="registerStatus" class="auth-status-msg" aria-live="polite">用户名 2–20 位；密码 4–64 位。</div>
+                <div id="registerStatus" class="auth-status-msg" aria-live="polite"></div>
             </section>
 
             <!-- 界面2：游戏主菜单 (对应 play.png：开始游戏 / 帮助选项 / 设置选项 / 设计团队) -->
@@ -1127,7 +1127,7 @@
             <!-- 界面3：远海垂钓·荣誉榜 & 关卡出发 (对应 游戏菜单1.png：返回 / 继续) -->
             <section id="honorBoardView" class="honor-launch-panel" aria-label="Honor leaderboard and stage launch" hidden>
                 <div class="cover-board-title">🏆 远海垂钓 · 荣誉榜</div>
-                <div class="cover-board-subtitle">TOP 6 · 挑战高手，冲击第一名！</div>
+                <div class="cover-board-subtitle">TOP 6</div>
                 <ol id="localLeaderboard" class="local-leaderboard"></ol>
 				<!-- 
                 <div class="honor-stage-wrap">
@@ -1138,11 +1138,11 @@
                 <div class="recode-ini-bar" aria-label="recode.ini persistence controls">
                     <div class="recode-ini-actions">
                         <button id="recodeBindBtn" type="button" class="recode-ini-btn">绑定recode.ini</button>
-                        <button id="recodeSaveBtn" type="button" class="recode-ini-btn">保存/导出recode.ini</button>
+                        <button id="recodeSaveBtn" type="button" class="recode-ini-btn">导出recode.ini</button>
                         <button id="recodeImportBtn" type="button" class="recode-ini-btn">导入recode.ini</button>
                         <input id="recodeFileInput" type="file" accept=".ini,.txt" hidden>
                     </div>
-                    <div id="recodeIniStatus" class="recode-ini-status">未绑定本地recode.ini(Edge支持直接覆写,其余支持导出/导入)</div>
+                    <div id="recodeIniStatus" class="recode-ini-status"></div>
                 </div>
 
                 <div class="honor-nav-row">
@@ -1171,7 +1171,7 @@
 
     <div class="top-hint">
         <div class="badge"><span class="badge-dot"></span><span id="badgeText">Row Against Waves · Deep Sea Fishing</span></div>
-        <p id="hintSubText" class="hint-sub">Drag boat to dodge rocks · Click fish to strike with Harpoon / Net · Hit target score &amp; survive days to clear</p>
+        <p id="hintSubText" class="hint-sub">Drag boat · Click fish</p>
     </div>
 
     <div class="top-right-score">
@@ -1206,10 +1206,10 @@
             <button id="helpCloseBtn" type="button">Close ✕</button>
         </div>
         <div class="help-rules">
-            <div id="ruleDodgeText"><strong>⛵ Dodge Rocks &amp; Summer Lightning:</strong> Drag your boat (or use Arrow keys / WASD) to avoid rocks. In summer, watch for the lightning warning and move away before the strike.</div>
-            <div id="ruleNetText"><strong>🔱 Harpoon &amp; 🕸️ Net:</strong> Fishing gear changes as the voyage moves through the seasons. Follow the gear indicator above the sea.</div>
-            <div id="ruleScoreText"><strong>🐟 Fish Points:</strong> Small (#1–4) = <strong>1 pt</strong>, Medium (#5–8) = <strong>2 pts</strong>, Large (#9–12) = <strong>4 pts</strong> (leaping fish: 5–8 pts). In winter, protected fish deduct points, non-edible fish grant +1 pt, and edible fish award standard points.</div>
-            <div id="rulePortText"><strong>⚓ Dock &amp; Upgrade:</strong> Reach the seasonal score target and survive the weather to continue the same voyage into the next season. Boats can upgrade as your score grows.</div>
+            <div id="ruleDodgeText"><strong>⛵ Controls:</strong> Drag boat or Arrow keys / WASD.</div>
+            <div id="ruleNetText"><strong>🔱 Fishing:</strong> Click fish to catch.</div>
+            <div id="ruleScoreText"><strong>🐟 Points:</strong> Small 1 / Medium 2 / Large 4.</div>
+            <div id="rulePortText" hidden></div>
         </div>
     </div>
 
@@ -1267,7 +1267,7 @@
             </div>
         </div>
         <div class="hud-group">
-            <span id="waveLabelText" class="hud-label">Sea Conditions (Change with the seasons)</span>
+            <span id="waveLabelText" class="hud-label">Sea Conditions</span>
             <div class="seg-group" id="waveGroup">
                 <button type="button" data-wave="calm" class="seg-btn wave-btn active">Light</button>
                 <button type="button" data-wave="choppy" class="seg-btn wave-btn">Choppy</button>
@@ -1322,7 +1322,7 @@
             </div>
             <section id="roundRecordPanel" class="round-record-panel" hidden>
                 <div class="round-record-title">🏆 记录成绩 · 冲击 TOP 6</div>
-                <div id="roundRecordNote" class="round-record-note">登录用户可以保存本次成绩；游客成绩不会记录。</div>
+                <div id="roundRecordNote" class="round-record-note"></div>
                 <button id="recordScoreBtn" type="button" class="record-score-btn">⭐ 记录本次成绩</button>
             </section>
             <div class="round-btn-row">
@@ -1575,12 +1575,12 @@
                     langVal: 'English',
                     portraitTip: 'Please rotate your device to landscape for the best experience',
                     startGamePrefix: '▶ Start Game',
-                    tipUnlock1: 'Begin one continuous voyage through spring, summer, autumn and winter.',
+                    tipUnlock1: '',
                     tipUnlock2: 'The voyage continues through the changing seasons.',
                     tipUnlock3: 'The voyage continues through the changing seasons.',
                     tipUnlockAll: 'One complete voyage · Spring → Summer → Autumn → Winter',
                     badgeText: 'Row Against Waves · Deep Sea Fishing',
-                    hintSubText: 'Drag boat to dodge rocks · Click fish to strike with Harpoon / Net · Hit target score & survive days to clear',
+                    hintSubText: 'Drag boat · Click fish',
                     scorePrefix: '🎣 Score',
                     caughtFormat: (n) => `Caught ${n}`,
                     dayFormat: (cur, total) => `Day ${cur} / ${total}`,
@@ -1594,10 +1594,10 @@
                     topExitBtn: '🏠 Cover',
                     helpTitleText: '📖 How to Play & Controls',
                     helpCloseBtn: 'Close ✕',
-                    ruleDodgeText: '<strong>⛵ Dodge Rocks &amp; Summer Lightning:</strong> Drag your boat (or use Arrow keys / WASD) to avoid rocks. In summer, watch for the lightning warning and move away before the strike.',
-                    ruleNetText: '<strong>🔱 Harpoon &amp; 🕸️ Net:</strong> Fishing gear changes as the voyage moves through the seasons. Follow the gear indicator above the sea.',
-                    ruleScoreText: '<strong>🐟 Fish Points:</strong> Small (#1–4) = <strong>1 pt</strong>, Medium (#5–8) = <strong>2 pts</strong>, Large (#9–12) = <strong>4 pts</strong> (leaping fish: 5–8 pts). In winter, protected fish deduct points, non-edible fish grant +1 pt, and edible fish award standard points. Each season has its own score target.',
-                    rulePortText: '<strong>⚓ Seasonal Harbor:</strong> Reach the seasonal score target and survive the weather to continue the same voyage into the next season. Boats can upgrade as your score grows.',
+                    ruleDodgeText: '<strong>⛵ Controls:</strong> Drag boat or Arrow keys / WASD.',
+                    ruleNetText: '<strong>🔱 Fishing:</strong> Click fish to catch.',
+                    ruleScoreText: '<strong>🐟 Points:</strong> Small 1 / Medium 2 / Large 4.',
+                    rulePortText: '',
                     musicLabelText: '🎵 Background Music',
                     musicOnText: 'Music On',
                     musicOffText: 'Music Off',
@@ -1609,7 +1609,7 @@
                     moodSunset: 'Sunset',
                     moodDaylight: 'Daylight',
                     moodMoonlight: 'Moonlight',
-                    waveLabelText: 'Sea Conditions (Change with the seasons)',
+                    waveLabelText: 'Sea Conditions',
                     waveCalm: 'Light',
                     waveChoppy: 'Choppy',
                     waveStormy: 'Heavy',
@@ -1624,11 +1624,11 @@
                     finalScoreLabel: 'Total Score',
                     finalFishLabel: 'Total Caught',
                     modalExitBtn: 'Cover',
-                    crashBadge: 'Voyage Interrupted (No Boat Upgrade)',
+                    crashBadge: 'Voyage Interrupted',
                     crashTitle: 'Hit a Rock!',
                     whaleCrashTitle: 'You Hit a Whale!',
-                    whaleCrashDesc: (day, stgName, waveName) => `A whale collision ended your voyage on Day ${day} in ${stgName} (${waveName}).`,
-                    crashDesc: (day, stgName, waveName) => `Crashed on Day ${day} in ${stgName} (${waveName}). Click fish thumbnails on the sides to view conservation info.`,
+                    whaleCrashDesc: (day, stgName, waveName) => `${stgName} · Day ${day}`,
+                    crashDesc: (day, stgName, waveName) => `${stgName} · Day ${day}`,
                     crashRestartBtn: 'Restart the Voyage',
                     shortScoreBadge: (stgName) => `Season Target Not Reached · ${stgName}`,
                     shortScoreTitle: 'Season Target Not Reached!',
@@ -1689,12 +1689,12 @@
                     langVal: '中文',
                     portraitTip: '请将设备旋转至横屏以获得最佳体验',
                     startGamePrefix: '▶ 开始航行',
-                    tipUnlock1: '一次完整的远海航行，依次经历春、夏、秋、冬。',
+                    tipUnlock1: '',
                     tipUnlock2: '航程继续，海况将随季节变化。',
                     tipUnlock3: '航程继续，海况将随季节变化。',
                     tipUnlockAll: '完整航程 · 春 → 夏 → 秋 → 冬',
                     badgeText: '逆浪划行 · 深海捕鱼',
-                    hintSubText: '拖动船只躲避礁石 · 点击鱼群使用鱼叉/鱼网捕鱼 · 达成分数与天数即可通关',
+                    hintSubText: '拖动船只 · 点击捕鱼',
                     scorePrefix: '🎣 积分',
                     caughtFormat: (n) => `已捕 ${n} 条`,
                     dayFormat: (cur, total) => `第 ${cur} / ${total} 天`,
@@ -1708,10 +1708,10 @@
                     topExitBtn: '🏠 封面',
                     helpTitleText: '📖 玩法说明与设置',
                     helpCloseBtn: '关闭 ✕',
-                    ruleDodgeText: '<strong>⛵ 躲避礁石与夏季雷电：</strong>拖动船只（或使用方向键 / WASD）躲避礁石。夏季雷暴来临时，留意闪电预警，及时移动小船；连续遭到两次雷击将导致航行结束。',
-                    ruleNetText: '<strong>🔱 鱼叉与 🕸️ 鱼网：</strong>随着四季航程推进，捕鱼工具会按季节自动变化，请留意海面上方的工具提示。',
-                    ruleScoreText: '<strong>🐟 鱼获分值：</strong>小鱼（#1–4）= <strong>1 分</strong>，中型（#5–8）= <strong>2 分</strong>，大型（#9–12）= <strong>4 分</strong>（跃起鱼 5–8 分）。冬季生态考验中，捕获受保护鱼会扣分，无食用价值鱼加 1 分，可食用鱼按正常分值计分。每个季节都有对应的积分目标。',
-                    rulePortText: '<strong>⚓ 四季航程：</strong>达到当季积分目标并安全度过天气考验，即可继续同一段航程，驶向下一个季节。积分达到条件还可升级船只。',
+                    ruleDodgeText: '<strong>⛵ 操作：</strong>拖动船只或使用方向键 / WASD。',
+                    ruleNetText: '<strong>🔱 捕鱼：</strong>点击鱼群使用鱼叉或鱼网捕获。',
+                    ruleScoreText: '<strong>🐟 分值：</strong>小鱼 1 / 中型 2 / 大型 4。',
+                    rulePortText: '',
                     musicLabelText: '🎵 背景音乐',
                     musicOnText: '音乐：开',
                     musicOffText: '音乐：关',
@@ -1723,7 +1723,7 @@
                     moodSunset: '落日',
                     moodDaylight: '白昼',
                     moodMoonlight: '月夜',
-                    waveLabelText: '海况（随季节变化）',
+                    waveLabelText: '海况',
                     waveCalm: '微浪',
                     waveChoppy: '浪涌',
                     waveStormy: '巨浪',
@@ -1738,11 +1738,11 @@
                     finalScoreLabel: '最终积分',
                     finalFishLabel: '捕获总数',
                     modalExitBtn: '回封面',
-                    crashBadge: '航程中断 · 未能安全返航（无船只升级）',
+                    crashBadge: '航程中断',
                     crashTitle: '撞上礁石了！',
                     whaleCrashTitle: '撞到鲸鱼了！',
-                    whaleCrashDesc: (day, stgName, waveName) => `在${stgName}（${waveName}）第 ${day} 天撞到了鲸鱼！本局结束。`,
-                    crashDesc: (day, stgName, waveName) => `在${stgName}（${waveName}）第 ${day} 天撞礁。点击两侧鱼获缩略图可查看生态与保护说明。`,
+                    whaleCrashDesc: (day, stgName, waveName) => `${stgName} · 第 ${day} 天`,
+                    crashDesc: (day, stgName, waveName) => `${stgName} · 第 ${day} 天`,
                     crashRestartBtn: '重新开始航程',
                     shortScoreBadge: (stgName) => `当季积分不足 · ${stgName}`,
                     shortScoreTitle: '当季积分尚未达标！',
@@ -3173,7 +3173,7 @@
                     roundTitleEl.textContent = hitWhale ? loc.whaleCrashTitle : (hitLightning ? (state.uiLang === 'zh' ? '遭到雷击，船只严重受损！' : 'Lightning struck your boat!') : loc.crashTitle);
                     roundDescEl.textContent = hitWhale
                         ? loc.whaleCrashDesc(completedDays, stgMeta.name, stgMeta.waveName)
-                        : (hitLightning ? (state.uiLang === 'zh' ? '夏季风暴中，小船连续遭到两次雷击，无法继续航行。' : 'Your boat was struck twice during the summer storm and can no longer continue.') : loc.crashDesc(completedDays, stgMeta.name, stgMeta.waveName));
+                        : (hitLightning ? '' : loc.crashDesc(completedDays, stgMeta.name, stgMeta.waveName));
                     restartRoundBtn.textContent = loc.crashRestartBtn;
                     return;
                 }
@@ -3191,8 +3191,8 @@
 
                 const curBoat = VESSEL_TIERS[state.vesselTier] || VESSEL_TIERS[0];
                 const upgradeTip = (state.uiLang === 'zh')
-                    ? `第 ${state.voyageRound || 1} 轮航程 · 本轮使用 ${curBoat.name}；船型按轮次更换，不再按积分升级。`
-                    : `Voyage round ${state.voyageRound || 1} · ${curBoat.name}; boats change by round, not score.`;
+                    ? `第 ${state.voyageRound || 1} 轮 · ${curBoat.name}`
+                    : `Round ${state.voyageRound || 1} · ${curBoat.name}`;
 
                 if (state.endReason === 'level_up') {
                     const nextMeta = getLocalizedStageMeta(state.levelIndex + 1);
@@ -3848,7 +3848,7 @@
                     a.href = url; a.download = 'recode.ini';
                     document.body.appendChild(a); a.click(); a.remove();
                     setTimeout(() => URL.revokeObjectURL(url), 1000);
-                    setRecodeStatus('已导出 recode.ini（非 Edge 或未绑定文件句柄时的兜底下载）');
+                    setRecodeStatus('已导出 recode.ini');
                     return true;
                 }
                 return false;
@@ -4109,7 +4109,7 @@
                 e.preventDefault(); e.stopPropagation();
                 setAuthMode('login');
                 setCoverStep('register');
-                if (registerStatusEl) { registerStatusEl.textContent = '填写用户名、密码和确认密码；密保口令可选。'; registerStatusEl.style.color = '#bae6fd'; }
+                if (registerStatusEl) { registerStatusEl.textContent = ''; registerStatusEl.style.color = '#bae6fd'; }
             });
             registerSubmitBtn.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); handleRegisterSubmit(); });
             [registerUsernameInput, registerPasswordInput, registerConfirmPasswordInput, registerSecurityHintInput].forEach(inp => {
@@ -4128,7 +4128,7 @@
                 e.preventDefault(); e.stopPropagation();
                 activeLocalScoreUser = '';
                 isGuestSession = true;
-                setLocalAccountStatus('已进入游客模式：可完整游玩，但成绩不计入荣誉榜。');
+                setLocalAccountStatus('');
                 refreshLocalAccountUI();
                 setCoverStep('menu');
             });
@@ -4138,7 +4138,7 @@
                 activeLocalScoreUser = '';
                 isGuestSession = false;
                 setAuthMode('login');
-                setLocalAccountStatus('已退出当前身份，请重新登录或选择 Guest Login。');
+                setLocalAccountStatus('');
                 refreshLocalAccountUI();
                 setCoverStep('auth');
             });
@@ -4212,12 +4212,8 @@
                 }
                 if (recordScoreBtn) recordScoreBtn.disabled = currentRunScoreRecorded;
                 if (roundRecordNoteEl) roundRecordNoteEl.textContent = activeLocalScoreUser
-                    ? (isZh
-                        ? `当前玩家：${activeLocalScoreUser}。点击下方按钮将本次成绩保存至荣誉榜 TOP 6。`
-                        : `Player: ${activeLocalScoreUser}. Click below to save this score to the TOP 6 Honor Board.`)
-                    : (isZh
-                        ? '游客模式：本次成绩不会保存。返回封面注册或登录后即可参与荣誉榜排名。'
-                        : 'Guest mode: scores are not saved. Register or log in on the cover screen to rank.');
+                    ? (isZh ? `当前玩家：${activeLocalScoreUser}` : `Player: ${activeLocalScoreUser}`)
+                    : '';
                 renderLocalLeaderboard();
             }
             recordScoreBtn.addEventListener('click', async (e) => {
@@ -4232,7 +4228,7 @@
                 if (!activeLocalScoreUser) {
                     guestSessionScores.push(entry);
                     currentRunScoreRecorded = true;
-                    if (roundRecordNoteEl) roundRecordNoteEl.textContent = '游客成绩已加入当前会话排行榜（刷新/退出后自动清空，不写 recode.ini）。';
+                    if (roundRecordNoteEl) roundRecordNoteEl.textContent = '游客成绩仅限本局。';
                     refreshLocalAccountUI();
                     return;
                 }
@@ -4541,7 +4537,7 @@
                 const boardTitleEl = document.querySelector('.cover-board-title');
                 const boardSubEl = document.querySelector('.cover-board-subtitle');
                 if (boardTitleEl) boardTitleEl.textContent = isZh ? '🏆 远海垂钓 · 荣誉榜' : '🏆 Deep Sea Fishing · Honor Board';
-                if (boardSubEl) boardSubEl.textContent = isZh ? 'TOP 6 · 挑战高手，冲击第一名！' : 'TOP 6 · Challenge the best and claim #1!';
+                if (boardSubEl) boardSubEl.textContent = 'TOP 6';
                 if (honorBackBtn) honorBackBtn.textContent = isZh ? '返 回' : 'Back';
                 if (coverStartBtn) coverStartBtn.textContent = isZh ? '继 续' : 'Launch';
                 const recTitleEl = document.querySelector('.round-record-title');
