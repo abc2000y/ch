@@ -731,13 +731,18 @@
         .round-badge.win { background: rgba(16, 185, 129, 0.25); color: #6ee7b7; }
         .round-title { font-size: 20px; font-weight: 800; margin-bottom: 6px; }
         .round-desc { font-size: 12px; color: rgba(226, 232, 240, 0.9); line-height: 1.45; margin-bottom: 12px; }
-        .poison-fish-details { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:8px 0 13px; max-height:38vh; overflow-y:auto; text-align:left; }
-        .poison-fish-card { min-width:0; padding:8px; border:1px solid rgba(244,114,182,.38); border-radius:10px; background:rgba(190,24,93,.12); }
-        .poison-fish-card img { display:block; width:100%; height:72px; object-fit:contain; margin:0 auto 5px; }
-        .poison-fish-name { color:#fda4af; font-size:12px; font-weight:800; margin-bottom:3px; }
+        .poison-fish-details { display:block; margin:7px 0 10px; text-align:left; }
+        .poison-fish-picker { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+        .poison-fish-card { min-width:0; padding:6px 8px; border:1px solid rgba(244,114,182,.38); border-radius:10px; background:rgba(190,24,93,.12); cursor:pointer; text-align:center; color:#fda4af; }
+        .poison-fish-card.selected { border-color:#f9a8d4; background:rgba(190,24,93,.28); box-shadow:0 0 0 1px rgba(249,168,212,.22); }
+        .poison-fish-card img { display:block; width:100%; height:66px; object-fit:contain; margin:0 auto 3px; pointer-events:none; }
+        .poison-fish-name { color:#fda4af; font-size:11px; font-weight:800; margin:0; }
+        .poison-fish-prompt { color:rgba(255,255,255,.72); font-size:10px; margin-top:2px; }
+        .poison-fish-expanded { margin-top:7px; padding:8px 10px; border:1px solid rgba(244,114,182,.35); border-radius:9px; background:rgba(190,24,93,.13); max-height:22vh; overflow-y:auto; text-align:left; }
+        .poison-fish-expanded .poison-fish-name { font-size:12px; margin-bottom:4px; }
         .poison-fish-tox { color:#fcd34d; font-size:11px; font-weight:700; margin-bottom:4px; white-space:pre-wrap; overflow-wrap:anywhere; }
         .poison-fish-info { color:rgba(255,255,255,.88); font-size:10.5px; line-height:1.42; white-space:pre-wrap; overflow-wrap:anywhere; }
-        @media (max-width:420px) { .poison-fish-details { gap:5px; } .poison-fish-card { padding:6px; } .poison-fish-card img { height:58px; } }
+        @media (max-width:420px) { .poison-fish-picker { gap:5px; } .poison-fish-card { padding:5px; } .poison-fish-card img { height:54px; } .poison-fish-expanded { max-height:20vh; } }
         .round-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 14px; }
         .stat-box { padding: 8px; border-radius: 12px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.14); }
         .stat-label { font-size: 11px; color: rgba(255, 255, 255, 0.72); margin-bottom: 3px; }
@@ -1304,7 +1309,7 @@
                 <div style="font-size:12px;font-weight:800;color:#fde68a;margin-bottom:6px;text-align:center;">🏆 积分榜 · TOP 6</div>
                 <ol id="roundLeaderboardList" class="local-leaderboard"></ol>
             </div>
-            <div class="round-stats">
+            <div class="round-stats" hidden>
                 <div class="stat-box">
                     <div id="finalScoreLabel" class="stat-label">Total Score</div>
                     <div id="finalScoreVal" class="stat-value">0</div>
@@ -3061,6 +3066,7 @@
                 return fallback;
             }
 
+            let selectedPoisonDetailIndex = -1;
             function renderPoisonFishDetails() {
                 if (!poisonFishDetailsEl) return;
                 poisonFishDetailsEl.replaceChildren();
@@ -3068,34 +3074,54 @@
                 poisonFishDetailsEl.hidden = state.endReason !== 'poison_crash' || records.length === 0;
                 if (poisonFishDetailsEl.hidden) return;
                 const zh = state.uiLang === 'zh';
+                const picker = document.createElement('div');
+                picker.className = 'poison-fish-picker';
+
                 records.forEach((record, idx) => {
-                    const card = document.createElement('div');
-                    card.className = 'poison-fish-card';
-                    card.style.cursor = 'pointer';
-                    card.title = zh ? '点击查看详细档案' : 'Click to view full details';
+                    const card = document.createElement('button');
+                    card.type = 'button';
+                    card.className = 'poison-fish-card' + (selectedPoisonDetailIndex === idx ? ' selected' : '');
+                    card.title = zh ? '点击查看这条鱼的详细资料' : 'Click to view this fish details';
                     const img = document.createElement('img');
                     img.alt = record.info?.name || (zh ? '有毒鱼' : 'Poisonous fish');
                     img.src = record.species?.img?.src || record.species?.imgSrc || '';
                     const name = document.createElement('div');
                     name.className = 'poison-fish-name';
-                    name.textContent = `${zh ? `第${idx + 1}次：` : `#${idx + 1}: `}${record.info?.name || (zh ? '有毒鱼' : 'Poisonous Fish')} ›`;
+                    name.textContent = `${zh ? `第${idx + 1}条有毒鱼` : `Poisonous Fish #${idx + 1}`}`;
+                    const prompt = document.createElement('div');
+                    prompt.className = 'poison-fish-prompt';
+                    prompt.textContent = zh ? '点击查看详情' : 'Tap to view details';
+                    card.append(img, name, prompt);
+                    card.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        selectedPoisonDetailIndex = selectedPoisonDetailIndex === idx ? -1 : idx;
+                        renderPoisonFishDetails();
+                    });
+                    picker.append(card);
+                });
+                poisonFishDetailsEl.append(picker);
+
+                if (selectedPoisonDetailIndex >= 0 && records[selectedPoisonDetailIndex]) {
+                    const record = records[selectedPoisonDetailIndex];
+                    const panel = document.createElement('div');
+                    panel.className = 'poison-fish-expanded';
+                    const name = document.createElement('div');
+                    name.className = 'poison-fish-name';
+                    name.textContent = record.info?.name || (zh ? '有毒鱼' : 'Poisonous Fish');
                     const tox = document.createElement('div');
                     tox.className = 'poison-fish-tox';
-                    tox.textContent = `${zh ? '中毒原因：' : 'Poisoning Cause: '}${record.info?.toxicity || ''}`;
+                    tox.textContent = `${zh ? '中毒原因：' : 'Poisoning Cause: '}${record.info?.toxicity || (zh ? '资料读取中…' : 'Loading details…')}`;
                     const detail = document.createElement('div');
                     detail.className = 'poison-fish-info';
                     detail.textContent = record.info?.detail || '';
-                    card.append(img, name, tox, detail);
-                    card.addEventListener('click', (e) => {
-                        e.stopPropagation();
-                        openFishDetailModal(record.species);
-                    });
-                    poisonFishDetailsEl.append(card);
-                });
+                    panel.append(name, tox, detail);
+                    poisonFishDetailsEl.append(panel);
+                }
             }
 
             function refreshRoundSummaryText() {
                 if (!state.roundEnded) return;
+                roundDescEl.hidden = false;
                 const loc = t();
                 const stgMeta = getLocalizedStageMeta(state.levelIndex);
                 const completedDays = Math.min(state.daysPerRound, Math.floor(state.celestialClock / DAY_CYCLE_SECONDS) + 1);
@@ -3131,9 +3157,9 @@
                     roundBadgeEl.textContent = zh ? '☠ 累计捕到有毒鱼 2 次 · 游戏结束' : '☠ Poisonous Fish ×2 · Game Over';
                     roundBadgeEl.className = 'round-badge crash';
                     roundTitleEl.textContent = zh ? '二次捕到有毒鱼，航行结束！' : 'Caught Poisonous Fish Twice — Voyage Ended!';
-                    roundDescEl.textContent = zh
-                        ? '你已累计捕到 2 条有毒鱼（同种或不同种均计入）。以下为相关有毒鱼的中毒原因与档案信息：'
-                        : 'You caught poisonous fish twice (same or different species). Poisoning causes and species details:';
+                    // 顶部标题已说明二次中毒，隐藏重复说明，给鱼图和继续按钮留出空间。
+                    roundDescEl.textContent = '';
+                    roundDescEl.hidden = true;
                     restartRoundBtn.textContent = zh ? '游戏结束 · 重新开始航程' : 'Game Over · Restart the Voyage';
                     return;
                 }
@@ -3220,6 +3246,7 @@
                 summerStorm.hitCount = 0;
                 state.poisonCaught = 0;
                 state.poisonCaughtFish = [];
+                selectedPoisonDetailIndex = -1;
                 syncPoisonCountHud();
                 state.draggingBoat = false;
                 state.isBoosting = false;
@@ -4622,6 +4649,7 @@
                 state.caughtCount = 0;
                 state.poisonCaught = 0;
                 state.poisonCaughtFish = [];
+                selectedPoisonDetailIndex = -1;
                 state.caughtSpeciesMap = {};
                 state.voyageRound = 1; state.vesselTier = 0;
                 state.celestialClock = 0;
@@ -4675,6 +4703,7 @@
                     // 进港后清除单次雷击与单次中毒计数
                     state.poisonCaught = 0;
                     state.poisonCaughtFish = [];
+                selectedPoisonDetailIndex = -1;
                     syncPoisonCountHud();
                     resetSummerStorm();
                     if (state.levelIndex === 3) resetWinterStorm();
