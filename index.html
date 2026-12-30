@@ -536,7 +536,8 @@
             cursor: pointer;
         }
 
-        .round-record-panel { margin:12px 0; padding:10px; border:2px solid rgba(251,191,36,.82); border-radius:13px; background:linear-gradient(145deg,rgba(120,75,10,.32),rgba(8,24,43,.92)); }
+        .round-record-panel { margin:12px 0; padding:10px; border:2px solid rgba(251,191,36,.82); border-radius:13px; background:linear-gradient(145deg,rgba(120,75,10,.32),rgba(8,24,43,.92)); } 
+		.round-badge:empty, .round-desc:empty, .round-record-title:empty, .round-record-note:empty, .cover-board-subtitle:empty { display: none !important; }
         .round-record-title { color:#fde68a; font-weight:900; font-size:15px; margin-bottom:5px; }
         .round-record-note { color:#cbd5e1; font-size:10px; margin-bottom:7px; }
         .record-score-btn { width:100%; padding:10px; border:0; border-radius:9px; color:#1f2937; background:linear-gradient(90deg,#fbbf24,#fde68a); font-size:14px; font-weight:900; cursor:pointer; }
@@ -1025,12 +1026,12 @@
 <body class="at-cover">
     <div id="startupLoader" role="status" aria-live="polite">
         <div class="startup-panel">
-            <div class="startup-title">远海垂钓</div>
-            <div class="startup-subtitle">RIDE THE WAVES · DEEP SEA FISHING</div>
-            <div class="startup-status" id="startupStatus">Loading game resources… / 正在加载游戏资源…</div>
+            <div class="startup-title" id="startupTitle">Ride the Waves</div>
+            <div class="startup-subtitle" id="startupSubtitle">DEEP SEA FISHING · FOUR SEASONS VOYAGE</div>
+            <div class="startup-status" id="startupStatus">Loading game resources…</div>
             <div class="startup-progress-track"><div id="startupProgressBar"></div></div>
             <div class="startup-progress-meta">
-                <span id="startupProgressText">Preparing… / 准备中</span>
+                <span id="startupProgressText">Preparing…</span>
                 <span id="startupPercent">0%</span>
             </div>
             <!-- <div class="startup-credit">Version: V1.00 | Author: Frank · 版本：V1.00 | 作者：方达</div> -->
@@ -1127,7 +1128,7 @@
             <!-- 界面3：远海垂钓·荣誉榜 & 关卡出发 (对应 游戏菜单1.png：返回 / 继续) -->
             <section id="honorBoardView" class="honor-launch-panel" aria-label="Honor leaderboard and stage launch" hidden>
                 <div class="cover-board-title">🏆 远海垂钓 · 荣誉榜</div>
-                <div class="cover-board-subtitle">TOP 6 · 挑战高手，冲击第一名！</div>
+                <div class="cover-board-subtitle" hidden></div>
                 <ol id="localLeaderboard" class="local-leaderboard"></ol>
 				<!-- 
                 <div class="honor-stage-wrap">
@@ -1138,11 +1139,11 @@
                 <div class="recode-ini-bar" aria-label="recode.ini persistence controls">
                     <div class="recode-ini-actions">
                         <button id="recodeBindBtn" type="button" class="recode-ini-btn">绑定recode.ini</button>
-                        <button id="recodeSaveBtn" type="button" class="recode-ini-btn">保存/导出recode.ini</button>
+                        <button id="recodeSaveBtn" type="button" class="recode-ini-btn">导出recode.ini</button>
                         <button id="recodeImportBtn" type="button" class="recode-ini-btn">导入recode.ini</button>
                         <input id="recodeFileInput" type="file" accept=".ini,.txt" hidden>
                     </div>
-                    <div id="recodeIniStatus" class="recode-ini-status">未绑定本地recode.ini(Edge支持直接覆写,其余支持导出/导入)</div>
+                    <div id="recodeIniStatus" class="recode-ini-status"></div>
                 </div>
 
                 <div class="honor-nav-row">
@@ -1321,8 +1322,8 @@
                 </div>
             </div>
             <section id="roundRecordPanel" class="round-record-panel" hidden>
-                <div class="round-record-title">🏆 记录成绩 · 冲击 TOP 6</div>
-                <div id="roundRecordNote" class="round-record-note">登录用户可以保存本次成绩；游客成绩不会记录。</div>
+                <div class="round-record-title" hidden></div>
+                <div id="roundRecordNote" class="round-record-note" hidden></div>
                 <button id="recordScoreBtn" type="button" class="record-score-btn">⭐ 记录本次成绩</button>
             </section>
             <div class="round-btn-row">
@@ -1404,6 +1405,17 @@
             const startupProgressTextEl = document.getElementById('startupProgressText');
             const startupPercentEl = document.getElementById('startupPercent');
             const startupImageTasks = [];
+            // The startup preloader runs before the main game state is initialized.
+            // Read the saved language here to avoid accessing the later `state` binding.
+            let startupUiLang = 'en';
+            try {
+                const savedStartupLang = localStorage.getItem('ocean_hunting_ui_lang');
+                if (savedStartupLang === 'zh' || savedStartupLang === 'en') startupUiLang = savedStartupLang;
+            } catch (_) {}
+            const startupTitleInitialEl = document.getElementById('startupTitle');
+            const startupSubtitleInitialEl = document.getElementById('startupSubtitle');
+            if (startupTitleInitialEl) startupTitleInitialEl.textContent = startupUiLang === 'zh' ? '远海垂钓' : 'Ride the Waves';
+            if (startupSubtitleInitialEl) startupSubtitleInitialEl.textContent = startupUiLang === 'zh' ? '四季远海航程' : 'DEEP SEA FISHING · FOUR SEASONS VOYAGE';
             let startupImageTotal = 0;
             let startupImageDone = 0;
             let startupImageFailed = 0;
@@ -1416,12 +1428,17 @@
                 startupPercentShown = final ? 100 : Math.max(startupPercentShown, Math.min(99, raw));
                 startupProgressBarEl.style.width = `${startupPercentShown}%`;
                 startupPercentEl.textContent = `${startupPercentShown}%`;
+                const isZh = startupUiLang === 'zh';
                 startupProgressTextEl.textContent = startupImageTotal
-                    ? `${Math.min(startupImageDone, startupImageTotal)} / ${startupImageTotal} assets · 项资源`
-                    : 'Preparing assets… · 正在准备资源…';
+                    ? (isZh
+                        ? `${Math.min(startupImageDone, startupImageTotal)} / ${startupImageTotal} 项资源`
+                        : `${Math.min(startupImageDone, startupImageTotal)} / ${startupImageTotal} assets`)
+                    : (isZh ? '正在准备资源…' : 'Preparing assets…');
                 startupStatusEl.textContent = final
-                    ? (startupImageFailed ? 'Resources ready (some fallback images used) · 资源准备完成（部分图片使用备用显示）' : 'All resources ready. Enjoy your voyage! · 资源准备完成，祝你航行愉快！')
-                    : 'Loading game images… · 正在加载游戏图片资源…';
+                    ? (startupImageFailed
+                        ? (isZh ? '资源准备完成（部分图片使用备用显示）' : 'Resources ready (some fallback images used)')
+                        : (isZh ? '资源准备完成，祝你航行愉快！' : 'All resources ready. Enjoy your voyage!'))
+                    : (isZh ? '正在加载游戏图片资源…' : 'Loading game images…');
             }
 
             function trackStartupImage(img, src, onLoad, onError) {
@@ -1624,11 +1641,11 @@
                     finalScoreLabel: 'Total Score',
                     finalFishLabel: 'Total Caught',
                     modalExitBtn: 'Cover',
-                    crashBadge: 'Voyage Interrupted (No Boat Upgrade)',
+                    crashBadge: '',
                     crashTitle: 'Hit a Rock!',
                     whaleCrashTitle: 'You Hit a Whale!',
-                    whaleCrashDesc: (day, stgName, waveName) => `A whale collision ended your voyage on Day ${day} in ${stgName} (${waveName}).`,
-                    crashDesc: (day, stgName, waveName) => `Crashed on Day ${day} in ${stgName} (${waveName}). Click fish thumbnails on the sides to view conservation info.`,
+                    whaleCrashDesc: () => '',
+                    crashDesc: () => '',
                     crashRestartBtn: 'Restart the Voyage',
                     shortScoreBadge: (stgName) => `Season Target Not Reached · ${stgName}`,
                     shortScoreTitle: 'Season Target Not Reached!',
@@ -1637,9 +1654,9 @@
                     upgradeTipYes: (icon, name) => `🎉 Season complete! Continue the voyage aboard ${icon} ${name}.`,
                     upgradeTipNeed: (score, need, name) => `Current ${score} pts (${need} pts needed for ${name}) — boat stays the same.`,
                     upgradeTipMax: (icon, name) => `Already commanding top-tier ${icon} ${name}.`,
-                    levelUpBadge: (stgName, days, waveName) => `⚓ Seasonal harbor · ${stgName} complete (${days}d)`,
+                    levelUpBadge: () => '',
                     levelUpTitle: (nextName, nextWave) => `The voyage continues · ${nextName}`,
-                    levelUpDesc: (nextWave, tip) => `Next season: ${nextWave}. ${tip}`,
+                    levelUpDesc: () => '',
                     levelUpBtn: (nextName, nextWave) => `Continue voyage · ${nextName}`,
                     victoryBadge: '⚓ Returned to Port · Four Seasons Completed!',
                     victoryTitle: '🏆 The Four-Season Voyage Is Complete!',
@@ -1738,11 +1755,11 @@
                     finalScoreLabel: '最终积分',
                     finalFishLabel: '捕获总数',
                     modalExitBtn: '回封面',
-                    crashBadge: '航程中断 · 未能安全返航（无船只升级）',
+                    crashBadge: '',
                     crashTitle: '撞上礁石了！',
                     whaleCrashTitle: '撞到鲸鱼了！',
-                    whaleCrashDesc: (day, stgName, waveName) => `在${stgName}（${waveName}）第 ${day} 天撞到了鲸鱼！本局结束。`,
-                    crashDesc: (day, stgName, waveName) => `在${stgName}（${waveName}）第 ${day} 天撞礁。点击两侧鱼获缩略图可查看生态与保护说明。`,
+                    whaleCrashDesc: () => '',
+                    crashDesc: () => '',
                     crashRestartBtn: '重新开始航程',
                     shortScoreBadge: (stgName) => `当季积分不足 · ${stgName}`,
                     shortScoreTitle: '当季积分尚未达标！',
@@ -1751,9 +1768,9 @@
                     upgradeTipYes: (icon, name) => `🎉 顺利完成当季航程！下一季将驾驶 ${icon} ${name} 继续远航！`,
                     upgradeTipNeed: (score, need, name) => `当前 ${score} 分（升级 ${name} 需 ${need} 分）—— 暂保持当前船只。`,
                     upgradeTipMax: (icon, name) => `已驾驶最高级座驾 ${icon} ${name}。`,
-                    levelUpBadge: (stgName, days, waveName) => `⚓ 季节港湾 · ${stgName}航行完成（${days}天）`,
+                    levelUpBadge: () => '',
                     levelUpTitle: (nextName, nextWave) => `继续远海航程 · 即将进入${nextName}`,
-                    levelUpDesc: (nextWave, tip) => `下一季海况：${nextWave}。${tip}`,
+                    levelUpDesc: () => '',
                     levelUpBtn: (nextName, nextWave) => `继续航行 · ${nextName}`,
                     victoryBadge: '⚓ 安全返港 · 四季航程圆满完成！',
                     victoryTitle: '🏆 恭喜完成春夏秋冬的远海航程！',
@@ -2248,7 +2265,7 @@
             }
 
             let stageLoaderHideTimer = null;
-            function showStageResourceLoader(titleText = 'Loading fish data… · 正在加载鱼类数据…', totalCount = 12) {
+            function showStageResourceLoader(titleText = null, totalCount = 12) {
                 if (stageLoaderHideTimer) {
                     clearTimeout(stageLoaderHideTimer);
                     stageLoaderHideTimer = null;
@@ -2257,12 +2274,15 @@
                 startupImageDone = 0;
                 startupImageFailed = 0;
                 startupPercentShown = 0;
-                startupLoaderEl.classList.remove('hidden');
-                startupStatusEl.textContent = titleText;
-                startupProgressTextEl.textContent = `0 / ${startupImageTotal} fish images · 鱼类图片`;
                 startupProgressBarEl.style.width = '0%';
                 startupPercentEl.textContent = '0%';
-                startupStatusEl.textContent = titleText;
+                startupLoaderEl.classList.remove('hidden');
+                startupStatusEl.textContent = titleText || (state.uiLang === 'zh' ? '正在加载鱼类资源…' : 'Loading fish resources…');
+                startupProgressTextEl.textContent = state.uiLang === 'zh'
+                    ? `0 / ${startupImageTotal} 张鱼类图片`
+                    : `0 / ${startupImageTotal} fish images`;
+                startupProgressBarEl.style.width = '0%';
+                startupPercentEl.textContent = '0%';
             }
 
             function updateStageResourceLoader(done, total) {
@@ -2273,18 +2293,21 @@
                 startupPercentShown = percent;
                 startupProgressBarEl.style.width = `${percent}%`;
                 startupPercentEl.textContent = `${percent}%`;
-                startupProgressTextEl.textContent = `${safeDone} / ${safeTotal} fish images · 鱼类图片`;
+                const isZh = state.uiLang === 'zh';
+                startupProgressTextEl.textContent = isZh
+                    ? `${safeDone} / ${safeTotal} 张鱼类图片`
+                    : `${safeDone} / ${safeTotal} fish images`;
                 startupStatusEl.textContent = safeDone >= safeTotal
-                    ? 'Fish resources ready · 鱼类资源准备完成'
-                    : 'Loading fish resources… · 正在加载鱼类资源…';
+                    ? (isZh ? '鱼类资源准备完成' : 'Fish resources ready')
+                    : (isZh ? '正在加载鱼类资源…' : 'Loading fish resources…');
             }
 
             function hideStageResourceLoader() {
                 startupPercentShown = 100;
                 startupProgressBarEl.style.width = '100%';
                 startupPercentEl.textContent = '100%';
-                startupProgressTextEl.textContent = 'Ready · 加载完成';
-                startupStatusEl.textContent = 'Ready to sail! · 准备出发！';
+                startupProgressTextEl.textContent = state.uiLang === 'zh' ? '加载完成' : 'Ready';
+                startupStatusEl.textContent = state.uiLang === 'zh' ? '准备出发！' : 'Ready to sail!';
                 if (stageLoaderHideTimer) clearTimeout(stageLoaderHideTimer);
                 stageLoaderHideTimer = setTimeout(() => {
                     startupLoaderEl.classList.add('hidden');
@@ -3144,7 +3167,7 @@
                             const li = document.createElement('li');
                             if (i === 0) li.classList.add('rank-first');
                             const rSpan = document.createElement('span'); rSpan.className = 'rank-medal'; rSpan.textContent = medals[i];
-                            const nSpan = document.createElement('span'); nSpan.className = 'rank-name'; nSpan.textContent = item ? (item.user || '玩家') : '虚位以待';
+                            const nSpan = document.createElement('span'); nSpan.className = 'rank-name'; nSpan.textContent = item ? (item.user || '玩家') : '......';
                             const sSpan = document.createElement('span'); sSpan.className = 'rank-score'; sSpan.textContent = item ? `${Number(item.score) || 0} 分` : '—';
                             li.append(rSpan, nSpan, sSpan);
                             rbList.appendChild(li);
@@ -3155,7 +3178,7 @@
                 if (state.endReason === 'poison_crash') {
                     renderPoisonFishDetails();
                     const zh = state.uiLang === 'zh';
-                    roundBadgeEl.textContent = zh ? '☠ 累计捕到有毒鱼 2 次 · 游戏结束' : '☠ Poisonous Fish ×2 · Game Over';
+                    roundBadgeEl.textContent = ''; // 不重复显示二次中毒的提示徽标
                     roundBadgeEl.className = 'round-badge crash';
                     roundTitleEl.textContent = zh ? '二次捕到有毒鱼，航行结束！' : 'Caught Poisonous Fish Twice — Voyage Ended!';
                     // 顶部标题已说明二次中毒，隐藏重复说明，给鱼图和继续按钮留出空间。
@@ -3172,8 +3195,9 @@
                     const hitLightning = state.endReason === 'lightning_crash';
                     roundTitleEl.textContent = hitWhale ? loc.whaleCrashTitle : (hitLightning ? (state.uiLang === 'zh' ? '遭到雷击，船只严重受损！' : 'Lightning struck your boat!') : loc.crashTitle);
                     roundDescEl.textContent = hitWhale
-                        ? loc.whaleCrashDesc(completedDays, stgMeta.name, stgMeta.waveName)
+                        ? ''
                         : (hitLightning ? (state.uiLang === 'zh' ? '夏季风暴中，小船连续遭到两次雷击，无法继续航行。' : 'Your boat was struck twice during the summer storm and can no longer continue.') : loc.crashDesc(completedDays, stgMeta.name, stgMeta.waveName));
+                    roundDescEl.hidden = hitWhale;
                     restartRoundBtn.textContent = loc.crashRestartBtn;
                     return;
                 }
@@ -3928,9 +3952,10 @@
 
             function setAuthMode(mode) {
                 authFormMode = mode;
+                if (localAccountStatusEl) delete localAccountStatusEl.dataset.customStatus;
                 const isZh = state.uiLang === 'zh';
                 if (mode === 'reset') {
-                    authPanelTitleEl.textContent = 'RESET PASSWORD';
+                    authPanelTitleEl.textContent = isZh ? '重置密码' : 'RESET PASSWORD';
                     authConfirmWrapEl.hidden = false;
                     authSecurityWrapEl.hidden = false;
                     authForgotRowEl.hidden = true;
@@ -3940,7 +3965,7 @@
                     localPassInput.placeholder = isZh ? 'NEW PASSWORD / 新密码' : 'NEW PASSWORD';
                 } else {
                     authFormMode = 'login';
-                    authPanelTitleEl.textContent = 'LOGIN';
+                    authPanelTitleEl.textContent = isZh ? '登录' : 'LOGIN';
                     authConfirmWrapEl.hidden = true;
                     authSecurityWrapEl.hidden = true;
                     authForgotRowEl.hidden = false;
@@ -3962,6 +3987,7 @@
             function setLocalAccountStatus(message, isError = false) {
                 if (!localAccountStatusEl) return;
                 localAccountStatusEl.textContent = message;
+                localAccountStatusEl.dataset.customStatus = 'true';
                 localAccountStatusEl.style.color = isError ? '#fca5a5' : '#bae6fd';
             }
             function getLeaderboardRows() {
@@ -3984,7 +4010,7 @@
                     if (!item) {
                         li.classList.add('rank-empty');
                         const rank = document.createElement('span'); rank.className = 'rank-medal'; rank.textContent = medals[i];
-                        const name = document.createElement('span'); name.className = 'rank-name'; name.textContent = '虚位以待';
+                        const name = document.createElement('span'); name.className = 'rank-name'; name.textContent = '......';
                         const score = document.createElement('span'); score.className = 'rank-score'; score.textContent = '—';
                         li.append(rank, name, score);
                     } else {
@@ -3992,22 +4018,6 @@
                         const name = document.createElement('span'); name.className = 'rank-name'; name.textContent = item.user || '玩家';
                         const score = document.createElement('span'); score.className = 'rank-score'; score.textContent = `${Number(item.score) || 0} 分`;
                         li.append(rank, name, score);
-                        const roleBadge = document.createElement('span');
-                        if (item.role === 'guest') {
-                            roleBadge.className = 'rank-badge-role guest';
-                            roleBadge.textContent = '游客·本局';
-                        } else if (item.role === 'reg') {
-                            roleBadge.className = 'rank-badge-role reg';
-                            roleBadge.textContent = '注册';
-                        } else {
-                            roleBadge.className = 'rank-badge-role demo';
-                            roleBadge.textContent = '示例';
-                        }
-                        name.appendChild(roleBadge);
-                        if (item.challenge) {
-                            const tag = document.createElement('span'); tag.className = 'rank-tag'; tag.textContent = '初始挑战成绩 · 示例成绩';
-                            li.appendChild(tag);
-                        }
                     }
                     localLeaderboardEl.appendChild(li);
                 }
@@ -4211,13 +4221,10 @@
                         : (isZh ? '🧭 当前身份：游客模式（不记分）' : '🧭 Mode: Guest (Unranked)');
                 }
                 if (recordScoreBtn) recordScoreBtn.disabled = currentRunScoreRecorded;
-                if (roundRecordNoteEl) roundRecordNoteEl.textContent = activeLocalScoreUser
-                    ? (isZh
-                        ? `当前玩家：${activeLocalScoreUser}。点击下方按钮将本次成绩保存至荣誉榜 TOP 6。`
-                        : `Player: ${activeLocalScoreUser}. Click below to save this score to the TOP 6 Honor Board.`)
-                    : (isZh
-                        ? '游客模式：本次成绩不会保存。返回封面注册或登录后即可参与荣誉榜排名。'
-                        : 'Guest mode: scores are not saved. Register or log in on the cover screen to rank.');
+                if (roundRecordNoteEl) {
+                    roundRecordNoteEl.textContent = '';
+                    roundRecordNoteEl.hidden = true;
+                }
                 renderLocalLeaderboard();
             }
             recordScoreBtn.addEventListener('click', async (e) => {
@@ -4530,9 +4537,32 @@
 
                 // Sync cover & leaderboard UI with active language
                 const isZh = state.uiLang === 'zh';
-                if (localUserInput) localUserInput.placeholder = isZh ? 'USERNAME / 用户名' : 'USERNAME';
+                const startupTitleEl = document.getElementById('startupTitle');
+                const startupSubtitleEl = document.getElementById('startupSubtitle');
+                if (startupTitleEl) startupTitleEl.textContent = isZh ? '远海垂钓' : 'Ride the Waves';
+                if (startupSubtitleEl) startupSubtitleEl.textContent = isZh ? '四季远海航程' : 'DEEP SEA FISHING · FOUR SEASONS VOYAGE';
+                if (localAccountStatusEl && authFormMode === 'login') {
+                    localAccountStatusEl.textContent = isZh
+                        ? '请登录或注册；游客点击“游客登录”可试玩。'
+                        : 'Please log in or register. Select Guest Login to try the game.';
+                }
+                const recodeBindBtnEl = document.getElementById('recodeBindBtn');
+                const recodeSaveBtnEl = document.getElementById('recodeSaveBtn');
+                const recodeImportBtnEl = document.getElementById('recodeImportBtn');
+                const recodeStatusEl = document.getElementById('recodeIniStatus');
+                if (recodeBindBtnEl) recodeBindBtnEl.textContent = isZh ? '绑定 recode.ini' : 'Bind recode.ini';
+                if (recodeSaveBtnEl) recodeSaveBtnEl.textContent = isZh ? '导出 recode.ini' : 'Export recode.ini';
+                if (recodeImportBtnEl) recodeImportBtnEl.textContent = isZh ? '导入 recode.ini' : 'Import recode.ini';
+               
+				// 未绑定文件时不显示状态提示，避免中文版荣誉榜出现多余说明。
+                if (recodeStatusEl && !recodeFileHandle) {
+                    recodeStatusEl.textContent = '';
+                }
+				
+                if (localUserInput) localUserInput.placeholder = isZh ? '用户名' : 'USERNAME';
                 if (localConfirmPassInput) localConfirmPassInput.placeholder = isZh ? 'CONFIRM PASSWORD / 确认密码' : 'CONFIRM PASSWORD';
                 if (localSecurityHintInput) localSecurityHintInput.placeholder = isZh ? '密保口令（用于找回密码，如：最喜欢的鱼）' : 'Security Hint (for password recovery)';
+                if (guestLoginBtn) guestLoginBtn.textContent = isZh ? '游客登录' : 'Guest Login';
                 if (menuSwitchAccountBtn) menuSwitchAccountBtn.textContent = isZh ? '切换账号' : 'Switch Account';
                 if (menuStartGameBtn) menuStartGameBtn.textContent = isZh ? '开始游戏' : 'Start Game';
                 if (menuHelpBtn) menuHelpBtn.textContent = isZh ? '帮助选项' : 'How to Play';
@@ -4545,7 +4575,14 @@
                 if (honorBackBtn) honorBackBtn.textContent = isZh ? '返 回' : 'Back';
                 if (coverStartBtn) coverStartBtn.textContent = isZh ? '继 续' : 'Launch';
                 const recTitleEl = document.querySelector('.round-record-title');
-                if (recTitleEl) recTitleEl.textContent = isZh ? '🏆 记录成绩 · 冲击 TOP 6' : '🏆 Record Score · Aim for TOP 6';
+                if (recTitleEl) {
+                    recTitleEl.textContent = '';
+                    recTitleEl.hidden = true;
+                }
+                if (roundRecordNoteEl) {
+                    roundRecordNoteEl.textContent = '';
+                    roundRecordNoteEl.hidden = true;
+                }
                 if (recordScoreBtn) recordScoreBtn.textContent = isZh ? '⭐ 记录本次成绩' : '⭐ Save Run Score';
                 setAuthMode(authFormMode);
                 refreshLocalAccountUI();
@@ -4554,9 +4591,17 @@
             const langBtns = document.querySelectorAll('.lang-btn');
             function setUILanguage(lang) {
                 state.uiLang = lang === 'zh' ? 'zh' : 'en';
+                startupUiLang = state.uiLang;
+                const startupTitleEl = document.getElementById('startupTitle');
+                const startupSubtitleEl = document.getElementById('startupSubtitle');
+                if (startupTitleEl) startupTitleEl.textContent = startupUiLang === 'zh' ? '远海垂钓' : 'Ride the Waves';
+                if (startupSubtitleEl) startupSubtitleEl.textContent = startupUiLang === 'zh' ? '四季远海航程' : 'DEEP SEA FISHING · FOUR SEASONS VOYAGE';
                 try { localStorage.setItem(STORAGE_LANG_KEY, state.uiLang); } catch (_) {}
                 langBtns.forEach(b => b.classList.toggle('active', b.dataset.lang === state.uiLang));
                 refreshHudLanguage();
+                if (startupLoaderEl && !startupLoaderEl.classList.contains('hidden')) {
+                    updateStartupProgress(false);
+                }
             }
             langBtns.forEach(btn => {
                 btn.addEventListener('click', (e) => {
@@ -4605,7 +4650,7 @@
                 }
                 if (loadToken !== fishStageLoadToken) { gameStartInProgress = false; return; }
                 FISH_SPECIES = stageFish;
-                state.levelIndex = safeStage; resetSummerStorm(); resetWinterStorm(); resetAutumnFog(); state.score = retainedScore; state.caughtCount = 0; state.poisonCaught = 0; state.poisonCaughtFish = []; state.vesselTier = clamp((state.voyageRound || 1) - 1, 0, VESSEL_TIERS.length - 1);
+                state.levelIndex = safeStage; resetSummerStorm(); resetWinterStorm(); resetAutumnFog(); state.score = retainedScore; state.caughtCount = 0; state.poisonCaught = 0; state.poisonCaughtFish = []; selectedPoisonDetailIndex = -1; if (poisonFishDetailsEl) { poisonFishDetailsEl.replaceChildren(); poisonFishDetailsEl.hidden = true; } state.vesselTier = clamp((state.voyageRound || 1) - 1, 0, VESSEL_TIERS.length - 1);
                 nextValueFishTimer = 14 + Math.random() * 10; nextPoisonFishTimer = 18 + Math.random() * 12;
                 state.caughtSpeciesMap = {};
                 state.celestialClock = 0; state.roundEnded = false; state.awaitingAnyKeyForPortButtons = false;
@@ -4651,6 +4696,7 @@
                 state.poisonCaught = 0;
                 state.poisonCaughtFish = [];
                 selectedPoisonDetailIndex = -1;
+                if (poisonFishDetailsEl) { poisonFishDetailsEl.replaceChildren(); poisonFishDetailsEl.hidden = true; }
                 state.caughtSpeciesMap = {};
                 state.voyageRound = 1; state.vesselTier = 0;
                 state.celestialClock = 0;
