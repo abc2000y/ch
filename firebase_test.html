@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>远海垂钓 - Firebase账号测试</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;padding:20px;background:#eef3f8;color:#203047;
+  font-family:Arial,"Microsoft YaHei",sans-serif
+}
+main{
+  max-width:500px;margin:25px auto;padding:24px;
+  background:white;border-radius:12px;
+  box-shadow:0 5px 20px #0001
+}
+h2{margin-top:0}
+label{display:block;margin:14px 0 6px;font-weight:bold;font-size:14px}
+input{
+  width:100%;padding:12px;border:1px solid #ccd5df;
+  border-radius:7px;font-size:16px
+}
+.buttons{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+button{
+  padding:12px;border:0;border-radius:7px;
+  background:#1769aa;color:white;font-size:15px;cursor:pointer
+}
+button.gray{background:#526579}
+button.light{background:#e7eef5;color:#203047}
+#status{
+  margin-top:18px;padding:12px;background:#f1f5f9;
+  border-radius:7px;white-space:pre-wrap;overflow-wrap:anywhere;
+  line-height:1.6;font-size:14px
+}
+.account{
+  margin-top:16px;padding:14px;background:#f8fafc;
+  border:1px solid #e2e8f0;border-radius:8px
+}
+.account p{font-size:14px;overflow-wrap:anywhere}
+.note{font-size:12px;color:#64748b;line-height:1.6;margin-top:18px}
+@media(max-width:420px){
+  .buttons{grid-template-columns:1fr}
+  main{padding:18px}
+}
+</style>
+</head>
+<body>
+<main>
+<h2>远海垂钓 · 账号测试</h2>
+<p class="note">Firebase 海外账号独立测试页面，不修改正式游戏，不写入 Firestore。</p>
+
+<label>玩家用户名</label>
+<input id="username" maxlength="24" placeholder="例如 OceanPlayer">
+
+<label>电子邮箱</label>
+<input id="email" type="email" autocomplete="email" placeholder="请输入邮箱">
+
+<label>密码</label>
+<input id="password" type="password" autocomplete="new-password" placeholder="至少6位">
+
+<label>确认密码（注册时使用）</label>
+<input id="confirmPassword" type="password" autocomplete="new-password">
+
+<div class="buttons">
+<button id="registerBtn">注册账号</button>
+<button id="loginBtn" class="gray">登录</button>
+<button id="verifyBtn" class="light">重新发送验证邮件</button>
+<button id="resetBtn" class="light">忘记密码</button>
+<button id="logoutBtn" class="gray">退出登录</button>
+<button id="refreshBtn" class="light">刷新账号状态</button>
+</div>
+
+<div id="status">正在连接 Firebase…</div>
+
+<div class="account">
+<strong>当前账号状态</strong>
+<p>用户名：<span id="accountName">尚未登录</span></p>
+<p>邮箱：<span id="accountEmail">—</span></p>
+<p>邮箱验证：<span id="accountVerified">—</span></p>
+<p>Firebase UID：<span id="accountUid">—</span></p>
+</div>
+
+<div class="note">
+注意：这是测试页面。密码由 Firebase Authentication 管理，
+本页面不保存明文密码、玩家资料或成绩。
+</div>
+</main>
+
+<script type="module">
+import {initializeApp} from
+"https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+
+import {
+ getAuth,
+ createUserWithEmailAndPassword,
+ signInWithEmailAndPassword,
+ sendEmailVerification,
+ sendPasswordResetEmail,
+ signOut,
+ onAuthStateChanged,
+ updateProfile,
+ reload
+} from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+
+const firebaseConfig={
+ apiKey:"AIzaSyD0V8Qke4lxQqiikByf7r6VqR8XwdjBSOg",
+ authDomain:"ridethewaves-e244c.firebaseapp.com",
+ projectId:"ridethewaves-e244c",
+ storageBucket:"ridethewaves-e244c.firebasestorage.app",
+ messagingSenderId:"471473813206",
+ appId:"1:471473813206:web:00cf86fd74c4a9c5da7b77"
+};
+
+const app=initializeApp(firebaseConfig);
+const auth=getAuth(app);
+const $=id=>document.getElementById(id);
+
+function show(msg,error=false){
+ $("status").textContent=msg;
+ $("status").style.background=error?"#fff1f2":"#f1f5f9";
+ $("status").style.color=error?"#9f1239":"#203047";
+}
+
+function errorText(e){
+ const messages={
+  "auth/email-already-in-use":"这个邮箱已经注册，请直接登录。",
+  "auth/invalid-email":"邮箱格式不正确。",
+  "auth/weak-password":"密码太弱，请至少使用6位。",
+  "auth/user-not-found":"没有找到这个邮箱对应的账号。",
+  "auth/wrong-password":"密码不正确。",
+  "auth/invalid-credential":"邮箱或密码不正确。",
+  "auth/too-many-requests":"操作次数过多，请稍后再试。",
+  "auth/network-request-failed":"网络连接失败，请检查网络。",
+  "auth/operation-not-allowed":"尚未启用邮箱/密码登录方式。",
+  "auth/unauthorized-domain":"当前网页域名未加入 Firebase 授权网域。"
+ };
+ return messages[e.code]||((e.message||"未知错误")+" ("+(e.code||"")+")");
+}
+
+function render(user){
+ $("accountName").textContent=user?.displayName||"—";
+ $("accountEmail").textContent=user?.email||"—";
+ $("accountVerified").textContent=user?(user.emailVerified?"已验证":"尚未验证"):"—";
+ $("accountUid").textContent=user?.uid||"—";
+}
+
+// 注册
+$("registerBtn").onclick=async()=>{
+ const username=$("username").value.trim();
+ const email=$("email").value.trim();
+ const password=$("password").value;
+ const confirm=$("confirmPassword").value;
+
+ if(!username)return show("请填写用户名。",true);
+ if(!email)return show("请填写邮箱。",true);
+ if(password.length<6)return show("密码至少需要6位。",true);
+ if(password!==confirm)return show("两次密码不一致。",true);
+
+ try{
+  show("正在创建账号…");
+  const result=await createUserWithEmailAndPassword(auth,email,password);
+  await updateProfile(result.user,{displayName:username});
+  await sendEmailVerification(result.user);
+  await reload(result.user);
+  render(auth.currentUser);
+  show("注册成功！验证邮件已发送，请打开邮箱中的链接完成验证。");
+ }catch(e){show(errorText(e),true);}
+};
+
+// 登录
+$("loginBtn").onclick=async()=>{
+ const email=$("email").value.trim();
+ const password=$("password").value;
+ if(!email||!password)return show("请输入邮箱和密码。",true);
+ try{
+  show("正在登录…");
+  await signInWithEmailAndPassword(auth,email,password);
+  show("登录成功，请查看邮箱验证状态。");
+ }catch(e){show(errorText(e),true);}
+};
+
+// 重新发送验证邮件
+$("verifyBtn").onclick=async()=>{
+ if(!auth.currentUser)return show("请先登录。",true);
+ try{
+  await reload(auth.currentUser);
+  if(auth.currentUser.emailVerified){
+   render(auth.currentUser);
+   return show("邮箱已经验证成功。");
+  }
+  await sendEmailVerification(auth.currentUser);
+  show("验证邮件已重新发送，请检查邮箱。");
+ }catch(e){show(errorText(e),true);}
+};
+
+// 忘记密码
+$("resetBtn").onclick=async()=>{
+ const email=$("email").value.trim();
+ if(!email)return show("请先填写注册邮箱。",true);
+ try{
+  await sendPasswordResetEmail(auth,email);
+  show("如果该邮箱已注册，Firebase 已发送密码重置邮件。");
+ }catch(e){show(errorText(e),true);}
+};
+
+// 退出登录
+$("logoutBtn").onclick=async()=>{
+ try{
+  await signOut(auth);
+  show("已经退出登录。");
+ }catch(e){show(errorText(e),true);}
+};
+
+// 刷新状态
+$("refreshBtn").onclick=async()=>{
+ try{
+  if(auth.currentUser)await reload(auth.currentUser);
+  render(auth.currentUser);
+  show(auth.currentUser?"账号状态已刷新。":"当前没有登录账号。");
+ }catch(e){show(errorText(e),true);}
+};
+
+// 监听登录状态
+onAuthStateChanged(auth,user=>{
+ render(user);
+ show(user?"Firebase 已连接，当前已登录。":"Firebase 已连接，当前未登录。");
+});
+</script>
+</body>
+</html>
