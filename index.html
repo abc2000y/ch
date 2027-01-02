@@ -88,6 +88,78 @@
             color: #ffffff;
         }
 
+        /* First-run game instructions */
+        #firstRunInstructions {
+            position: fixed; inset: 0; z-index: 11000;
+            display: none; align-items: center; justify-content: center;
+            padding: 14px; background: rgba(2, 8, 18, .86);
+            backdrop-filter: blur(5px);
+        }
+        #firstRunInstructions.show { display: flex; }
+        .first-instructions-card {
+            width: min(620px, 94vw); max-height: min(88dvh, 680px);
+            overflow-y: auto; overscroll-behavior: contain;
+            padding: clamp(16px, 3vw, 24px);
+            border: 1px solid rgba(125, 211, 252, .48);
+            border-radius: 16px;
+            background: linear-gradient(155deg, rgba(10, 35, 59, .98), rgba(4, 15, 31, .99));
+            box-shadow: 0 18px 55px rgba(0,0,0,.58);
+            color: #eaf6ff;
+        }
+        .first-instructions-header {
+            display: flex; align-items: center; justify-content: space-between;
+            gap: 12px; flex-wrap: wrap; margin-bottom: 14px;
+        }
+        .first-instructions-title {
+            color: #fbbf24; font-size: clamp(19px, 3vw, 25px);
+            font-weight: 900; letter-spacing: .5px;
+        }
+        .first-instructions-langs { display: flex; gap: 6px; }
+        .first-instructions-langs button {
+            border: 1px solid rgba(125,211,252,.5); border-radius: 8px;
+            padding: 6px 10px; background: rgba(14,116,144,.2);
+            color: #dff5ff; font-size: 12px; font-weight: 800;
+        }
+        .first-instructions-langs button.active {
+            color: #071321; background: #fbbf24; border-color: #fde68a;
+        }
+        .first-instructions-list {
+            display: grid; gap: 10px; font-size: 14px; line-height: 1.65;
+        }
+        #firstInstructionsZhBody[hidden],
+        #firstInstructionsEnBody[hidden] {
+            display: none !important;
+        }
+        .first-instructions-list p {
+            padding: 9px 11px; border-radius: 9px;
+            background: rgba(255,255,255,.055);
+            border: 1px solid rgba(148,163,184,.16);
+        }
+        .first-instructions-list strong { color: #fcd34d; }
+        .first-instructions-footer {
+            display: flex; align-items: center; justify-content: space-between;
+            gap: 12px; flex-wrap: wrap; margin-top: 16px;
+        }
+        .first-instructions-skip {
+            display: inline-flex; align-items: center; gap: 8px;
+            color: #cbd5e1; font-size: 13px;
+        }
+        .first-instructions-skip input {
+            width: 17px; height: 17px; accent-color: #fbbf24;
+        }
+        #firstInstructionsStart {
+            min-width: 112px; padding: 10px 20px; border: 0;
+            border-radius: 9px; background: linear-gradient(135deg,#f59e0b,#fbbf24);
+            color: #111827; font-size: 14px; font-weight: 900; cursor: pointer;
+        }
+        @media (max-height: 520px) {
+            .first-instructions-card { max-height: 92dvh; padding: 12px 16px; }
+            .first-instructions-header { margin-bottom: 8px; }
+            .first-instructions-list { gap: 6px; font-size: 12px; line-height: 1.45; }
+            .first-instructions-list p { padding: 6px 9px; }
+            .first-instructions-footer { margin-top: 9px; }
+        }
+
         /* Startup resource loader (added; existing game layout remains unchanged) */
         #startupLoader {
             position: fixed; inset: 0; z-index: 10000;
@@ -1071,6 +1143,37 @@
         </div>
     </div>
 
+    <div id="firstRunInstructions" role="dialog" aria-modal="true" aria-labelledby="firstInstructionsTitle">
+        <div class="first-instructions-card">
+            <div class="first-instructions-header">
+                <div id="firstInstructionsTitle" class="first-instructions-title">🎮 游戏操作说明</div>
+                <div class="first-instructions-langs" aria-label="Language">
+                    <button id="firstInstructionsZh" type="button">中文</button>
+                    <button id="firstInstructionsEn" type="button">English</button>
+                </div>
+            </div>
+            <div id="firstInstructionsZhBody" class="first-instructions-list">
+                <p><strong>🚣 操控船只：</strong>用手指拖动船只移动，躲避海上的礁石、鲸鱼及其他危险。</p>
+                <p><strong>🎣 捕鱼：</strong>点击海中的鱼进行捕获；留意画面上方的鱼叉或鱼网提示。</p>
+                <p><strong>⭐ 积分与季节：</strong>捕获鱼类获得积分，达到当季目标并完成航行天数，即可继续驶向下一季。</p>
+                <p><strong>⚠️ 特别注意：</strong>留意天气预警，避开雷电；不要捕获有毒鱼类，连续两次中毒会导致航程结束。</p>
+            </div>
+            <div id="firstInstructionsEnBody" class="first-instructions-list" hidden>
+                <p><strong>🚣 Control the boat:</strong> Drag the boat with your finger to move and avoid rocks, whales, and other hazards.</p>
+                <p><strong>🎣 Fishing:</strong> Tap a fish to catch it. Check the harpoon or net indicator near the top of the screen.</p>
+                <p><strong>⭐ Score &amp; seasons:</strong> Catch fish to earn points. Reach the season target and complete the required days to continue to the next season.</p>
+                <p><strong>⚠️ Important:</strong> Watch for weather warnings and avoid lightning. Stay away from poisonous fish; catching two will end the voyage.</p>
+            </div>
+            <div class="first-instructions-footer">
+                <label class="first-instructions-skip">
+                    <input id="firstInstructionsDoNotShow" type="checkbox">
+                    <span id="firstInstructionsSkipText">不再提示</span>
+                </label>
+                <button id="firstInstructionsStart" type="button">进入游戏</button>
+            </div>
+        </div>
+    </div>
+
     <div class="portrait-tip">
         <div class="rotate-icon">📱</div>
         <div id="portraitTipText">Please rotate your device to landscape for the best experience</div>
@@ -1105,7 +1208,7 @@
                </div>
 
                 <div id="authForgotRow" class="auth-forgot-row">
-                   Forgot Password ? <button id="forgotPasswordLinkBtn" type="button" class="auth-link-btn">Click Here</button>
+                   <span id="authForgotText">Forgot Password?</span> <button id="forgotPasswordLinkBtn" type="button" class="auth-link-btn">Click Here</button>
                 </div>
 
                 <button id="authSubmitBtn" type="button" class="auth-primary-btn">SUBMIT</button>
@@ -1120,7 +1223,7 @@
 
             <!-- 独立注册页面：注册信息不放在登录首页 -->
             <section id="authRegisterView" class="auth-flow-panel" aria-label="Registration panel" hidden>
-                <div class="auth-login-title">REGISTER / 注册会员</div>
+                <div class="auth-login-title" id="registerPanelTitle">REGISTER</div>
                 <div class="auth-input-group">
                     <span class="auth-icon-badge user" aria-hidden="true">👤</span>
                     <input id="registerUsername" type="text" maxlength="20" autocomplete="username" placeholder="USERNAME / 用户名">
@@ -1543,6 +1646,9 @@
                 await new Promise(resolve => setTimeout(resolve, 280));
                 startupLoaderEl.classList.add('hidden');
                 startDeferredImageLoads();
+                let skipFirstInstructions = false;
+                try { skipFirstInstructions = localStorage.getItem(FIRST_INSTRUCTIONS_SEEN_KEY) === '1'; } catch (_) {}
+                if (!skipFirstInstructions) firstInstructionsModal.classList.add('show');
                 lastTime = performance.now();
                 requestAnimationFrame(animate);
             }
@@ -1658,6 +1764,9 @@
                     topExitBtn: '⌂ Exit',
                     helpTitleText: '📖 How to Play & Controls',
                     helpCloseBtn: 'Close ✕',
+                    settingsTitleText: '⚙ Game Settings',
+                    settingsCloseBtn: 'Close ✕',
+                    settingsDoneBtn: 'Done',
                     ruleDodgeText: '<strong>⛵ Dodge Rocks &amp; Summer Lightning:</strong> Drag your boat (or use Arrow keys / WASD) to avoid rocks. In summer, watch for the lightning warning and move away before the strike.',
                     ruleNetText: '<strong>🔱 Harpoon &amp; 🕸️ Net:</strong> Fishing gear changes as the voyage moves through the seasons. Follow the gear indicator above the sea.',
                     ruleScoreText: '<strong>🐟 Fish Points:</strong> Small (#1–4) = <strong>1 pt</strong>, Medium (#5–8) = <strong>2 pts</strong>, Large (#9–12) = <strong>4 pts</strong> (leaping fish: 5–8 pts). In winter, protected fish deduct points, non-edible fish grant +1 pt, and edible fish award standard points. Each season has its own score target.',
@@ -1772,6 +1881,9 @@
                     topExitBtn: '⌂ 退出',
                     helpTitleText: '📖 玩法说明与设置',
                     helpCloseBtn: '关闭 ✕',
+                    settingsTitleText: '⚙ 游戏设置',
+                    settingsCloseBtn: '关闭 ✕',
+                    settingsDoneBtn: '完成',
                     ruleDodgeText: '<strong>⛵ 躲避礁石与夏季雷电：</strong>拖动船只（或使用方向键 / WASD）躲避礁石。夏季雷暴来临时，留意闪电预警，及时移动小船；连续遭到两次雷击将导致航行结束。',
                     ruleNetText: '<strong>🔱 鱼叉与 🕸️ 鱼网：</strong>随着四季航程推进，捕鱼工具会按季节自动变化，请留意海面上方的工具提示。',
                     ruleScoreText: '<strong>🐟 鱼获分值：</strong>小鱼（#1–4）= <strong>1 分</strong>，中型（#5–8）= <strong>2 分</strong>，大型（#9–12）= <strong>4 分</strong>（跃起鱼 5–8 分）。冬季生态考验中，捕获受保护鱼会扣分，无食用价值鱼加 1 分，可食用鱼按正常分值计分。每个季节都有对应的积分目标。',
@@ -4011,7 +4123,7 @@
                     authSubmitBtn.textContent = isZh ? '重置密码' : 'RESET';
                     authSwitchRegisterBtn.textContent = isZh ? '返回' : 'Back';
                     if (guestLoginBtn) guestLoginBtn.hidden = true;
-                    localPassInput.placeholder = isZh ? 'NEW PASSWORD / 新密码' : 'NEW PASSWORD';
+                    localPassInput.placeholder = isZh ? '新密码' : 'NEW PASSWORD';
                 } else {
                     authFormMode = 'login';
                     authPanelTitleEl.textContent = isZh ? '登录' : 'LOGIN';
@@ -4021,7 +4133,7 @@
                     authSubmitBtn.textContent = isZh ? '登录' : 'LOGIN';
                     authSwitchRegisterBtn.textContent = isZh ? '注册' : 'Register';
                     if (guestLoginBtn) guestLoginBtn.hidden = false;
-                    localPassInput.placeholder = isZh ? 'PASSWORD / 密码' : 'PASSWORD';
+                    localPassInput.placeholder = isZh ? '密码' : 'PASSWORD';
                 }
             }
 
@@ -4538,12 +4650,17 @@
                 topExitBtn.textContent = loc.topExitBtn;
                 document.getElementById('helpTitleText').textContent = loc.helpTitleText;
                 helpCloseBtn.textContent = loc.helpCloseBtn;
+                document.getElementById('settingsTitleText').textContent = loc.settingsTitleText;
+                settingsCloseBtn.textContent = loc.settingsCloseBtn;
+                settingsDoneBtn.textContent = loc.settingsDoneBtn;
                 updateMusicButton();
                 document.getElementById('ruleDodgeText').innerHTML = loc.ruleDodgeText;
                 document.getElementById('ruleNetText').innerHTML = loc.ruleNetText;
                 document.getElementById('ruleScoreText').innerHTML = loc.ruleScoreText;
                 document.getElementById('rulePortText').innerHTML = loc.rulePortText;
-                document.getElementById('langLabelText').textContent = loc.langLabelText;
+                document.getElementById('langLabelText').textContent = state.uiLang === 'zh' ? '语言' : 'Language';
+                document.querySelector('.lang-btn[data-lang="en"]').textContent = state.uiLang === 'zh' ? '英文' : 'English';
+                document.querySelector('.lang-btn[data-lang="zh"]').textContent = state.uiLang === 'zh' ? '中文' : 'Chinese';
                 document.getElementById('daysLabelText').textContent = loc.daysLabelText;
                 document.getElementById('moodLabelText').textContent = loc.moodLabelText;
                 document.querySelector('.mood-btn[data-mood="sunset"]').textContent = loc.moodSunset;
@@ -4609,7 +4726,25 @@
                 }
 				
                 if (localUserInput) localUserInput.placeholder = isZh ? '用户名' : 'USERNAME';
-                if (localConfirmPassInput) localConfirmPassInput.placeholder = isZh ? 'CONFIRM PASSWORD / 确认密码' : 'CONFIRM PASSWORD';
+                const authForgotTextEl = document.getElementById('authForgotText');
+                if (authForgotTextEl) authForgotTextEl.textContent = isZh ? '忘记密码？' : 'Forgot Password?';
+                const teamInfoTitleEl = document.getElementById('teamInfoTitle');
+                const teamInfoContentEl = document.getElementById('teamInfoContent');
+                const closeTeamInfoBtnEl = document.getElementById('closeTeamInfoBtn');
+                if (teamInfoTitleEl) teamInfoTitleEl.textContent = isZh ? '🚢 设计团队' : '🚢 Design Team';
+                if (teamInfoContentEl) teamInfoContentEl.innerHTML = isZh
+                    ? '<p><strong>作品名称：</strong>乘风破浪 · 远海垂钓</p><p><strong>当前版本：</strong>V1.00</p><p><strong>制作团队：</strong>深海垂钓开发组</p><p style="margin-top:8px;color:#bae6fd;">欢迎来到远海，祝您航行愉快！</p>'
+                    : '<p><strong>Project:</strong> Ride the Waves</p><p><strong>Version:</strong> V1.00</p><p><strong>Team:</strong> Deep Sea Fishing Development Team</p><p style="margin-top:8px;color:#bae6fd;">Welcome aboard. Enjoy your voyage!</p>';
+                if (closeTeamInfoBtnEl) closeTeamInfoBtnEl.textContent = isZh ? '关闭' : 'Close';
+                if (localConfirmPassInput) localConfirmPassInput.placeholder = isZh ? '确认密码' : 'CONFIRM PASSWORD';
+                const registerPanelTitleEl = document.getElementById('registerPanelTitle');
+                if (registerPanelTitleEl) registerPanelTitleEl.textContent = isZh ? '注册会员' : 'REGISTER';
+                const registerUsernameEl = document.getElementById('registerUsername');
+                const registerPasswordEl = document.getElementById('registerPassword');
+                const registerConfirmPasswordEl = document.getElementById('registerConfirmPassword');
+                if (registerUsernameEl) registerUsernameEl.placeholder = isZh ? '用户名' : 'USERNAME';
+                if (registerPasswordEl) registerPasswordEl.placeholder = isZh ? '设置密码（4–64位）' : 'SET PASSWORD (4–64 CHARACTERS)';
+                if (registerConfirmPasswordEl) registerConfirmPasswordEl.placeholder = isZh ? '确认密码' : 'CONFIRM PASSWORD';
                 if (localSecurityHintInput) localSecurityHintInput.placeholder = isZh ? '密保口令（用于找回密码，如：最喜欢的鱼）' : 'Security Hint (for password recovery)';
                 if (guestLoginBtn) guestLoginBtn.textContent = isZh ? '游客' : 'Guest';
                 if (registerSubmitBtn) registerSubmitBtn.textContent = isZh ? '注册' : 'Register';
@@ -6252,6 +6387,45 @@ function spawnIceFloe() {
             window.addEventListener('pageshow', () => {
                 lastTime = performance.now();
             });
+
+            const firstInstructionsModal = document.getElementById('firstRunInstructions');
+            const firstInstructionsZhBody = document.getElementById('firstInstructionsZhBody');
+            const firstInstructionsEnBody = document.getElementById('firstInstructionsEnBody');
+            const firstInstructionsZhBtn = document.getElementById('firstInstructionsZh');
+            const firstInstructionsEnBtn = document.getElementById('firstInstructionsEn');
+            const firstInstructionsSkipText = document.getElementById('firstInstructionsSkipText');
+            const firstInstructionsStartBtn = document.getElementById('firstInstructionsStart');
+            const firstInstructionsDoNotShow = document.getElementById('firstInstructionsDoNotShow');
+            const FIRST_INSTRUCTIONS_SEEN_KEY = 'ocean_hunting_first_instructions_seen_v1';
+
+            function refreshFirstInstructionsLanguage() {
+                const zh = state.uiLang === 'zh';
+                firstInstructionsZhBody.hidden = !zh;
+                firstInstructionsEnBody.hidden = zh;
+                firstInstructionsZhBtn.classList.toggle('active', zh);
+                firstInstructionsEnBtn.classList.toggle('active', !zh);
+                document.getElementById('firstInstructionsTitle').textContent = zh ? '🎮 游戏操作说明' : '🎮 How to Play';
+                firstInstructionsSkipText.textContent = zh ? '不再提示' : 'Don\'t show again';
+                firstInstructionsStartBtn.textContent = zh ? '进入游戏' : 'Continue';
+                firstInstructionsModal.setAttribute('aria-label', zh ? '游戏操作说明' : 'How to Play');
+            }
+
+            firstInstructionsZhBtn.addEventListener('click', () => setUILanguage('zh'));
+            firstInstructionsEnBtn.addEventListener('click', () => setUILanguage('en'));
+            firstInstructionsStartBtn.addEventListener('click', () => {
+                if (firstInstructionsDoNotShow.checked) {
+                    try { localStorage.setItem(FIRST_INSTRUCTIONS_SEEN_KEY, '1'); } catch (_) {}
+                }
+                firstInstructionsModal.classList.remove('show');
+            });
+
+            // Keep this first-run panel synchronized whenever the game language changes.
+            const originalSetUILanguage = setUILanguage;
+            setUILanguage = function(lang) {
+                originalSetUILanguage(lang);
+                refreshFirstInstructionsLanguage();
+            };
+            refreshFirstInstructionsLanguage();
 
             setUILanguage(state.uiLang);
             playBGM('cover');
