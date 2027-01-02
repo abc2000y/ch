@@ -95,15 +95,127 @@ window.GAME_CONFIG = {
         stormy: { amp: 1.55, speed: 1.36, foamDensity: 0.95 }
     },
 
-    // ================= 4. 船只等级与外观（通关升级分数门槛：50, 110, 220, 420） =================
-    vessels: [
-        { minScore: 0,   id: 'rowboat',   icon: '🚣', name: 'Wooden Rowboat',   speedMult: 1.00, imgSrc: 'assets/vessels/rowboat.png',   drawWidth: 100, drawHeight: 150 },
-        { minScore: 150,  id: 'sailboat',  icon: '⛵', name: 'Wind Sailboat',    speedMult: 1.20, imgSrc: 'assets/vessels/sailboat.png',  drawWidth: 100, drawHeight: 150 },
-        { minScore: 210, id: 'speedboat', icon: '🚤', name: 'Turbo Speedboat',  speedMult: 1.45, imgSrc: 'assets/vessels/speedboat.png', drawWidth: 100, drawHeight: 150 },
-        { minScore: 320, id: 'yacht',     icon: '🛥️', name: 'Ocean Yacht',      speedMult: 1.70, imgSrc: 'assets/vessels/yacht.png',     drawWidth: 100, drawHeight: 150 },
-        { minScore: 420, id: 'flagship',  icon: '🚢', name: 'Ocean Cruiser',    speedMult: 1.95, imgSrc: 'assets/vessels/flagship.png',  drawWidth: 100, drawHeight: 150 }
-    ],
+    // ================= 4. 船只外观配置 =================
+    // 春夏秋冬为一年，每完成一年更换一艘船。
+    // 十艘船循环使用，只改变图片，不改变游戏性能。
 
+    vesselCycle: {
+        yearsPerVessel: 1,
+        repeat: true
+    },
+
+    vessels: [
+        {
+            id: 'boat_1',
+            icon: '🚣',
+            name: 'Boat 1',
+            nameZh: '第1号船',
+            nameEn: 'Boat 1',
+            imgSrc: 'assets/vessels/boat_1.png',
+            speedMult: 1.00,
+            drawWidth: 100,
+            drawHeight: 150
+        },
+        {
+            id: 'boat_2',
+            icon: '⛵',
+            name: 'Boat 2',
+            nameZh: '第2号船',
+            nameEn: 'Boat 2',
+            imgSrc: 'assets/vessels/boat_2.png',
+            speedMult: 1.00,
+            drawWidth: 100,
+            drawHeight: 150
+        },
+        {
+            id: 'boat_3',
+            icon: '🚤',
+            name: 'Boat 3',
+            nameZh: '第3号船',
+            nameEn: 'Boat 3',
+            imgSrc: 'assets/vessels/boat_3.png',
+            speedMult: 1.00,
+            drawWidth: 100,
+            drawHeight: 150
+        },
+        {
+            id: 'boat_4',
+            icon: '🛥️',
+            name: 'Boat 4',
+            nameZh: '第4号船',
+            nameEn: 'Boat 4',
+            imgSrc: 'assets/vessels/boat_4.png',
+            speedMult: 1.00,
+            drawWidth: 100,
+            drawHeight: 150
+        },
+        {
+            id: 'boat_5',
+            icon: '🚢',
+            name: 'Boat 5',
+            nameZh: '第5号船',
+            nameEn: 'Boat 5',
+            imgSrc: 'assets/vessels/boat_5.png',
+            speedMult: 1.00,
+            drawWidth: 100,
+            drawHeight: 150
+        },
+        {
+            id: 'boat_6',
+            icon: '🚢',
+            name: 'Boat 6',
+            nameZh: '第6号船',
+            nameEn: 'Boat 6',
+            imgSrc: 'assets/vessels/boat_6.png',
+            speedMult: 1.00,
+            drawWidth: 100,
+            drawHeight: 150
+        },
+        {
+            id: 'boat_7',
+            icon: '🚢',
+            name: 'Boat 7',
+            nameZh: '第7号船',
+            nameEn: 'Boat 7',
+            imgSrc: 'assets/vessels/boat_7.png',
+            speedMult: 1.00,
+            drawWidth: 100,
+            drawHeight: 150
+        },
+        {
+            id: 'boat_8',
+            icon: '🚢',
+            name: 'Boat 8',
+            nameZh: '第8号船',
+            nameEn: 'Boat 8',
+            imgSrc: 'assets/vessels/boat_8.png',
+            speedMult: 1.00,
+            drawWidth: 100,
+            drawHeight: 150
+        },
+        {
+            id: 'boat_9',
+            icon: '🚢',
+            name: 'Boat 9',
+            nameZh: '第9号船',
+            nameEn: 'Boat 9',
+            imgSrc: 'assets/vessels/boat_9.png',
+            speedMult: 1.00,
+            drawWidth: 100,
+            drawHeight: 150
+        },
+        {
+            id: 'boat_10',
+            icon: '🚢',
+            name: 'Boat 10',
+            nameZh: '第10号船',
+            nameEn: 'Boat 10',
+            imgSrc: 'assets/vessels/boat_10.png',
+            speedMult: 1.00,
+            drawWidth: 100,
+            drawHeight: 150
+        }
+    ],
     // ================= 5. 渔具配置（撒网与鱼叉） =================
     fishingGear: {
         activeTool: 'net',

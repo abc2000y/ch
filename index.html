@@ -1346,7 +1346,7 @@
             <div id="ruleDodgeText"><strong>⛵ Dodge Rocks &amp; Summer Lightning:</strong> Drag your boat (or use Arrow keys / WASD) to avoid rocks. In summer, watch for the lightning warning and move away before the strike.</div>
             <div id="ruleNetText"><strong>🔱 Harpoon &amp; 🕸️ Net:</strong> Fishing gear changes as the voyage moves through the seasons. Follow the gear indicator above the sea.</div>
             <div id="ruleScoreText"><strong>🐟 Fish Points:</strong> Small (#1–4) = <strong>1 pt</strong>, Medium (#5–8) = <strong>2 pts</strong>, Large (#9–12) = <strong>4 pts</strong> (leaping fish: 5–8 pts). In winter, protected fish deduct points, non-edible fish grant +1 pt, and edible fish award standard points.</div>
-            <div id="rulePortText"><strong>⚓ Dock &amp; Upgrade:</strong> Reach the seasonal score target and survive the weather to continue the same voyage into the next season. Boats can upgrade as your score grows.</div>
+            <div id="rulePortText"><strong>⚓ Dock &amp; Upgrade:</strong> Reach the seasonal score target and survive the weather to continue the same voyage into the next season. The boat image changes once each year; its performance stays the same.</div>
         </div>
     </div>
 
@@ -1595,8 +1595,10 @@
                 startupImageTotal += 1;
                 const task = new Promise((resolve) => {
                     let settled = false;
-                    // A failed or stalled local image must never hold the startup screen forever.
-                    const timeoutId = setTimeout(() => failed(), 6000);
+                    let loadHandlerRunning = false;
+                    // First visits on mobile networks can be slow. Do not switch to fallback
+                    // artwork after an unnecessarily short timeout.
+                    const timeoutId = setTimeout(() => failed(), 20000);
                     const finish = (loaded) => {
                         if (settled) return;
                         settled = true;
@@ -1608,11 +1610,27 @@
                         updateStartupProgress(false);
                         resolve(loaded);
                     };
-                    const loaded = () => {
-                        if (settled) return;
-                        try { if (typeof onLoad === 'function') onLoad(img); }
-                        catch (err) { console.warn('Image onLoad callback failed:', src, err); }
-                        finally { finish(img.naturalWidth > 0); }
+                    const loaded = async () => {
+                        if (settled || loadHandlerRunning) return;
+                        loadHandlerRunning = true;
+                        // onload means download finished, not necessarily that the image is
+                        // decoded and ready for Canvas drawImage().
+                        try {
+                            if (typeof img.decode === 'function') {
+                                try { await img.decode(); } catch (_) {
+                                    // Some browsers reject decode() even though the image is drawable.
+                                }
+                            }
+                            if (img.naturalWidth > 0 && img.naturalHeight > 0) {
+                                if (typeof onLoad === 'function') onLoad(img);
+                                finish(true);
+                            } else {
+                                failed();
+                            }
+                        } catch (err) {
+                            console.warn('Image decode/onLoad failed:', src, err);
+                            failed();
+                        }
                     };
                     const failed = () => {
                         if (settled) return;
@@ -1770,7 +1788,7 @@
                     ruleDodgeText: '<strong>⛵ Dodge Rocks &amp; Summer Lightning:</strong> Drag your boat (or use Arrow keys / WASD) to avoid rocks. In summer, watch for the lightning warning and move away before the strike.',
                     ruleNetText: '<strong>🔱 Harpoon &amp; 🕸️ Net:</strong> Fishing gear changes as the voyage moves through the seasons. Follow the gear indicator above the sea.',
                     ruleScoreText: '<strong>🐟 Fish Points:</strong> Small (#1–4) = <strong>1 pt</strong>, Medium (#5–8) = <strong>2 pts</strong>, Large (#9–12) = <strong>4 pts</strong> (leaping fish: 5–8 pts). In winter, protected fish deduct points, non-edible fish grant +1 pt, and edible fish award standard points. Each season has its own score target.',
-                    rulePortText: '<strong>⚓ Seasonal Harbor:</strong> Reach the seasonal score target and survive the weather to continue the same voyage into the next season. Boats can upgrade as your score grows.',
+                    rulePortText: '<strong>⚓ Seasonal Harbor:</strong> Reach the seasonal score target and survive the weather to continue the same voyage into the next season. The boat image changes once each year; its performance stays the same.',
                     musicLabelText: '🎵 Background Music',
                     musicOnText: 'On',
                     musicOffText: 'Off',
@@ -1887,7 +1905,7 @@
                     ruleDodgeText: '<strong>⛵ 躲避礁石与夏季雷电：</strong>拖动船只（或使用方向键 / WASD）躲避礁石。夏季雷暴来临时，留意闪电预警，及时移动小船；连续遭到两次雷击将导致航行结束。',
                     ruleNetText: '<strong>🔱 鱼叉与 🕸️ 鱼网：</strong>随着四季航程推进，捕鱼工具会按季节自动变化，请留意海面上方的工具提示。',
                     ruleScoreText: '<strong>🐟 鱼获分值：</strong>小鱼（#1–4）= <strong>1 分</strong>，中型（#5–8）= <strong>2 分</strong>，大型（#9–12）= <strong>4 分</strong>（跃起鱼 5–8 分）。冬季生态考验中，捕获受保护鱼会扣分，无食用价值鱼加 1 分，可食用鱼按正常分值计分。每个季节都有对应的积分目标。',
-                    rulePortText: '<strong>⚓ 四季航程：</strong>达到当季积分目标并安全度过天气考验，即可继续同一段航程，驶向下一个季节。积分达到条件还可升级船只。',
+                    rulePortText: '<strong>⚓ 四季航程：</strong>达到当季积分目标并安全度过天气考验，即可继续同一段航程，驶向下一个季节。每完成一年更换一艘船的图片，船只性能保持不变。',
                     musicLabelText: '🎵 背景音乐',
                     musicOnText: '音乐开',
                     musicOffText: '音乐关',
@@ -2208,10 +2226,25 @@
                 } else {
                     // 非首屏必需素材延后分批加载，避免启动时大量图片请求挤占首屏资源。
                     deferredImageLoaders.push(() => {
-                        img.onload = () => { if (img.naturalWidth > 0) onLoad(); else onError(); };
-                        img.onerror = onError;
+                        let settled = false;
+                        const finishLoaded = async () => {
+                            if (settled) return;
+                            if (typeof img.decode === 'function') {
+                                try { await img.decode(); } catch (_) {}
+                            }
+                            if (settled) return;
+                            settled = true;
+                            if (img.naturalWidth > 0 && img.naturalHeight > 0) onLoad();
+                            else onError();
+                        };
+                        img.onload = finishLoaded;
+                        img.onerror = () => {
+                            if (settled) return;
+                            settled = true;
+                            onError();
+                        };
                         img.src = src;
-                        if (img.complete) Promise.resolve().then(() => img.naturalWidth > 0 ? onLoad() : onError());
+                        if (img.complete) Promise.resolve().then(() => img.naturalWidth > 0 ? finishLoaded() : onError());
                     });
                 }
             }
@@ -2408,23 +2441,35 @@
             let FISH_SPECIES = FISH_GROUP_ONE_SPECIES;
             const fishGroupLoadCache = new Map([[1, Promise.resolve(FISH_GROUP_ONE_SPECIES)]]);
 
-            function loadImageFile(src, timeoutMs = 1500) {
+            function loadImageFile(src, timeoutMs = 12000) {
                 return new Promise((resolve) => {
                     let settled = false;
                     const done = (val) => {
                         if (settled) return;
                         settled = true;
                         clearTimeout(timer);
+                        img.onload = null;
+                        img.onerror = null;
                         resolve(val);
                     };
                     const timer = setTimeout(() => done(null), timeoutMs);
                     const img = new Image();
-                    img.onload = () => done(img.naturalWidth > 0 ? img : null);
+                    const finishLoaded = async () => {
+                        if (settled) return;
+                        if (typeof img.decode === 'function') {
+                            try { await img.decode(); } catch (_) {
+                                // Keep the image if the browser can still report valid dimensions.
+                            }
+                        }
+                        done(img.naturalWidth > 0 && img.naturalHeight > 0 ? img : null);
+                    };
+                    img.onload = finishLoaded;
                     img.onerror = () => done(null);
                     img.src = src;
                     if (img.complete) {
                         Promise.resolve().then(() => {
-                            if (img.naturalWidth > 0) done(img);
+                            if (img.naturalWidth > 0) finishLoaded();
+                            else if (img.complete) done(null);
                         });
                     }
                 });
@@ -2622,7 +2667,7 @@
                 const saved = parseInt(localStorage.getItem(STORAGE_UNLOCK_KEY) || '0', 10);
                 if (!Number.isNaN(saved)) maxUnlockedStage = clamp(saved, 0, LEVELS.length - 1);
                 const savedVessel = parseInt(localStorage.getItem(STORAGE_VESSEL_KEY) || '0', 10);
-                if (!Number.isNaN(savedVessel)) maxUnlockedVesselTier = clamp(savedVessel, 0, 4);
+                if (!Number.isNaN(savedVessel)) maxUnlockedVesselTier = clamp(savedVessel, 0, 9);
             } catch (_) {}
             function saveUnlockedVesselTier(tier) {
                 const safeTier = clamp(tier, 0, VESSEL_TIERS.length - 1);
@@ -2815,9 +2860,11 @@
                 };
             }
             function getLocalizedVesselName(tierIdx) {
+                const safeIdx = clamp(tierIdx, 0, VESSEL_TIERS.length - 1);
+                const vessel = VESSEL_TIERS[safeIdx] || VESSEL_TIERS[0];
+                const configuredName = state.uiLang === 'zh' ? vessel.nameZh : vessel.nameEn;
                 const dict = t().vessels;
-                const fallback = VESSEL_TIERS[clamp(tierIdx, 0, VESSEL_TIERS.length - 1)];
-                return (dict[tierIdx] && dict[tierIdx].name) || fallback.name;
+                return configuredName || (dict[safeIdx] && dict[safeIdx].name) || vessel.name || (state.uiLang === 'zh' ? `第${safeIdx + 1}号船` : `Boat ${safeIdx + 1}`);
             }
 
             function getCurrentDayIndex() {
@@ -3069,8 +3116,29 @@
                 { id:'boat_9', icon:'🚢', name:'Boat 9', speedMult:1.00, imgSrc:'assets/vessels/boat_9.png', drawWidth:100, drawHeight:150 },
                 { id:'boat_10',icon:'🚢', name:'Boat 10',speedMult:1.00, imgSrc:'assets/vessels/boat_10.png',drawWidth:100, drawHeight:150 }
             ];
-            // 船型不再按积分升级，始终按航程轮次选择；忽略旧版 game_config.js 船型表。
-            const VESSEL_TIERS = DEFAULT_VESSELS;
+            // 船只按完整年度循环选择；优先使用 game_config.js 的十艘船配置。
+            // 优先读取 game_config.js 中的十艘船配置；缺少配置时回退到内置默认值。
+            // 船只只改变图片/名称/图标，速度参数固定为 1.00，不参与游戏性能计算。
+            const CONFIGURED_VESSELS = Array.isArray(EXT_CFG.vessels) && EXT_CFG.vessels.length >= 10
+                ? EXT_CFG.vessels.slice(0, 10)
+                : DEFAULT_VESSELS;
+            const VESSEL_TIERS = CONFIGURED_VESSELS.map((v, idx) => ({
+                ...DEFAULT_VESSELS[idx],
+                ...v,
+                speedMult: 1.00,
+                imgSrc: v.imgSrc || DEFAULT_VESSELS[idx].imgSrc,
+                drawWidth: 100,
+                drawHeight: 150
+            }));
+            const VESSEL_CYCLE_CFG = EXT_CFG.vesselCycle || {};
+            function getVesselIndexForYear(year) {
+                const safeYear = Math.max(1, Math.floor(Number(year) || 1));
+                const yearsPerVessel = Math.max(1, Math.floor(Number(VESSEL_CYCLE_CFG.yearsPerVessel) || 1));
+                const annualIndex = Math.floor((safeYear - 1) / yearsPerVessel);
+                return VESSEL_CYCLE_CFG.repeat === false
+                    ? Math.min(annualIndex, VESSEL_TIERS.length - 1)
+                    : annualIndex % VESSEL_TIERS.length;
+            }
             VESSEL_TIERS.forEach((v, idx) => loadCustomImage(v, v.imgSrc, idx === 0));
 
             const splashes = [], lensDrops = [], underwaterFish = [], jumpingFish = [], activeNets = [], activeHarpoons = [], floatingPopups = [], inkClouds = [], obstacles = [], whales = [];
@@ -3376,8 +3444,8 @@
 
                 const curBoat = VESSEL_TIERS[state.vesselTier] || VESSEL_TIERS[0];
                 const upgradeTip = (state.uiLang === 'zh')
-                    ? `第 ${state.voyageRound || 1} 轮航程 · 本轮使用 ${curBoat.name}；船型按轮次更换，不再按积分升级。`
-                    : `Voyage round ${state.voyageRound || 1} · ${curBoat.name}; boats change by round, not score.`;
+                    ? `第 ${state.voyageRound || 1} 年航程 · 本年使用 ${getLocalizedVesselName(state.vesselTier)}；每年只更换船只图片。`
+                    : `Year ${state.voyageRound || 1} · ${getLocalizedVesselName(state.vesselTier)}; only the boat image changes each year.`;
 
                 if (state.endReason === 'level_up') {
                     const nextMeta = getLocalizedStageMeta(state.levelIndex + 1);
@@ -4839,7 +4907,7 @@
                 }
                 if (loadToken !== fishStageLoadToken) { gameStartInProgress = false; return; }
                 FISH_SPECIES = stageFish;
-                state.levelIndex = safeStage; resetSummerStorm(); resetWinterStorm(); resetAutumnFog(); state.score = retainedScore; state.caughtCount = 0; state.poisonCaught = 0; state.poisonCaughtFish = []; selectedPoisonDetailIndex = -1; if (poisonFishDetailsEl) { poisonFishDetailsEl.replaceChildren(); poisonFishDetailsEl.hidden = true; } state.vesselTier = clamp((state.voyageRound || 1) - 1, 0, VESSEL_TIERS.length - 1);
+                state.levelIndex = safeStage; resetSummerStorm(); resetWinterStorm(); resetAutumnFog(); state.score = retainedScore; state.caughtCount = 0; state.poisonCaught = 0; state.poisonCaughtFish = []; selectedPoisonDetailIndex = -1; if (poisonFishDetailsEl) { poisonFishDetailsEl.replaceChildren(); poisonFishDetailsEl.hidden = true; } state.vesselTier = getVesselIndexForYear(state.voyageRound);
                 nextValueFishTimer = 14 + Math.random() * 10; nextPoisonFishTimer = 18 + Math.random() * 12;
                 state.caughtSpeciesMap = {};
                 state.celestialClock = 0; state.roundEnded = false; state.awaitingAnyKeyForPortButtons = false;
@@ -4931,7 +4999,7 @@
                     if (state.levelIndex === LEVELS.length - 1) {
                         state.levelIndex = 0;
                         state.voyageRound = (state.voyageRound || 1) + 1;
-                        state.vesselTier = clamp(state.voyageRound - 1, 0, VESSEL_TIERS.length - 1);
+                        state.vesselTier = getVesselIndexForYear(state.voyageRound);
                     } else {
                         state.levelIndex += 1;
                     }
@@ -4978,6 +5046,7 @@
                     }
                     syncScoreHud(); syncPoisonCountHud();
                     dayDisplayEl.textContent = t().dayFormat(1, state.daysPerRound);
+                    refreshVesselHud();
                     roundOverlayEl.classList.remove('show', 'port-mode', 'port-fade-in', 'buttons-revealed');
                     syncBodyPhaseClass();
                     playBGM('waves');
@@ -4989,7 +5058,7 @@
                     const retryVoyageRound = state.voyageRound || 1;
                     resetProgressToInitialState(false, true, true);
                     state.voyageRound = retryVoyageRound;
-                    state.vesselTier = clamp(retryVoyageRound - 1, 0, VESSEL_TIERS.length - 1);
+                    state.vesselTier = getVesselIndexForYear(retryVoyageRound);
                     startGameAtStage(retryStage, true);
                 } else {
                     // 撞礁、撞鲸、中毒鱼、二次雷击等失败：全航程重新初始化，积分及危险记录全部清零，从春季开始。
@@ -5029,19 +5098,17 @@
             const vesselIconEl = document.getElementById('vesselIcon'), vesselNameEl = document.getElementById('vesselName'), vesselNextHintEl = document.getElementById('vesselNextHint');
 
             function refreshVesselHud() {
-                const loc = t();
-                const cur = VESSEL_TIERS[state.vesselTier] || VESSEL_TIERS[0];
-                const curName = getLocalizedVesselName(state.vesselTier);
-                const next = VESSEL_TIERS[state.vesselTier + 1];
-                const nextName = getLocalizedVesselName(state.vesselTier + 1);
-                vesselIconEl.textContent = cur.icon;
-                vesselNameEl.textContent = (state.uiLang === 'zh' ? `第${state.voyageRound || 1}轮 · ` : `Round ${state.voyageRound || 1} · `) + curName;
-                if (next) {
-                    const diff = next.minScore - state.score;
-                    vesselNextHintEl.textContent = diff > 0
-                        ? loc.vesselNeedFormat(diff, nextName)
-                        : loc.vesselReadyFormat(nextName);
-                 } else vesselNextHintEl.textContent = state.uiLang === 'zh' ? '已达第10轮船型' : 'Boat 10 reached';
+                const currentYear = Math.max(1, Number(state.voyageRound) || 1);
+                const cur = VESSEL_TIERS[getVesselIndexForYear(currentYear)] || VESSEL_TIERS[0];
+                const curName = getLocalizedVesselName(getVesselIndexForYear(currentYear));
+                const nextYear = currentYear + 1;
+                const nextIndex = getVesselIndexForYear(nextYear);
+                const nextName = getLocalizedVesselName(nextIndex);
+                vesselIconEl.textContent = cur.icon || '🚣';
+                vesselNameEl.textContent = (state.uiLang === 'zh' ? `第${currentYear}年 · ` : `Year ${currentYear} · `) + curName;
+                vesselNextHintEl.textContent = state.uiLang === 'zh'
+                    ? `下一年更换：${nextName}`
+                    : `Next year: ${nextName}`;
             }
 
             function spawnInkCloud(x, y) {
