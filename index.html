@@ -655,6 +655,24 @@
             }
         }
 
+        /* Poison/end summary: keep the restart controls visible on short landscape screens. */
+        @media screen and (orientation: landscape) and (max-height: 520px) {
+            .round-overlay { padding: 4px 72px; }
+            .round-card { padding: 8px 12px; max-height: calc(100dvh - 8px); overflow-y: auto; }
+            .round-title { font-size: 17px; margin-bottom: 3px; }
+            .poison-fish-details { margin: 3px 0 5px; }
+            .poison-fish-card { padding: 3px 5px; }
+            .poison-fish-card img { height: 48px; margin: 0 auto; }
+            #roundLeaderboardWrap { margin: 4px 0 5px !important; padding: 4px 6px !important; }
+            #roundLeaderboardTitle { margin-bottom: 3px !important; font-size: 10px !important; }
+            .local-leaderboard { gap: 2px; }
+            .local-leaderboard li { padding: 2px 5px; font-size: 10px; }
+            .round-record-panel { margin: 4px 0; padding: 5px; }
+            .record-score-btn { padding: 6px; font-size: 12px; }
+            .round-btn-row { gap: 6px; }
+            .round-restart-btn, .round-exit-btn { min-height: 34px; padding: 6px 9px; }
+        }
+
         /* 3. Help Modal */
         .help-modal {
             position: fixed;
@@ -3145,13 +3163,8 @@
                     const img = document.createElement('img');
                     img.alt = record.info?.name || (zh ? '有毒鱼' : 'Poisonous fish');
                     img.src = record.species?.img?.src || record.species?.imgSrc || '';
-                    const name = document.createElement('div');
-                    name.className = 'poison-fish-name';
-                    name.textContent = `${zh ? `第${idx + 1}条有毒鱼` : `Poisonous Fish #${idx + 1}`}`;
-                    const prompt = document.createElement('div');
-                    prompt.className = 'poison-fish-prompt';
-                    prompt.textContent = zh ? '点击查看详情' : 'Tap to view details';
-                    card.append(img, name, prompt);
+                    // 结束画面只显示鱼图；点击整张图片仍可展开详情，节省手机横屏空间。
+                    card.append(img);
                     card.addEventListener('click', (e) => {
                         e.stopPropagation();
                         selectedPoisonDetailIndex = selectedPoisonDetailIndex === idx ? -1 : idx;
@@ -3216,7 +3229,7 @@
                     const zh = state.uiLang === 'zh';
                     roundBadgeEl.textContent = ''; // 不重复显示二次中毒的提示徽标
                     roundBadgeEl.className = 'round-badge crash';
-                    roundTitleEl.textContent = zh ? '二次捕到有毒鱼，航行结束！' : 'Caught Poisonous Fish Twice — Voyage Ended!';
+                    roundTitleEl.textContent = zh ? '中毒致命' : 'Fatal poisoning';
                     // 顶部标题已说明二次中毒，隐藏重复说明，给鱼图和继续按钮留出空间。
                     roundDescEl.textContent = '';
                     roundDescEl.hidden = true;
